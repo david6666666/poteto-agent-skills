@@ -1,0 +1,111 @@
+# 验证、质量与 Eval
+
+她把「让 agent 能验证自己的工作」视为走向自主的入门环，并主张用约束 + 经验验证 + 形式化方法分层，而不是只做抽象代码审查。日期均为 Asia/Shanghai（UTC+8）。
+
+## 1. 从验证闭环开始，skill 包反而是加分项
+
+**要点：** 最基本的 agentic loop 是 verification：让 agent 像真实用户一样运行、交互来检验产出。目标是得到比「通读整个 PR」更容易审查的证据，证明：(1) 工作正确；(2) 符合你的意图；(3) 便于人抽查。UI 工作常见的证据是视频和/或截图。也可尝试用 TLA+ 建模、查状态机类问题。
+
+她强调：不是所有领域都容易验证；验证只是近似，仍可能错——这和信任「人类真的跑过自己写的代码」没有本质不同。
+
+**原话：**
+
+> this is the entrypoint into your most basic agentic loop: verification. it means giving your agent the ability to verify its own work, most commonly by actually running and interacting with it like a real user would.
+
+> everything else like skill packs are really bonus and optional, all you need is a way for your agents to verify their own work to start using them more autonomously.
+
+来源：[2026-10-12 08:09](https://x.com/poteto/status/2109436202554372476)
+
+在 Grok Bot 的通知系统上，她说自己用这类模式做端到端流的正确性验证、修 bug。见 [2026-11-09 09:48](https://x.com/poteto/status/2119607908338168214)。她区分：formal skill 用形式化语言建模并检查；普通/经验 skill 教 agent 如何运行和调试你的系统。见 [2026-11-09 04:11](https://x.com/poteto/status/2119523322757325117)。
+
+## 2. 代码库就是 agent 的记忆：把重复错误变成约束
+
+**要点：** Agent 喜欢延实现有模式。你看到的每一种 nit、坏模式、错误，都要变成约束，否则会像病毒一样反复出现。做到一定程度后，即使上下文很少的 agent 也能一次性交出高质量 PR。更好的方向是重构，让某些 anti-pattern **在类型/框架层面不可能发生**。
+
+**原话：**
+
+> the 2 things you should know to cut through all the noise:
+> 1. you need to give your agent a way to verify its own work …
+> 2. your codebase is memory
+
+> forget rules and skills. you can add those later.
+
+> yes, your codebase is a form of memory to agents! agents love extending what already exists. so every nit and every annoyance you've ever seen, every mistake and bad pattern you observe from agents, needs to turn into a constraint, or the agents will just keep repeating those same mistakes like a virus in your code.
+
+> an even better direction is to refactor/rewrite your code such that agent anti-patterns become categorically impossible.
+
+来源：[2026-10-13 01:37](https://x.com/poteto/status/2109699980248408574)
+
+她后来说，**可以（尽管仍然很难）** 把代码库工程成「agent 默认就能写出好代码」。见 [2026-12-03 00:53](https://x.com/poteto/status/2128170764520260001)。若 agent 写出坏代码，她认为责任在人（环境与约束没设好）。见 [2026-10-11 23:06](https://x.com/poteto/status/2109299685982929063)、[2026-10-12 01:15](https://x.com/poteto/status/2109331984346652941)。
+
+## 3. 分层：约束 / 经验验证 / 形式化——单独都不完整
+
+**要点：** 她对 formal methods 持谨慎乐观：它不能证明代码没 bug，只能在一定假设下证明符合规格；规格来自人要什么，不是数学。人仍然要判断规格对不对。
+
+她推荐的近中期分层：
+
+1. **约束与护栏：** 类型、lint、API 设计、重构  
+2. **经验验证：** 测试、evals、真实使用  
+3. **形式化验证：** 用在真正需要的部分（她常用模型检测，如 TLA+ / TLC；并与跑真实代码的经验验证配对，以免规格漂移）
+
+她也比较了定理证明（Lean、Dafny：覆盖规格内所有输入，但工作量大）与有界模型检测（CBMC、Kani：跑真实代码、避免漂移，但只检查有限步数，更擅长找 bug 而非证明没有 bug）。
+
+`/statechart` 的主要目的，是让隐含状态机对人可读，从而在更高层审查「是否符合意图」。即便将来模型强到「一次打出无 bug 代码」，她仍认为 statechart 有助于确认 agent 理解了意图。
+
+**原话：**
+
+> it cannot guarantee your code is bug free, only that it matches the spec under certain assumptions, and the specs come from what people want, not math.
+
+> so i think in the near-medium term you'll still need to layer your codebase: constraints and guardrails (types, lint rules, api design, refactoring), empirical verification (tests, evals, real usage), and formal verification for the parts that really need it.
+
+来源：[2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)
+
+## 4. 抽象代码审查 / 对抗式 review 大多浪费 token
+
+**要点：** 她认为把 token 花在「经验验证 + 形式化验证」上，远好过对抗式、纯抽象的代码审查。Agent 容易陷入 nitpick 和 YAGNI。她已减少 pstack 里 `/interrogate` 的使用，并考虑移除。多轮抽象 review 还可能导致 PR 被「煮过头」（overfitting / overcooking）。
+
+**原话：**
+
+> maybe a hot take but i now consider adversarial reviews mostly a waste of tokens. far better to use those tokens on empirical combined with formal verification.
+
+> i have found very little value with code review in the abstract, agents tend to just get lost in the nitpicks and yagnis
+
+来源：[2026-11-03 10:04](https://x.com/poteto/status/2117437607940681849)
+
+> i think you can get into overfitting or "overcooking" a PR by going through multiple rounds of abstract code review
+
+来源：[2026-11-03 10:34](https://x.com/poteto/status/2117445316043825393)
+
+她澄清：自己反对的是「只让 agent 做代码审查、既不 empirically 跑、也不做确定性检查」。见 [2026-11-03 10:16](https://x.com/poteto/status/2117440753551204735)。
+
+## 5. 无用注释会被 agent 复制扩散
+
+**要点：** Agent 爱复制已有内容。解释临时 workaround 的「无害注释」可能变成代码库里的杂草。pstack `/no-comments` 被她称为除草剂：去掉无用注释，保留真正该留的，并尽量从第一性原理解决原问题。
+
+**原话：**
+
+> ban and delete most if not all code comments!
+>
+> agents love copying what already exists. a seemingly harmless comment explaining some temporary workaround is one of the worst viruses you can have in your codebase.
+
+来源：[2026-10-14 07:24](https://x.com/poteto/status/2110149626133438732)
+
+## 6. 「Good Code」定义之争（她的假设，不是已证实定律）
+
+2026-10-11 她提出一个**明确标为 hypothesis** 的观点：可维护性不如以前重要，因为「让代码易改」的前提是人类改代码成本高，而 agent 让修改变便宜。她同时承认 clean code 往往以性能为代价，并说将来可能要写「agent 友好架构」原则。
+
+这是有争议的公开讨论，本仓库如实记录她的原话与后续补充，不把它写成已验证结论。她后来把团队实践概括为：在「不读完所有代码」的情况下仍能 30 倍交付，且性能不差于上线时，并归因于 agent 友好架构「在驯服 slop」。见 [2026-11-05 00:26](https://x.com/poteto/status/2118017093677494706)。
+
+**原话：**
+
+> my hypothesis is that maintainability is not as important as it used to be. the whole point of “making code easy to change” was because it took a lot of human effort to change code. well, agents make it trivial!
+
+来源：[2026-10-11 23:32](https://x.com/poteto/status/2109306052495946239)
+
+> we will in fact probably discover and come up with new principles: principles of agent friendly architecture (i plan to write more thoughts about this soon)
+
+来源：[2026-10-12 02:54](https://x.com/poteto/status/2109356992032817621)
+
+## 7. Evals 出现在她的工作清单里
+
+在回应「这么高的 PR 量还做什么」时，她列举的工作包括 performance、重构、修 bug、**harness improvements and evals**、后端、打磨、编译器与静态分析等。见 [2026-12-01 16:49](https://x.com/poteto/status/2127686467283714206)。公开帖没有展开具体 eval 指标或数据集，本版不编造细节。

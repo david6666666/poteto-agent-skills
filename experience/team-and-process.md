@@ -1,0 +1,82 @@
+# 团队与流程
+
+Grok Bot / Cursor 团队如何用 agent 大规模交付，以及她建议的团队级用法。数字与节奏均来自她的公开帖，属于当时自述，不是第三方审计。日期均为 Asia/Shanghai（UTC+8）。
+
+## 1. 公开给出的交付规模
+
+她多次谈到团队（不只是她个人）的吞吐：
+
+- 某个月落地 **2,500** 个生产 PR，并为此录了一场本要在 Cursor Compile London 做的分享，后免费发在 X 上（约 38 分钟视频）。见 [2026-09-21 23:01](https://x.com/poteto/status/2102050467505430555)，视频清单见 [videos.md](../videos.md)。本版**未观看**该视频，不转述讲演内容。
+- 其后又提到 Grok Bot 团队上个月合并 **11,000** 个 PR，且客户端至少每天一个稳定版。见 [2026-11-07 11:12](https://x.com/poteto/status/2118904450106654888)、[2026-11-10 01:16](https://x.com/poteto/status/2119841446308221152)。
+- AI Engineer 演讲预告幻灯片：在「不把代码读完」的前提下吞吐约 **30 倍**，性能不差于上线时；2026 年 10 月约 **230** 人至少向 grok bot 提交过 1 个 PR。见 [2026-11-05 00:26](https://x.com/poteto/status/2118017093677494706)。
+- 演讲标题（YouTube oEmbed，非观看结论）：*All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI*，链接 [youtu.be/O_zcc6Xl12g](https://youtu.be/O_zcc6Xl12g)，她发帖见 [2026-11-15 02:36](https://x.com/poteto/status/2121673563489140863)。本版**未观看**演讲。
+
+**原话：**
+
+> very excited to share how we ship crazy amounts of code (30x'd) without reading it, yet perf is as good if not better then when we launched
+>
+> … i think that our agent friendly architecture bets are paying off at taming the slop
+>
+> fun fact: ~230 people landed at least 1 PR to grok bot in october!
+
+来源：[2026-11-05 00:26](https://x.com/poteto/status/2118017093677494706)
+
+> the grok bot team (not just me) merged 11k PRs last month, and we release a new stable version of the client at least once a day.
+
+来源：[2026-11-07 11:12](https://x.com/poteto/status/2118904450106654888)
+
+她强调这些 PR 图是整个 grok bot 仓库的贡献，不只是她个人。见 [2026-11-05 02:43](https://x.com/poteto/status/2118051545468301479)。
+
+## 2. 用 bot 做 bot；团队日常 dogfood
+
+**原话：**
+
+> we are just getting started with Grok Bot! all of us on the team dogfood it daily, and use bot to build bot and i hope it shows.
+
+来源：[2026-10-03 04:09](https://x.com/poteto/status/2106114332434309616)
+
+> because we use grok bot to build grok bot
+
+来源：[2026-10-01 04:14](https://x.com/poteto/status/2105390971425030372)
+
+## 3. 核心包仍要人批：agentic codeowners
+
+并非所有东西都自动合入。她说更多核心包和基础设施设置了 **agentic codeowners**，合并前仍需人类批准。
+
+**原话：**
+
+> more core packages and infra have agentic codeowners set on them so those still require human approval before merging
+
+来源：[2026-11-28 02:47](https://x.com/poteto/status/2126387506036040180)
+
+另一方面，她个人也说过「我的 agents 自己合 PR，没有人类 review」。见 [2026-09-22 09:01](https://x.com/poteto/status/2102201638824157449)。这两条应放在一起读：自动合入与「核心路径必须人批」可以同时存在，取决于仓库区域和策略。她还提到在某个游戏 side project 上「完全没用 CI，只让 agents 在合并前跑检查」。见 [2026-11-03 11:06](https://x.com/poteto/status/2117453342477852824)。这是特定项目做法，不宜直接当成所有生产系统的规范。
+
+## 4. 多玩家 Projects 与一次从零重写
+
+Cursor 被重写并成为 Grok Build 时，她描述了团队用法：Paul 先用 Projects 里的 agent swarm 独自做出概念验证；因为复用了 Grok Bot 的客户端框架（她称为 dune），agent 能较快完成重写；从发起到功能对齐大约 **6 周**，随后团队通过 **multiplayer Projects** 一起打磨。
+
+**原话：**
+
+> @paulr_co had the crazy idea to do this and quickly spun up a swarm of agents in Projects to singlehandedly build a proof of concept a few months ago.
+>
+> … it took roughly 6 weeks from inception to full parity, with the rest of the team jumping in via multiplayer Projects to get to parity and a high degree of polish.
+
+来源：[2026-12-01 02:48](https://x.com/poteto/status/2127474814063645003)
+
+## 5. 把高质量 bot 共享给同事
+
+团队计划下，把 bot 放到 Slack，复用团队已维护的高质量 bot 与工作流。见 [2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)、[2026-09-29 04:07](https://x.com/poteto/status/2104664283808428165)。验证类 skill 也可以在向同一代码库贡献的人之间共享。见 [2026-10-03 02:08](https://x.com/poteto/status/2106084005682790549)。
+
+项目组织上，她倾向「一个真实项目对应一个 Project」，例如 grok bot 的性能改进、React 升级各用独立 Project。见 [2026-09-12 14:25](https://x.com/poteto/status/2098659341054398514)。
+
+## 6. 管理 agents 的隐喻：经理，而不是「软件工厂」
+
+她推荐用《High Output Management》思考如何管理 agents。见 [2026-12-01 06:09](https://x.com/poteto/status/2127525487660683349)。
+
+有人把大规模 agent 生产叫做 factory，她更愿意称为「按触发或日程跑的自动化」，并提醒不要把「再堆一批 agent」当成解决方案。见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。
+
+Peter Yang 访谈的节目介绍里，引用了厨房隐喻、以及「先看 bot 工作并纠正 → 把有效做法写成 skill → 一次做对后改成 routine」的流程。该引述来自 [Peter 的发帖](https://x.com/petergyang/status/2104213287353356531)，她转发时只说一起聊了 Grok Bot 配置。本版**未观看**访谈视频，这些句子不作她已核实的逐字讲稿，仅作相关公开转述索引。见 [2026-09-28 01:24](https://x.com/poteto/status/2104260894004039831)。
+
+## 7. 用 agent 团练做真实产品实验
+
+她与同事在 Grok Bot Galaxy 直播里用「只用 Grok Bot、三天时间」去速通组建公司/游戏工作室，并公开过回顾视频与后续游戏更新。直播入口她给出 [x.ai/galaxy](https://x.ai/galaxy)。见 [2026-09-13 00:48](https://x.com/poteto/status/2098815981787414978)、[2026-09-15 22:59](https://x.com/poteto/status/2099875666313527436)、[2026-09-24 03:01](https://x.com/poteto/status/2102835770784694385)。这些是公开演示，不是可逐条复现的内部 playbook；视频本身本版未做内容分析。

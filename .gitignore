@@ -1,0 +1,6 @@
+_raw/
+videos/
+*.mp4
+*.mov
+*.webm
+.DS_Store
