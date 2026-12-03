@@ -50,6 +50,7 @@ experience/               按主题整理的经验条目（每条含要点、原
   pitfalls-and-failures.md  坑、代价与她明确反对的做法
   talk-2500-prs.md        38 分钟讲演「如何把大量 PR 做到生产」笔记
   talk-all-code-is-slop.md  AIE 演讲《All Code Is Slop (Except Mine)》笔记
+  prompts.md              常用 prompt / 指令分类手册
 skills/                   从上述经验蒸馏出的可复用 skill（有足够证据才写）
 sources.md                本版引用过的帖子与视频索引
 videos.md                 相关视频清单与讲演分析说明（大视频文件不纳入 git）
