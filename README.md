@@ -2,7 +2,7 @@
 
 本仓库是对公开 X 账号 [lauren / @poteto](https://x.com/poteto)（中文社区常称「土豆姐」，poteto ≈ potato）的**第一版**主题整理，聚焦她在 **Agent 使用** 与 **自动化 AI 工程** 上的公开经验，便于后续持续监测与沉淀 skill。
 
-> 本版根据 2026 年 12 月 3 日（Asia/Shanghai，UTC+8）通过 X 官方公开读取接口收集到的帖子写成。视频先提供清单与原帖链接；关键讲演的内容分析会在后续提交中补上。
+> 本版根据 2026 年 12 月 3 日（Asia/Shanghai，UTC+8）通过 X 官方公开读取接口收集到的帖子写成。两场关键讲演另据公开文字稿和/或本地音频转写整理，见 `experience/talk-*.md`；未把视频二进制纳入仓库，也没有做画面逐镜分析。
 
 ## 她是谁（公开资料）
 
@@ -48,9 +48,11 @@ experience/               按主题整理的经验条目（每条含要点、原
   evals-and-quality.md    验证、formal methods、代码质量
   team-and-process.md     团队、项目管理、codeowners
   pitfalls-and-failures.md  坑、代价与她明确反对的做法
+  talk-2500-prs.md        38 分钟讲演「如何把大量 PR 做到生产」笔记
+  talk-all-code-is-slop.md  AIE 演讲《All Code Is Slop (Except Mine)》笔记
 skills/                   从上述经验蒸馏出的可复用 skill（有足够证据才写）
 sources.md                本版引用过的帖子与视频索引
-videos.md                 相关视频清单（原帖/YouTube 链接；大视频文件不纳入 git）
+videos.md                 相关视频清单与讲演分析说明（大视频文件不纳入 git）
 ```
 
-采集时的原始接口缓存和视频文件不纳入本仓库，以免体积过大或整篇转载长文。
+采集时的原始接口缓存、完整转写和视频文件不纳入本仓库。

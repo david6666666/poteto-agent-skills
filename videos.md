@@ -2,9 +2,9 @@
 
 日期均为 Asia/Shanghai（UTC+8）。
 
-**重要限制：** 本版只做了公开帖识别、元数据记录，以及可公开访问的视频文件下载，**本版尚未写入讲演/成片的逐段内容分析**（包括 38 分钟讲演和 YouTube 演讲），将在后续提交中补上。下列「说明」只来自她的发帖文字、附件时长，或 YouTube oEmbed 标题。后续若要做内容分析，请在能播放视频的环境中进行。
+本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。
 
-大视频文件不纳入本仓库。下列本地路径仅用于整理时对照，公开仓库请以原帖/YouTube 链接为准。
+下载目录：`/workspace/poteto-agent-notes/videos/`（合计约 569MB）。推送到 Git 时建议使用 Git LFS，或不要把二进制放进仓库。
 
 ## A. 她账号上的、与主题相关的原发视频
 
@@ -20,7 +20,7 @@
 | 720p 地址 | https://video.twimg.com/amplify_video/2101938030122868736/vid/avc1/1146x720/ZTI6iAqJmvcqiasi.mp4 |
 | 1080p 地址 | https://video.twimg.com/amplify_video/2101938030122868736/vid/avc1/1720x1080/UUpyAVFZOyZiZPz-.mp4 |
 | 本地 | `videos/2026-09-21-shipped-2500-prs-720p.mp4`（1146×720，约 118MB，下载成功） |
-| 内容分析 | **未做。** 这是本主题最重要的一条视频证据，后续应优先观看。相关文字补充见 [experience/team-and-process.md](./experience/team-and-process.md)。 |
+| 内容分析 | 已根据本地 720p 成片的音频转写整理，见 [experience/talk-2500-prs.md](./experience/talk-2500-prs.md)。不是画面/幻灯片逐镜分析。相关文字补充见 [experience/team-and-process.md](./experience/team-and-process.md)。 |
 
 ### 2. 用 Grok Bot 三天速通游戏工作室（回顾短片）
 
@@ -92,10 +92,11 @@
 | 视频 | https://youtu.be/O_zcc6Xl12g |
 | 标题（YouTube oEmbed，非观看） | All Code Is Slop (Except Mine) — Lauren Tan, SpaceXSI |
 | 频道 | AI Engineer |
-| 时长 | oEmbed 未返回时长；本版未下载、未观看 |
+| 时长 | 独立成片约 17 分钟；大会日直播片段约 01:01:02–01:18:38 |
 | 发帖说明 | 「my AIE talk is up! come hear how the grok bot team ships so quickly without compromise on quality」 |
 | 相关文字 | 预告与幻灯片：[2026-11-10](https://x.com/poteto/status/2119841446308221152)、[2026-11-05](https://x.com/poteto/status/2118017093677494706) |
-| 本地 | 无（YouTube，未下载） |
+| 本地 | 无视频文件（未把 YouTube 成片入库）；口播分析见 [experience/talk-all-code-is-slop.md](./experience/talk-all-code-is-slop.md) |
+| 内容分析 | 已根据 [官方机器转写](https://ai.engineer/api/code/reading-download/transcripts/lauren-tan.md) 与成片字幕整理。 |
 
 ### 8. Peter Yang 访谈（她转发）
 
