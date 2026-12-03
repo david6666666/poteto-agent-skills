@@ -1,0 +1,18 @@
+# Skills
+
+这里是从她的公开帖蒸馏出的**通用** skill 风格说明：写成可交给任意 coding agent 的操作草案。它们**不是** pstack 源码拷贝，也不包含任何助手内部实现。
+
+每条 skill 都要求：正文里能指出至少一条她的公开出处；证据不足的只记名、不展开。
+
+| Skill 文件 | 对应她强调的点 | 主要出处 |
+| --- | --- | --- |
+| `align-intent.md` | 用自己的话复述目标 | [2110047236369547621](https://x.com/poteto/status/2110047236369547621), [2116576229319233596](https://x.com/poteto/status/2116576229319233596) |
+| `verification-first-loop.md` | 先有自验证再谈自主 | [2109436202554372476](https://x.com/poteto/status/2109436202554372476) |
+| `codebase-as-memory.md` | 把重复错误固化成约束 | [2109699980248408574](https://x.com/poteto/status/2109699980248408574), [2106542593656111276](https://x.com/poteto/status/2106542593656111276) |
+| `automate-goal-process.md` | 目标→过程→自动化 | [2123159537016533493](https://x.com/poteto/status/2123159537016533493) 长文 |
+| `event-driven-routines.md` | 主动但省唤醒 | [2116580481236115933](https://x.com/poteto/status/2116580481236115933), [2127826975704088770](https://x.com/poteto/status/2127826975704088770) |
+| `prune-comment-viruses.md` | 清理易被复制的无用注释 | [2110149626133438732](https://x.com/poteto/status/2110149626133438732) |
+| `layered-verification.md` | 约束 + 经验 + 形式化分层 | [2118416074601545968](https://x.com/poteto/status/2118416074601545968) |
+| `feedback-to-merge-loop.md` | 反馈→工单→复现→修复→合并 | [2107510472601985336](https://x.com/poteto/status/2107510472601985336) |
+
+未单独成文、但她命名过的 pstack 技能（`/statechart`、`/reframe`、`/poteto-mode` 等）见 [../experience/tools-and-stack.md](../experience/tools-and-stack.md)，避免在证据不足时编造步骤。

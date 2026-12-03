@@ -1,2 +1,58 @@
-# poteto-agent-skills
-poteto-agent-skills
+# 土豆姐（@poteto）Agent 使用与自动化 AI 工程笔记
+
+本仓库是对公开 X 账号 [lauren / @poteto](https://x.com/poteto)（中文社区常称「土豆姐」，poteto ≈ potato）的**第一版**主题整理，聚焦她在 **Agent 使用** 与 **自动化 AI 工程** 上的公开经验，便于后续持续监测与沉淀 skill。
+
+> 本版根据 2026 年 12 月 3 日（Asia/Shanghai，UTC+8）通过 X 官方公开读取接口收集到的帖子写成。两场关键讲演另据公开文字稿和/或本地音频转写整理，见 `experience/talk-*.md`；未把视频二进制纳入仓库，也没有做画面逐镜分析。
+
+## 她是谁（公开资料）
+
+| 项 | 值 |
+| --- | --- |
+| 用户名 | `poteto` |
+| 显示名 | lauren |
+| 数字 ID | `2832427459` |
+| 简介 | Grok @Bot at @SpaceXSI |
+| 公开身份 | SpaceX Super Intelligence（SpaceXSI）一侧，参与 Grok Bot；此前亦与 Cursor 工程相关 |
+| 账号创建 | 2014-09-26 |
+| 地点 | OC |
+| 规模（采集时） | 关注者约 35.8 万，帖子约 8337，媒体约 546 |
+
+她的公开写作大量围绕：用 Grok Bot / Cursor 云端 agent 做工程与生活自动化、pstack skill 包、验证（empirical + formal）、团队级 agent 流程，以及「agent 友好架构」。
+
+## 本仓库范围
+
+**收录：** agent 工作流、自动化与 routines、skill / pstack、connectors、验证与 eval、团队协作（Projects、multiplayer、codeowners）、失败与坑、可复用的工程原则。
+
+**不收录或只一笔带过：** 与工程经验无关的个人生活、游戏闲聊、纯产品安利口播；中文回复里与家人/玩家打招呼的短句（见来源说明）。
+
+引用均为短摘 + 原帖链接。长文（如 X Article《Automate Anything with Grok Bot》）只做结构摘要，不整篇转载。
+
+## 资料如何收集
+
+- 工具：X 公开读取接口（`get_users_posts`、`search_posts_all`、`get_posts_by_ids`），按账号 ID `2832427459` 与 `from:poteto` 主题检索。
+- 主题词包括：agent / agents / Grok Bot / Cursor / skill / routine / automation / eval / MCP / computer use / pstack / formal verification 等；并检索了中文词与 `lang:zh`。
+- 长帖全文取自 `note_tweet` / `note_post`；长文取自帖子附带的 `article.plain_text`。
+- 时间戳一律换算为 **Asia/Shanghai（UTC+8）**。
+- 本版覆盖的主题帖时间范围：**2026-09-12 至 2026-12-03**（共整理到约 289 条去重后的原帖/回复）。更早历史（2025 年及以前、2026 年 9 月 12 日之前）主题检索仍有下一页 token，**本版未穷尽**，见文末缺口。
+
+**最后更新：** 2026-12-03（Asia/Shanghai，UTC+8）
+
+## 目录
+
+```
+README.md                 本说明
+experience/               按主题整理的经验条目（每条含要点、原话短摘、链接、日期）
+  agent-workflows.md      Agent 工作流与日常用法
+  automation-engineering.md  自动化思路、routines、闭环
+  tools-and-stack.md      工具栈：Grok Bot、Cursor、pstack、connectors
+  evals-and-quality.md    验证、formal methods、代码质量
+  team-and-process.md     团队、项目管理、codeowners
+  pitfalls-and-failures.md  坑、代价与她明确反对的做法
+  talk-2500-prs.md        38 分钟讲演「如何把大量 PR 做到生产」笔记
+  talk-all-code-is-slop.md  AIE 演讲《All Code Is Slop (Except Mine)》笔记
+skills/                   从上述经验蒸馏出的可复用 skill（有足够证据才写）
+sources.md                本版引用过的帖子与视频索引
+videos.md                 相关视频清单与讲演分析说明（大视频文件不纳入 git）
+```
+
+采集时的原始接口缓存、完整转写和视频文件不纳入本仓库。

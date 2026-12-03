@@ -1,0 +1,85 @@
+# 工具与技术栈
+
+她公开使用并反复推荐的组合，以及 pstack 里有足够出处的 skill。日期均为 Asia/Shanghai（UTC+8）。产品功能会随版本变化，以下以她当时的公开表述为准。
+
+## 1. 核心组合：Grok Bot + Cursor 云端 agent + pstack
+
+**要点：** 她多次把生产力提升归到这三者一起用。Grok Bot 负责更广的工作与生活自动化、调度与「第一/最后一公里」；Cursor（含 cloud agents / Projects）偏工程执行；pstack 是她开源的 skill / 原则包，按她的说法为他们的 harness（Cursor 与 Grok Bot）设计。
+
+**原话：**
+
+> Grok Bot, cursor cloud agents, and pstack have 1000x-ed my productivity
+
+来源：[2026-10-05 01:45](https://x.com/poteto/status/2106802802567848324)
+
+> i use cursor for coding (grok bot can kick off cloud agents), and grok bot for everything else
+
+来源：[2026-09-25 07:55](https://x.com/poteto/status/2103272103042773502)
+
+> obviously i think it will work best in cursor and grok bot since pstack was designed for our harness
+
+来源：[2026-09-13 00:54](https://x.com/poteto/status/2098817639892353395)
+
+公开入口（她帖子里给出的链接）：
+
+- pstack 仓库：[github.com/cursor/plugins/tree/main/pstack](https://github.com/cursor/plugins/tree/main/pstack)（见 [2026-11-09 04:02](https://x.com/poteto/status/2119521036660314339)）
+- 原则的更早来源（加入 Cursor 前的 side project）：[github.com/poteto/noodle/tree/main/brain/principles](https://github.com/poteto/noodle/tree/main/brain/principles)（见 [2026-09-12 13:44](https://x.com/poteto/status/2098648935619551698)）
+- Grok Bot 插件示例：`https://x.ai/bot/plugin/9717366`（pstack 更新帖，如 [2026-11-21 01:03](https://x.com/poteto/status/2123824683862855898)）
+
+在 Grok Bot / Cursor 里通过官方路径安装的 pstack，她说会自动更新。见 [2026-10-14 00:39](https://x.com/poteto/status/2110047891201114165)。模型路由可用 `/setup-pstack` 再配置。见 [2026-11-21 01:03](https://x.com/poteto/status/2123824683862855898)。
+
+## 2. pstack 的设计意图：通用、第一性原理，而不是过窄的专项脚本
+
+**要点：** 她希望 skill 不要过专、能覆盖各类工程任务，并教会 agent「像她一样从第一性原理思考」。内部先有一个 `/lauren-mode`，按任务类型路由到各 skill，开源后叫 `/poteto-mode`。
+
+**原话：**
+
+> i wanted to have skills that were not overly specific but durable across any engineering task, something that could teach an agent how to think like me from first principles
+
+> pstack came together pretty organically. it was just a collection of skills and these principles, and then i got tired of calling all the skills so i made a /lauren-mode internally which just routes to all my skills based on the type of task im doing. then i open sourced it as /poteto-mode
+
+来源：[2026-09-12 13:44](https://x.com/poteto/status/2098648935619551698)
+
+关于 skill 是否仍有价值：她承认自己有偏见，但认为至少它们是「保存下来的、能抓住某个工作流的 prompt」。见 [2026-10-13 15:42](https://x.com/poteto/status/2109912648116826250)。
+
+随着模型变强，她在做 **pruning**：skill 写得更短。见 [2026-11-21 01:03](https://x.com/poteto/status/2123824683862855898)（「lots of pruning, skills are now much shorter」）。她也曾表示，随着模型更聪明，多数 pstack skill 可能压缩成简短原则或工作流。
+
+入门技能 `/poteto-help`：不清楚 pstack 能帮什么时先跑它。见 [2026-10-06 01:17](https://x.com/poteto/status/2107158163145576902)。
+
+## 3. 本版能从原帖核对到的 pstack skill / 模式
+
+下列名称均出现在她本人帖子中，此处只记录她怎么描述，不臆造未出现的行为。
+
+| 名称 | 她怎么说 | 出处 |
+| --- | --- | --- |
+| `/poteto-mode` | 按任务类型路由到她的 skill；开源自内部 `/lauren-mode` | [2026-09-12](https://x.com/poteto/status/2098648935619551698) |
+| `/setup-pstack` | 安装/配置，含模型选择与预算等 | [2026-09-26](https://x.com/poteto/status/2103602533428326661)、[2026-10-08](https://x.com/poteto/status/2107949669695582437) |
+| `/poteto-help` | 介绍 pstack 能如何帮你 | [2026-10-06](https://x.com/poteto/status/2107158163145576902) |
+| `/correct` | 反复同类纠正 → 用架构、类型、检查固化 | [2026-10-04](https://x.com/poteto/status/2106542593656111276) |
+| `/architect` | 含「如何设计 agent 友好架构」的说明 | 同上 |
+| `/benchmark-checklist` | 基于 Brendan Gregg 的 benchmarking checklist | 同上 |
+| `/recall` | 从过往对话里找上下文 | 同上 |
+| `/in-your-own-words` | 让 agent 用自己的话复述目标与问题 | [2026-10-14](https://x.com/poteto/status/2110047236369547621) |
+| `/no-comments` | 清理无用注释，保留真正该留的（如浏览器 quirk） | [2026-10-14](https://x.com/poteto/status/2110149626133438732) |
+| `/reframe` | 知道要什么但表达困难时，改善提示 | [2026-11-24](https://x.com/poteto/status/2125029185379008573) |
+| `/statechart` | 把代码里隐含的状态机画清楚，便于在更高层审查意图 | [2026-11-06](https://x.com/poteto/status/2118416074601545968) |
+| `/create-formal-verification-skill` | 按子系统为状态机建模 | [2026-11-09](https://x.com/poteto/status/2119521036660314339) |
+| 经验验证 skill（她说本应叫 `/create-verification-skill`） | 教 agent 如何运行和调试你的系统，与 formal 版不同 | [2026-11-06](https://x.com/poteto/status/2118425409276801121) |
+| `/interrogate` | 偏对抗式审查；她认为大多浪费 token，已减少使用，并考虑去掉 | [2026-11-03](https://x.com/poteto/status/2117437607940681849) |
+| `/swarm`、`/ketchup`、`/bro` | 出现在她的工作流描述中（巡视项目、清注释的 swarm 等），公开帖未展开全部实现细节 | [2026-11-13](https://x.com/poteto/status/2121115992353091815)、[2026-10-14](https://x.com/poteto/status/2110149626133438732) |
+
+她提到自己游戏里「每个子系统都有自己的 formal verification skill」，agent 会负责保持其更新。见 [2026-11-06 03:05](https://x.com/poteto/status/2118419507685544058)。
+
+## 4. 团队 bot、Slack 与凭证
+
+Grok Bot 的 multiplayer：可做团队 bot，带上 plugins、skills、credentials，一键加到 Slack，便于共享工作流。见 [2026-09-29 04:07](https://x.com/poteto/status/2104664283808428165)。
+
+指南里还提到：给 bot 工具与 vault 访问权限；也可以让 bot 自建邮箱、自行注册账号以便隔离。见 [2026-11-01 01:01](https://x.com/poteto/status/2116576229319233596)。（操作凭证时需自行遵守安全规范；本仓库不记录任何密钥。）
+
+## 5. 压缩（compaction）与上下文腐烂
+
+有人问 pstack / 长会话如何处理 context bloat，她的公开回答是：Cursor / Grok Bot 的 compaction「非常好」，不必担心 context rot。见 [2026-09-12 13:45](https://x.com/poteto/status/2098649173478527037)。这是她的使用感受，不是对所有产品、所有会话长度的保证。
+
+## 6. 用 bot 生成视频等多媒体，只是工作流的一种演示
+
+她曾让 Grok Bot 根据自己「完全外行、笨拙的描述」制作 [tibo.dog](https://tibo.dog) 配乐介绍视频，并公开成片。这更多是「bot 能完成复杂制作流程」的例子，不是工程验证方法论本身。见 [videos.md](../videos.md) 与 [2026-11-08 14:18](https://x.com/poteto/status/2119313621188849806)。本版**没有观看**该视频，不转述画面内容。
