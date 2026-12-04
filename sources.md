@@ -8,6 +8,10 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-04 05:08 | @Unfettered_on3 agents don’t need it | https://x.com/poteto/status/2128597343419396354 |
+| 2026-12-04 05:05 | @garima2510 yes! pstack has a /no-comments skill you can run to get rid of the comments | https://x.com/poteto/status/2128596544651927852 |
+| 2026-12-04 05:01 | here's a prompt you can try  Audit all unstructured agent-facing text… | https://x.com/poteto/status/2128595523787431957 |
+| 2026-12-04 04:52 | increasingly feel like most if not all of the unstructured text you have in your codebase is a liability | https://x.com/poteto/status/2128593148456898836 |
 | 2026-12-03 04:38 | try pstack's /reframe to help you learn and use these words! | https://x.com/poteto/status/2128227297828421937 |
 | 2026-12-03 04:28 | learn new words. you can only ask for what you can imagine  • coyote time • hits… | https://x.com/poteto/status/2128224903812006072 |
 | 2026-12-03 00:53 | @ClassicGamerTWR It is definitely possible (although still difficult) to enginee… | https://x.com/poteto/status/2128170764520260001 |

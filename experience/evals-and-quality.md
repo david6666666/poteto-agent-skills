@@ -109,3 +109,31 @@
 ## 7. Evals 出现在她的工作清单里
 
 在回应「这么高的 PR 量还做什么」时，她列举的工作包括 performance、重构、修 bug、**harness improvements and evals**、后端、打磨、编译器与静态分析等。见 [2026-12-01 16:49](https://x.com/poteto/status/2127686467283714206)。公开帖没有展开具体 eval 指标或数据集，本版不编造细节。
+
+## 8. 面向 agent 的非结构化文本可能是负债，要用 eval 证明它配得上上下文
+
+**要点：** 2026-12-04 她把范围从「代码注释」扩到面向 agent 的非结构化文本。审计 prompt 里她点名 AGENTS.md、skills、cursor rules，以及架构/规格 markdown。
+
+她认为这类文本大多是负债。若要严谨，应该跑 evals——可能会发现它反而伤害模型表现。更好的做法是把意图写进代码，让文本变得不必要。
+
+被问到注释是否算非结构化文本时，她确认，并指向 pstack 的 `/no-comments`。被问到 docstring 和注释在 agent 时代是否还是标准时，她回答「agents don’t need it」。这是对本文件第 5 节 2026-10-14「ban and delete most if not all code comments」的延伸，不是把旧帖再说一遍。
+
+**原话：**
+
+> increasingly feel like most if not all of the unstructured text you have in your codebase is a liability
+
+> if you're being disciplined about it you should run evals. you may be surprised to see that it can hurt model performance
+
+> much better to make it obvious in code so no text is needed
+
+来源：[2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)
+
+> yes! pstack has a /no-comments skill you can run to get rid of the comments
+
+来源：[2026-12-04 05:05](https://x.com/poteto/status/2128596544651927852)（确认注释算非结构化文本；所回复的问题只作上下文，不是她的原文）
+
+> agents don’t need it
+
+来源：[2026-12-04 05:08](https://x.com/poteto/status/2128597343419396354)（回答 docstring / 注释在 agent 时代是否仍是标准；问句不是她的原文）
+
+同日 05:01 的跟帖是一份可复制的审计与盲目消融 prompt，全文见 [prompts.md](./prompts.md) 第 3.5 节，此处不整段重复。

@@ -12,6 +12,7 @@
 | `automate-goal-process.md` | 目标→过程→自动化 | [2123159537016533493](https://x.com/poteto/status/2123159537016533493) 长文 |
 | `event-driven-routines.md` | 主动但省唤醒 | [2116580481236115933](https://x.com/poteto/status/2116580481236115933), [2127826975704088770](https://x.com/poteto/status/2127826975704088770) |
 | `prune-comment-viruses.md` | 清理易被复制的无用注释 | [2110149626133438732](https://x.com/poteto/status/2110149626133438732) |
+| `ablate-agent-facing-text.md` | 用消融 eval 证明面向 agent 的文字配得上上下文 | [2128593148456898836](https://x.com/poteto/status/2128593148456898836), [2128595523787431957](https://x.com/poteto/status/2128595523787431957) |
 | `layered-verification.md` | 约束 + 经验 + 形式化分层 | [2118416074601545968](https://x.com/poteto/status/2118416074601545968) |
 | `feedback-to-merge-loop.md` | 反馈→工单→复现→修复→合并 | [2107510472601985336](https://x.com/poteto/status/2107510472601985336) |
 
