@@ -76,6 +76,8 @@ Grok Bot 的 multiplayer：可做团队 bot，带上 plugins、skills、credenti
 
 指南里还提到：给 bot 工具与 vault 访问权限；也可以让 bot 自建邮箱、自行注册账号以便隔离。见 [2026-11-01 01:01](https://x.com/poteto/status/2116576229319233596)。（操作凭证时需自行遵守安全规范；本仓库不记录任何密钥。）
 
+2026-12-04 她转发的深访里又说到：先把大量 connectors 接上，再在 Slack 里和同事一起跟同一只 bot 说话；每只 bot 有自己的虚拟机，而不只活在使用者的电脑里。见 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 1、5 节。
+
 ## 5. 压缩（compaction）与上下文腐烂
 
 有人问 pstack / 长会话如何处理 context bloat，她的公开回答是：Cursor / Grok Bot 的 compaction「非常好」，不必担心 context rot。见 [2026-09-12 13:45](https://x.com/poteto/status/2098649173478527037)。这是她的使用感受，不是对所有产品、所有会话长度的保证。

@@ -106,6 +106,27 @@
 | 原帖 | https://x.com/petergyang/status/2104213287353356531 |
 | 说明 | Peter 发帖称与她和 @pengzheng_ 聊了他们用于工作与生活的 14 个 bot。成片链接在该帖中。本版**未观看**，不把节目介绍里的引语当作已核对的逐字稿。 |
 
+### 9. Latent Space：Deep Dive on Grok Bot 1.0（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的发帖 | 转发 https://x.com/poteto/status/2128724861879230593 （2026-12-04 13:35 UTC+8）；引用评语 “this was a ton of fun!” https://x.com/poteto/status/2128726142148628828 （2026-12-04 13:40 UTC+8） |
+| 原帖 | https://x.com/swyx/status/2128724609763877013 |
+| 节目页 | https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/ （页上标注 2026-12-03，约 63 分钟） |
+| 带标注的 YouTube 成片 | https://youtu.be/wyM8cSv85hk （标题 *Why Bots are Hot*，Latent Space 频道） |
+| 官方文字稿 | https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt |
+| 时长 | X 成片 `duration_ms` 3760429（约 62 分 40 秒）；1080p https://video.twimg.com/amplify_video/2128719713375301632/vid/avc1/1920x1080/-mkl235Y_IqhMhkn.mp4 |
+| 说明 | 与 @mattyp 在 AI Engineer CODE 现场录的 Grok Bot 1.0 对谈。不是已整理的 38 分钟讲演，也不是主舞台《All Code Is Slop》。口播分析见 [experience/talk-grok-bot-1-0-deep-dive.md](./experience/talk-grok-bot-1-0-deep-dive.md)。未把视频二进制或完整转写纳入 git。 |
+
+### 10. Ben Davis（@davis7）的 agent 会话拆解（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的发帖 | https://x.com/poteto/status/2128750754047611190 （2026-12-04 15:18 UTC+8，转发） |
+| 原帖 | https://x.com/davis7/status/2128710033798214020 |
+| 时长 | `duration_ms` 1269935（约 21 分 10 秒） |
+| 说明 | 作者说受到她「your prompts should feel a little delusional」等帖启发，拆了自己近一周的真实 agent 会话。主体是对方的实践，不是她的口播。本版未找到公开文字稿，**未做内容分析**，不把发帖介绍写成已核对逐字稿。 |
+
 ## C. 检索命中、但主体是别人的视频（未下载）
 
 `from:poteto has:videos` 在 2026-10 还命中一些她引用/引用他人视频的帖，工程方法论弱或版权主体不在她：
@@ -126,4 +147,4 @@
 
 ## 检索覆盖说明
 
-对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。
+对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。

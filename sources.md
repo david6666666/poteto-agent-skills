@@ -8,6 +8,9 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-04 13:40 | this was a ton of fun!（引用 Latent Space / swyx 的 Grok Bot 1.0 深访） | https://x.com/poteto/status/2128726142148628828 |
+| 2026-12-04 13:35 | 转发 swyx：Deep Dive on Grok Bot 1.0 | https://x.com/poteto/status/2128724861879230593 |
+| 2026-12-04 15:18 | 转发 @davis7 受她启发的 agent 会话视频（仅索引，未做口播分析） | https://x.com/poteto/status/2128750754047611190 |
 | 2026-12-04 05:08 | @Unfettered_on3 agents don’t need it | https://x.com/poteto/status/2128597343419396354 |
 | 2026-12-04 05:05 | @garima2510 yes! pstack has a /no-comments skill you can run to get rid of the comments | https://x.com/poteto/status/2128596544651927852 |
 | 2026-12-04 05:01 | here's a prompt you can try  Audit all unstructured agent-facing text… | https://x.com/poteto/status/2128595523787431957 |
@@ -108,6 +111,10 @@
 | 2026-09-12 13:44 | 加入 Cursor 前 side project 中的 principles | https://github.com/poteto/noodle/tree/main/brain/principles |
 | 2026-11-10 01:16 | AI Engineer Code 2026 日程中的场次 | https://ai.engineer/code/2026/schedule?day=2026-11-11&session=1373446 |
 | 2026-09-24 03:01 | Grok Bot Galaxy 直播入口 | https://x.ai/galaxy |
+| 2026-12-03（节目页标注）/ 她于 2026-12-04 13:40 转发 | Latent Space《Deep Dive on Grok Bot 1.0》节目页 | https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/ |
+| 同上 | 官方 VTT 文字稿（本仓库不收录全文） | https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt |
+| 同上 | YouTube 成片 *Why Bots are Hot* | https://youtu.be/wyM8cSv85hk |
+| 2026-12-04 13:34（UTC+8） | swyx 原帖（含章节时间码） | https://x.com/swyx/status/2128724609763877013 |
 
 ## 他人帖子（仅作上下文，不是她的原文）
 
@@ -117,3 +124,4 @@
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |
 | @RayFernando1337 的仓库清理提示：Use /poteto-mode on this repo…（2026-11-22 03:22；她转发，不是她的原文） | https://x.com/RayFernando1337/status/2124222002076733869 |
+| @davis7 的 agent 会话拆解视频，她转发，未做逐字整理 | https://x.com/davis7/status/2128710033798214020 |

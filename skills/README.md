@@ -15,5 +15,6 @@
 | `ablate-agent-facing-text.md` | 用消融 eval 证明面向 agent 的文字配得上上下文 | [2128593148456898836](https://x.com/poteto/status/2128593148456898836), [2128595523787431957](https://x.com/poteto/status/2128595523787431957) |
 | `layered-verification.md` | 约束 + 经验 + 形式化分层 | [2118416074601545968](https://x.com/poteto/status/2118416074601545968) |
 | `feedback-to-merge-loop.md` | 反馈→工单→复现→修复→合并 | [2107510472601985336](https://x.com/poteto/status/2107510472601985336) |
+| `opt-in-short-skills.md` | 技能要短、选择加入，并用 eval 证明 | Latent Space 深访口播（见 [talk-grok-bot-1-0-deep-dive.md](../experience/talk-grok-bot-1-0-deep-dive.md)）及她的转发帖 [2128726142148628828](https://x.com/poteto/status/2128726142148628828) |
 
 未单独成文、但她命名过的 pstack 技能（`/statechart`、`/reframe`、`/poteto-mode` 等）见 [../experience/tools-and-stack.md](../experience/tools-and-stack.md)，避免在证据不足时编造步骤。

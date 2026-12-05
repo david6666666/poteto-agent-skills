@@ -137,3 +137,7 @@
 来源：[2026-12-04 05:08](https://x.com/poteto/status/2128597343419396354)（回答 docstring / 注释在 agent 时代是否仍是标准；问句不是她的原文）
 
 同日 05:01 的跟帖是一份可复制的审计与盲目消融 prompt，全文见 [prompts.md](./prompts.md) 第 3.5 节，此处不整段重复。
+
+## 9. 这场对谈把 skill eval 讲得更具体
+
+2026-12-04 她转发的 Latent Space《Deep Dive on Grok Bot 1.0》里，把 skill eval、消融、跨模型家族评委和「人好读不等于 agent 更好」讲得更具体。细节与短摘见 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 4 节；可复用步骤见 [opt-in-short-skills.md](../skills/opt-in-short-skills.md)。本场没有给出公开数据集或指标，不编造数字。
