@@ -27,6 +27,8 @@ Grok Bot / Cursor 团队如何用 agent 大规模交付，以及她建议的团�
 
 她强调这些 PR 图是整个 grok bot 仓库的贡献，不只是她个人。见 [2026-11-05 02:43](https://x.com/poteto/status/2118051545468301479)。
 
+2026-12-04 这场对谈里她补充：那 11,000 个 PR 里不到两成是新功能。同场她举例，让自己的 bot 去跟同事的 bot 谈，再带回一个 PR。见 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 2、5 节。
+
 ## 2. 用 bot 做 bot；团队日常 dogfood
 
 **原话：**
