@@ -75,7 +75,7 @@ Cursor 被重写并成为 Grok Build 时，她描述了团队用法：Paul 先�
 
 她推荐用《High Output Management》思考如何管理 agents。见 [2026-12-01 06:09](https://x.com/poteto/status/2127525487660683349)。
 
-有人把大规模 agent 生产叫做 factory，她更愿意称为「按触发或日程跑的自动化」，并提醒不要把「再堆一批 agent」当成解决方案。见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。
+有人把大规模 agent 生产叫做 factory，她更愿意称为「按触发或日程跑的自动化」，并提醒不要把「再堆一批 agent」当成解决方案。见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。2026-12-06 她又收成两句（集中式软件工厂是计划经济，押注个人卓越），原话见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节，该帖引用的仍是已收录的 AIE 预告 [2026-11-15 02:36](https://x.com/poteto/status/2121673563489140863)。
 
 Peter Yang 访谈的节目介绍里，引用了厨房隐喻、以及「先看 bot 工作并纠正 → 把有效做法写成 skill → 一次做对后改成 routine」的流程。该引述来自 [Peter 的发帖](https://x.com/petergyang/status/2104213287353356531)，她转发时只说一起聊了 Grok Bot 配置。本版**未观看**访谈视频，这些句子不作她已核实的逐字讲稿，仅作相关公开转述索引。见 [2026-09-28 01:24](https://x.com/poteto/status/2104260894004039831)。
 

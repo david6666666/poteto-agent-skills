@@ -55,6 +55,8 @@
 
 她还把 Cursor 里从年初就有的 automations / cloud agents 称作「按触发或日程跑的自动化」，并警告：**只靠堆更多 agent 很贵，并不是好的「工厂」定义。** 见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。她自己则逐渐用「带 routines 的 Slack bot」替换了更多 Cursor automations。见 [2026-11-07 07:29](https://x.com/poteto/status/2118848201323368645)。
 
+2026-12-06 她公布的 Grok Bot samwise，公开说法是用一套定期例行去打理代码库，底层用 pstack。原话见 [tools-and-stack.md](./tools-and-stack.md) 第 7 节。
+
 ## 4. 能写成代码/脚本的，就不要每次让 bot 现场做
 
 **要点：** 代码比 bot 每次亲自做更省 token。让 bot 指出哪些流程可以变成脚本和 skill，并把脚本放到私有 GitHub 仓库。

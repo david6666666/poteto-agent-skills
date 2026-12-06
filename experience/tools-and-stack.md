@@ -85,3 +85,41 @@ Grok Bot 的 multiplayer：可做团队 bot，带上 plugins、skills、credenti
 ## 6. 用 bot 生成视频等多媒体，只是工作流的一种演示
 
 她曾让 Grok Bot 根据自己「完全外行、笨拙的描述」制作 [tibo.dog](https://tibo.dog) 配乐介绍视频，并公开成片。这更多是「bot 能完成复杂制作流程」的例子，不是工程验证方法论本身。见 [videos.md](../videos.md) 与 [2026-11-08 14:18](https://x.com/poteto/status/2119313621188849806)。本版**没有观看**该视频，不转述画面内容。
+
+## 7. samwise：定期给代码库除草，把拔掉的杂草写成规则
+
+**要点：** 2026-12-06 她公布新的 Grok Bot **samwise**。可复用的做法是：立一套定期例行，让代码库对 agent 更确定、可验证、更省 token；注意到的杂草拔掉之后写成规则，以免再长；底层用 pstack。公开页标题是 “samwise by Lauren”。这和「代码库即记忆」是同一原则，不另写 skill，见 [codebase-as-memory.md](../skills/codebase-as-memory.md)。
+
+**原话（帖子）：**
+
+> it's a good day to do some gardening of your code! introducing my new @bot samwise
+>
+> he'll set you up with a regular routine to make your codebase more deterministic, verifiable, and token efficient for agents, and uses pstack under the hood
+
+来源：[2026-12-06 03:51](https://x.com/poteto/status/2129302748898484386)（帖子链到下面的公开页）
+
+**公开页描述（不是推文正文；推文卡片更短，以下引自公开页）：**
+
+> A codebase gardener. It notices weeds in incoming PRs, or in a codebase you ask it to run on, and turns every weed it pulls into a rule so it can't grow back.
+
+来源：[x.ai/bot/XVhPCRTLUKviN4Lr4-AlP](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP)
+
+跟帖只点明这是个名字玩笑（Samwise 在《指环王》里是园丁），没有再展开：
+
+> lol thank u for noticing (also samwise is a gardener!!)
+
+来源：[2026-12-06 03:59](https://x.com/poteto/status/2129304633516724588)
+
+同日 @donlinuxdev 发了一则使用报告。数字是该用户的自述，不是她给出的指标；她只回了一句认可。
+
+**第三方原话：**
+
+> samwise trimmed my tests from 1300 to just 500, trimmed a lot of repeated tests and tests against the framework or tools!!
+
+来源：[@donlinuxdev](https://x.com/donlinuxdev/status/2129334438332870880)
+
+她的回复：
+
+> super cool!
+
+来源：[2026-12-06 07:06](https://x.com/poteto/status/2129351704005214339)

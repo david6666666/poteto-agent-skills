@@ -8,6 +8,10 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-06 09:10 | centralized software factories are planned economies  bet on individual excellence instead | https://x.com/poteto/status/2129382835240710394 |
+| 2026-12-06 07:06 | super cool!（回应 @donlinuxdev 的使用报告；数字不是她的指标） | https://x.com/poteto/status/2129351704005214339 |
+| 2026-12-06 03:59 | lol thank u for noticing (also samwise is a gardener!!) | https://x.com/poteto/status/2129304633516724588 |
+| 2026-12-06 03:51 | it's a good day to do some gardening of your code! introducing my new @bot samwise | https://x.com/poteto/status/2129302748898484386 |
 | 2026-12-04 13:40 | this was a ton of fun!（引用 Latent Space / swyx 的 Grok Bot 1.0 深访） | https://x.com/poteto/status/2128726142148628828 |
 | 2026-12-04 13:35 | 转发 swyx：Deep Dive on Grok Bot 1.0 | https://x.com/poteto/status/2128724861879230593 |
 | 2026-12-04 15:18 | 转发 @davis7 受她启发的 agent 会话视频（仅索引，未做口播分析） | https://x.com/poteto/status/2128750754047611190 |
@@ -105,6 +109,7 @@
 
 | 日期 (UTC+8) | 说明 | 链接 |
 | --- | --- | --- |
+| 2026-12-06 03:51（她发帖给出） | 公开 bot 页 “samwise by Lauren”（页上描述，不是推文正文） | https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP |
 | 2026-11-19 05:00（发帖） | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
 | 2026-11-15 02:36（她转发） | AI Engineer 演讲视频页（本版未观看） | https://youtu.be/O_zcc6Xl12g |
 | 多次提及 | pstack 插件目录 | https://github.com/cursor/plugins/tree/main/pstack |
@@ -120,6 +125,7 @@
 
 | 说明 | 链接 |
 | --- | --- |
+| @donlinuxdev 自述 samwise 把测试从 1300 减到 500（她只回 “super cool!”，数字不是她的指标） | https://x.com/donlinuxdev/status/2129334438332870880 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |

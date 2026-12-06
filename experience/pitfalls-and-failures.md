@@ -30,6 +30,16 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 
 自动化（触发/日程 + cloud agents）是有用积木，但「解决方案就是扔进去越来越多 agent」既贵且在移动目标。见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。在高风险项目上，她也不认为「丢更多 agent」本身能解决问题。见 [2026-11-07 12:09](https://x.com/poteto/status/2118918782924308716)（该帖是对他人「dunk」的回应，核心句是：if the solution to high stakes projects is throwing more agents at …）。
 
+2026-12-06 她把同一立场收成两句，并引用已收录的 AIE 演讲预告（[2026-11-15 02:36](https://x.com/poteto/status/2121673563489140863)，见 [talk-all-code-is-slop.md](./talk-all-code-is-slop.md)）：
+
+**原话：**
+
+> centralized software factories are planned economies
+>
+> bet on individual excellence instead
+
+来源：[2026-12-06 09:10](https://x.com/poteto/status/2129382835240710394)
+
 ## 7. 形式化方法的边界与规格漂移
 
 Formal methods 不能证明规格本身正确；规格不是代码，存在 drift 风险，需要经验验证配对。定理证明与有界模型检测各有代价。见 [2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)。验证本身也是近似，仍可能错。见 [2026-10-12 08:09](https://x.com/poteto/status/2109436202554372476)。

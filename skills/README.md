@@ -18,3 +18,5 @@
 | `opt-in-short-skills.md` | 技能要短、选择加入，并用 eval 证明 | Latent Space 深访口播（见 [talk-grok-bot-1-0-deep-dive.md](../experience/talk-grok-bot-1-0-deep-dive.md)）及她的转发帖 [2128726142148628828](https://x.com/poteto/status/2128726142148628828) |
 
 未单独成文、但她命名过的 pstack 技能（`/statechart`、`/reframe`、`/poteto-mode` 等）见 [../experience/tools-and-stack.md](../experience/tools-and-stack.md)，避免在证据不足时编造步骤。
+
+2026-12-06 的 samwise（定期例行；让代码库更确定、可验证、对 agent 更省 token；拔掉的杂草写成规则；底层 pstack）不另开文件。原则已在 `codebase-as-memory.md`，可验证见 `verification-first-loop.md`，定期例行见 [automation-engineering.md](../experience/automation-engineering.md)。长注记在 [tools-and-stack.md](../experience/tools-and-stack.md) 第 7 节。

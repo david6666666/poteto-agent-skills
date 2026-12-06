@@ -38,6 +38,8 @@
 
 她后来说，**可以（尽管仍然很难）** 把代码库工程成「agent 默认就能写出好代码」。见 [2026-12-03 00:53](https://x.com/poteto/status/2128170764520260001)。若 agent 写出坏代码，她认为责任在人（环境与约束没设好）。见 [2026-10-11 23:06](https://x.com/poteto/status/2109299685982929063)、[2026-10-12 01:15](https://x.com/poteto/status/2109331984346652941)。
 
+2026-12-06 她公布的 samwise 把同一方向说成定期打理，目标是 make your codebase more deterministic, verifiable, and token efficient for agents。原话与「拔掉的杂草写成规则」见 [tools-and-stack.md](./tools-and-stack.md) 第 7 节。
+
 ## 3. 分层：约束 / 经验验证 / 形式化——单独都不完整
 
 **要点：** 她对 formal methods 持谨慎乐观：它不能证明代码没 bug，只能在一定假设下证明符合规格；规格来自人要什么，不是数学。人仍然要判断规格对不对。
