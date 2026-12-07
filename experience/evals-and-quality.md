@@ -52,6 +52,8 @@
 
 她也比较了定理证明（Lean、Dafny：覆盖规格内所有输入，但工作量大）与有界模型检测（CBMC、Kani：跑真实代码、避免漂移，但只检查有限步数，更擅长找 bug 而非证明没有 bug）。
 
+2026-12-06 她把「护栏要确定性」单独说成省 token 的办法，见下面第 10 节。
+
 `/statechart` 的主要目的，是让隐含状态机对人可读，从而在更高层审查「是否符合意图」。即便将来模型强到「一次打出无 bug 代码」，她仍认为 statechart 有助于确认 agent 理解了意图。
 
 **原话：**
@@ -138,8 +140,48 @@
 
 来源：[2026-12-04 05:08](https://x.com/poteto/status/2128597343419396354)（回答 docstring / 注释在 agent 时代是否仍是标准；问句不是她的原文）
 
-同日 05:01 的跟帖是一份可复制的审计与盲目消融 prompt，全文见 [prompts.md](./prompts.md) 第 3.5 节，此处不整段重复。
+同日 05:01 的跟帖是一份可复制的审计与盲目消融 prompt，全文见 [prompts.md](./prompts.md) 第 3.5 节，此处不整段重复。可复用步骤见 [ablate-agent-facing-text.md](../skills/ablate-agent-facing-text.md)。
+
+2026-12-07 她把 ADR 当成这条原则的一个具体例子，没有重讲 12-04 那一串。@andrewingram 写，对 agent 撰写的代码库，ADR 带来的问题远多于它解决的问题（原文 “waaay more problems”；[他的帖](https://x.com/andrewingram/status/2129588477800939900)，不是她的原文）。她先回：
+
+> agree
+
+来源：[2026-12-07 01:47](https://x.com/poteto/status/2129633934023770114)
+
+同一串里她接着说，应该用 eval 看 ADR 是在帮 agent 还是在害 agent，并引用自己 12-04 的那条非结构化文本帖：
+
+> wrote about it here. you should eval whether ADRs help or hurt your agents
+
+来源：[2026-12-07 01:59](https://x.com/poteto/status/2129636897622516071)，引用 [2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)。12-04 的审计 prompt 不在这里再抄。
+
+同日有人说用了她那份审计 prompt 之后，自己测得 token 少了 43%、同样的任务快了 30%。数字是该用户的自述，不是她给出的指标。对方原话里的实测句是：「用了土豆姐这个提示词之后，实测我的 Token 消耗量节约了 43%！！同样的任务完成速度还变快了 30%！」（[@KinGao476942](https://x.com/KinGao476942/status/2129583426621898869)）。她只回了：
+
+> 感谢实测！
+
+来源：[2026-12-07 03:45](https://x.com/poteto/status/2129663553351069733)
 
 ## 9. 这场对谈把 skill eval 讲得更具体
 
 2026-12-04 她转发的 Latent Space《Deep Dive on Grok Bot 1.0》里，把 skill eval、消融、跨模型家族评委和「人好读不等于 agent 更好」讲得更具体。细节与短摘见 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 4 节；可复用步骤见 [opt-in-short-skills.md](../skills/opt-in-short-skills.md)。本场没有给出公开数据集或指标，不编造数字。
+
+## 10. 确定性的约束和护栏，比一堆规则和 skill 更省 token
+
+**要点：** 2026-12-06 她在回复里把讲演中的一点再说了一遍：把约束和护栏做成确定性的，是省 token 的办法，而且远比堆一批规则和 skill 便宜。这和本文件第 2、3 节的分层，以及 [ablate-agent-facing-text.md](../skills/ablate-agent-facing-text.md) 里「能强制的先做成检查」是同一方向。
+
+**原话：**
+
+> i mention this in my talk, but making constraints and guardrails deterministic is a great way to save tokens - far cheaper than a bunch of rules and skills
+
+来源：[2026-12-06 16:48](https://x.com/poteto/status/2129498256610832769)
+
+同一天下午，有人问怎样让输出每次格式都一样。她指向已收录的长文，并说里面的 @bot 模板可以把工作流变成确定性代码。见 [automation-engineering.md](./automation-engineering.md) 第 4 节，不重讲那篇长文。
+
+## 11. 苦涩教训：僵硬流程大约六个月就会过时
+
+**要点：** 2026-12-07 她在工厂争论里补了一句 bitter lesson：模型大概会自己以类似工厂的方式干活，所以任何僵硬流程大约六个月就会过时。「六个月」是她当时的说法。这场争论的长帖在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
+
+**原话：**
+
+> yes! not to mention that the bitter lesson will probably mean that models will just do work in a factory-like way anyway, so any rigid process is going to be obsolete in 6 months
+
+来源：[2026-12-07 03:27](https://x.com/poteto/status/2129659058378453421)

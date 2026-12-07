@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -248,7 +248,7 @@
 >
 > 4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
 
-**来源：** 审计 prompt [2026-12-04 05:01](https://x.com/poteto/status/2128595523787431957)；原则帖 [2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)。
+**来源：** 审计 prompt [2026-12-04 05:01](https://x.com/poteto/status/2128595523787431957)；原则帖 [2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)。2026-12-07 她把 ADR 举成同一原则的例子，并说要 eval 它帮不帮 agent；短摘见 [evals-and-quality.md](./evals-and-quality.md) 第 8 节，不把 12-04 的 prompt 再抄一遍。
 
 ---
 

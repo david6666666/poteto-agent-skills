@@ -77,6 +77,22 @@ Cursor 被重写并成为 Grok Build 时，她描述了团队用法：Paul 先�
 
 有人把大规模 agent 生产叫做 factory，她更愿意称为「按触发或日程跑的自动化」，并提醒不要把「再堆一批 agent」当成解决方案。见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。2026-12-06 她又收成两句（集中式软件工厂是计划经济，押注个人卓越），原话见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节，该帖引用的仍是已收录的 AIE 预告 [2026-11-15 02:36](https://x.com/poteto/status/2121673563489140863)。
 
+2026-12-07 她把这场争论说完整：投资代码库、静态分析和验证，让代码和工作流自己治理自己；把工程师当成成本中心正是问题所在；她宁可要一小支 cracked 工程师，也不要一大群人被要求去用管理层定下的集中式流程。长帖、她对 centralized 的界定（核心基础设施由工程师定义，CTO/VPE 规定工作怎么做），以及「这个词该淘汰」「fire the CTO」「这些公司五年内可能不在了」，都在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节，此处不把长帖再抄一遍。
+
+管理上她反对给工程师设 token 预算，并要让他们自己试验、把自己的手艺升级。这条回复同时引用了 Geoffrey Huntley 2026-10-09 的帖（[原帖](https://x.com/GeoffreyHuntley/status/2108484955437416543)，正文不是她的）：
+
+> let your engineers experiment with AI and upgrade their craft, don't impose token budgets on them
+
+来源：[2026-12-07 03:39](https://x.com/poteto/status/2129662071524725004)
+
+对方问大型非 cracked 团队的 CTO 会怎么选时，她只回了 [ghuntley.com/replaced/](https://ghuntley.com/replaced/)。页面标题是 “if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced”。Huntley 2026-10-09 的帖子也指向这篇文章。本仓库不转载文章正文，也不把文中的主张写成她的原话。来源：[2026-12-07 03:47](https://x.com/poteto/status/2129663962300260834)
+
+2026-12-06 09:24，有人问：如果每个开发者都让 agent 去盯服务器日志和客户工单，怎么避免多人同时做同一件事（[对方原帖](https://x.com/un_montagnard/status/2129385612667236592)，2026-12-06 09:21）。她的回答是沿用过去的办法，靠沟通：
+
+> the same way we did in the past, by communicating
+
+来源：[2026-12-06 09:24](https://x.com/poteto/status/2129386573150171546)
+
 Peter Yang 访谈的节目介绍里，引用了厨房隐喻、以及「先看 bot 工作并纠正 → 把有效做法写成 skill → 一次做对后改成 routine」的流程。该引述来自 [Peter 的发帖](https://x.com/petergyang/status/2104213287353356531)，她转发时只说一起聊了 Grok Bot 配置。本版**未观看**访谈视频，这些句子不作她已核实的逐字讲稿，仅作相关公开转述索引。见 [2026-09-28 01:24](https://x.com/poteto/status/2104260894004039831)。
 
 ## 7. 用 agent 团练做真实产品实验

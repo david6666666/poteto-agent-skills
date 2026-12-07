@@ -22,3 +22,5 @@
 > much better to make it obvious in code so no text is needed
 
 出处：[2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)，[2026-12-04 05:01](https://x.com/poteto/status/2128595523787431957)（Asia/Shanghai）
+
+2026-12-07 她把 ADR 当成这条原则的一个例子：先同意「ADR 对 agent 撰写的代码库弊大于利」，再写应该 eval ADR 是在帮还是在害 agent，并引用上面 12-04 的原则帖。原话与对方帖的界限见 [evals-and-quality.md](../experience/evals-and-quality.md) 第 8 节。本 skill 不为此另写步骤。

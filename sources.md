@@ -8,6 +8,29 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-07 07:18 | these companies may not exist in 5 years | https://x.com/poteto/status/2129717113413906588 |
+| 2026-12-07 06:07 | 转发 @kunchenguid：software factory 这个词几乎只被正在建造和售卖它的人使用（原文不是她写的） | https://x.com/poteto/status/2129699260832882856 |
+| 2026-12-07 06:07 | 💯（同意 @kunchenguid 那条；那句话不是她写的） | https://x.com/poteto/status/2129699172777603338 |
+| 2026-12-07 06:04 | yup. centralized factories are for teams that want to bring their pre-agent bureaucracy… | https://x.com/poteto/status/2129698467220197418 |
+| 2026-12-07 05:55 | fire the CTO for building such a team | https://x.com/poteto/status/2129696153935733057 |
+| 2026-12-07 05:51 | this is why the term just needs to go, it’s been so diffused as to be meaningless | https://x.com/poteto/status/2129695258489590050 |
+| 2026-12-07 03:47 | 只回了链接 https://ghuntley.com/replaced/（文章不是她写的） | https://x.com/poteto/status/2129663962300260834 |
+| 2026-12-07 03:45 | 感谢实测！（对方自称的 43% / 30% 不是她的指标） | https://x.com/poteto/status/2129663553351069733 |
+| 2026-12-07 03:39 | let your engineers experiment with AI and upgrade their craft, don't impose token budgets on them | https://x.com/poteto/status/2129662071524725004 |
+| 2026-12-07 03:31 | 转发 @ThePrimeagen 反对 software factories 的帖（原文不是她写的） | https://x.com/poteto/status/2129659987463168423 |
+| 2026-12-07 03:31 | yep. and it's trivial to setup KTLO agents these days, most harnesses let you do that | https://x.com/poteto/status/2129659946304442814 |
+| 2026-12-07 03:27 | yes! not to mention that the bitter lesson will probably mean that models will just do work in a factory-like way anyway… | https://x.com/poteto/status/2129659058378453421 |
+| 2026-12-07 01:59 | wrote about it here. you should eval whether ADRs help or hurt your agents | https://x.com/poteto/status/2129636897622516071 |
+| 2026-12-07 01:47 | agree（同意 @andrewingram 关于 ADR 的判断；那句不是她写的） | https://x.com/poteto/status/2129633934023770114 |
+| 2026-12-07 01:21 | what I mean is that engineers should define core infra, not management | https://x.com/poteto/status/2129627282386071756 |
+| 2026-12-07 01:13 | 转发 @theo 的 gardener 视频（仅索引，未观看；口播不是她的） | https://x.com/poteto/status/2129625326347284971 |
+| 2026-12-07 01:10 | that’s why in my talk i say to invest in your codebase, static analysis, verification… engineers don’t want a centralized factory, CTOs do | https://x.com/poteto/status/2129624509712138361 |
+| 2026-12-07 01:04 | i have said that pstack is a disappearing plugin（引语保留她写下的 on their on） | https://x.com/poteto/status/2129623012693725272 |
+| 2026-12-06 16:53 | this is a really nice skill!（称赞 @Ibelick 的 extract-taste；视频未观看） | https://x.com/poteto/status/2129499522242146793 |
+| 2026-12-06 16:48 | making constraints and guardrails deterministic is a great way to save tokens | https://x.com/poteto/status/2129498256610832769 |
+| 2026-12-06 13:24 | there's a @bot template in there that you can use to turn these workflows into deterministic code | https://x.com/poteto/status/2129446769574736124 |
+| 2026-12-06 09:55 | the models will not need centralized factories | https://x.com/poteto/status/2129394289289355290 |
+| 2026-12-06 09:24 | the same way we did in the past, by communicating | https://x.com/poteto/status/2129386573150171546 |
 | 2026-12-06 09:10 | centralized software factories are planned economies  bet on individual excellence instead | https://x.com/poteto/status/2129382835240710394 |
 | 2026-12-06 07:06 | super cool!（回应 @donlinuxdev 的使用报告；数字不是她的指标） | https://x.com/poteto/status/2129351704005214339 |
 | 2026-12-06 03:59 | lol thank u for noticing (also samwise is a gardener!!) | https://x.com/poteto/status/2129304633516724588 |
@@ -110,6 +133,7 @@
 | 日期 (UTC+8) | 说明 | 链接 |
 | --- | --- | --- |
 | 2026-12-06 03:51（她发帖给出） | 公开 bot 页 “samwise by Lauren”（页上描述，不是推文正文） | https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP |
+| 2026-10-09（Huntley 发帖；她于 2026-12-07 03:47 只回了链接） | 文章页标题：if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced。正文不是她的，本仓库不转载 | https://ghuntley.com/replaced/ |
 | 2026-11-19 05:00（发帖） | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
 | 2026-11-15 02:36（她转发） | AI Engineer 演讲视频页（本版未观看） | https://youtu.be/O_zcc6Xl12g |
 | 多次提及 | pstack 插件目录 | https://github.com/cursor/plugins/tree/main/pstack |
@@ -126,6 +150,20 @@
 | 说明 | 链接 |
 | --- | --- |
 | @donlinuxdev 自述 samwise 把测试从 1300 减到 500（她只回 “super cool!”，数字不是她的指标） | https://x.com/donlinuxdev/status/2129334438332870880 |
+| @ZoharEiny 引用她 2026-12-06 09:10 的工厂两句并表示不同意（上下文，不是她的原文） | https://x.com/ZoharEiny/status/2129603322252304652 |
+| @ZoharEiny 问大型非 cracked 团队的 CTO 会选集中式工厂还是个人卓越（提问，不是她的原文） | https://x.com/ZoharEiny/status/2129658987880607871 |
+| @andrewingram：ADRs cause waaay more problems than they solve for agent-authored codebases（她只回了 agree，这句不是她写的） | https://x.com/andrewingram/status/2129588477800939900 |
+| @karrisaarinen：工厂留给低创造性的杂务（她回了 KTLO agent 那句；范围划分是他的） | https://x.com/karrisaarinen/status/2129481373199343979 |
+| Geoffrey Huntley 2026-10-09 的帖，她在 2026-12-07 03:39 引用；帖子正文不是她的 | https://x.com/GeoffreyHuntley/status/2108484955437416543 |
+| @KinGao476942 自述用她的审计 prompt 后 token 少 43%、快 30%（她只回 “感谢实测！”，数字不是她的指标） | https://x.com/KinGao476942/status/2129583426621898869 |
+| @kunchenguid：the term "software factory" is almost only being used by people building and selling software factories（她回了 💯 并转发，原文不是她写的） | https://x.com/kunchenguid/status/2129691000952279073 |
+| @theo 的 gardener 视频帖（她于 2026-12-07 01:13 转发；未观看，口播不是她的） | https://x.com/theo/status/2129511998375555301 |
+| @ThePrimeagen 反对 software factories 的帖（她于 2026-12-07 03:31 转发，没有另加文字） | https://x.com/ThePrimeagen/status/2128938921732309390 |
+| @Ibelick 的 extract-taste skill 演示（她于 2026-12-06 16:53 称赞；视频未观看） | https://x.com/Ibelick/status/2128766346716500384 |
+| @un_montagnard 问怎样避免多个开发者的 agent 同时做同一件事（她回了 by communicating） | https://x.com/un_montagnard/status/2129385612667236592 |
+| @Bsoutherland23 问怎样让 AI 每次格式都一样（她指向已收录长文里的 @bot 模板，不重讲全文） | https://x.com/Bsoutherland23/status/2129236463787077968 |
+| @shreyas1009：个人卓越可以贡献进集中式工厂（她回了 the models will not need centralized factories） | https://x.com/shreyas1009/status/2129389700171612667 |
+| @BrandonTam29：大型组织里很多人在 coast，不能靠个人卓越（她回了 these companies may not exist in 5 years；判断是对方的） | https://x.com/BrandonTam29/status/2129679026268893569 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |

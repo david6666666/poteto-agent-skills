@@ -68,7 +68,7 @@ Matt 把采用路径分成三档，并说第一档「就是 Lauren 说的：先�
 
 > I actually feel that in the long term that skill plugin's gonna shrink and shrink and shrink. Maybe I'll even delete skills because the models just get more capable. But I think where … we've spent a lot of our time is, like, actually reading some of the code and thinking about our architecture, and that's kind of why we're able to move so fast.
 
-（约 16:13。）后文她又说，也许一两年后 pstack 会变成「正在消失的插件」。这和已有笔记里「skill 是加分项、验证与代码约束更根本」是同一方向，本场把「模型变强后主动删 skill」说得更明确。
+（约 16:13。）后文她又说，也许一两年后 pstack 会变成「正在消失的插件」。这和已有笔记里「skill 是加分项、验证与代码约束更根本」是同一方向，本场把「模型变强后主动删 skill」说得更明确。2026-12-07 她在帖子里又说了一遍：disappearing plugin，临时补丁，直到模型自己会做；原话和她写下的拼写见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。
 
 她当前最喜欢的一条是 `/in-your-own-words`：大约一句话，让 agent 用自己的话复述你刚说的内容。原因是 agent 已经能默认写出不错的代码，瓶颈变成意图——它是否真听懂、是否在做对的事。她做游戏配乐、自己没有音乐词汇时，也常用这条来核对。主持人把这称作给 coding agent 最被低估的建议之一：模型能连续干几小时甚至几天时，先确认它理解你要什么。已有 skill 见 [align-intent.md](../skills/align-intent.md)；原帖出处仍以 2026-10-14、2026-11-01 为准，本场是她再次亲口展开。
 

@@ -145,6 +145,15 @@
 - 「三天只用 Grok Bot 速通开公司」预告：https://x.com/poteto/status/2099875666313527436 ，广播链 https://x.com/i/broadcasts/1AxRnZbVpjaxl  
 本版未拉取直播回放文件。
 
+## E. 本次监测：只索引、未观看
+
+下面两条都不是她的口播。本版没有下载、没有看画面，也没有做转写。
+
+| 日期 (UTC+8) | 她的帖 | 说明 |
+| --- | --- | --- |
+| 2026-12-07 01:13 | 转发 https://x.com/poteto/status/2129625326347284971 | 原帖是 [@theo 的 gardener 视频](https://x.com/theo/status/2129511998375555301)。仅索引。她在 2026-12-06 已经把 samwise 叫做 gardener，见 [tools-and-stack.md](./experience/tools-and-stack.md) 第 7 节；那条跟帖不是本视频的内容。 |
+| 2026-12-06 16:53 | https://x.com/poteto/status/2129499522242146793 | 她只写了 “this is a really nice skill!”，引用 [@Ibelick 的 extract-taste 演示](https://x.com/Ibelick/status/2128766346716500384)。原帖带短视频。仅索引，未做内容分析。 |
+
 ## 检索覆盖说明
 
-对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。
+对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。2026-12-07 监测在上面 E 节只加了两条索引：她转发的 @theo gardener 视频，以及她称赞的 extract-taste 短片。两条都未观看。

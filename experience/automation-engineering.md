@@ -67,6 +67,14 @@
 
 来源：[2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)
 
+2026-12-06 有人问怎样让 AI 每次都交出相同格式（工作底稿、信函、财务报表、幻灯片一类）。对方写自己已经把规则写进 markdown，并把成品样例放进 skill 和 agent 参考文件（[对方原帖](https://x.com/Bsoutherland23/status/2129236463787077968)）。她指向已经收录的长文《Automate Anything with Grok Bot》，不在这里重讲全文，并说里面有一个 @bot 模板，可以把这些工作流变成确定性代码，从而每次得到同样的结果。
+
+**原话：**
+
+> i wrote a post about this! there's a @bot template in there that you can use to turn these workflows into deterministic code - which gives you the same results every time
+
+来源：[2026-12-06 13:24](https://x.com/poteto/status/2129446769574736124)，指向 [2026-11-19 05:00](https://x.com/poteto/status/2123159537016533493)
+
 ## 5. 一个可复制的「反馈 → 修复 → 合并」闭环
 
 她公开过自己日常使用的闭环（Grok Bot + Linear + Cursor 云端 agent + pstack + 小规模 swarm）：
@@ -94,3 +102,13 @@
 来源：[2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)
 
 她另推荐用 Andy Grove 的《High Output Management》来理解如何管理 agents。见 [2026-12-01 06:09](https://x.com/poteto/status/2127525487660683349)。
+
+## 7. KTLO 杂务：多数 harness 已经能直接搭
+
+**要点：** 2026-12-07 @karrisaarinen 把工厂留给低创造性的活：修 bug、推文档、做素材、维护、杂务和扩写（[他的帖](https://x.com/karrisaarinen/status/2129481373199343979)，范围是他划的）。她同意，并补了一句：现在搭 KTLO agent 很简单，多数 harness 都允许这样做。集中式工厂争论的长帖在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
+
+**原话：**
+
+> yep. and it's trivial to setup KTLO agents these days, most harnesses let you do that
+
+来源：[2026-12-07 03:31](https://x.com/poteto/status/2129659946304442814)

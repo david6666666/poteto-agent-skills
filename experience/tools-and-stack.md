@@ -44,6 +44,18 @@
 
 随着模型变强，她在做 **pruning**：skill 写得更短。见 [2026-11-21 01:03](https://x.com/poteto/status/2123824683862855898)（「lots of pruning, skills are now much shorter」）。她也曾表示，随着模型更聪明，多数 pstack skill 可能压缩成简短原则或工作流。
 
+2026-12-07 她在回复里把同一方向说成：pstack 是一个正在消失的插件，会一直缩到一个不剩；可以看成临时补丁，直到模型自己就会做这些事。引语按她写下的拼写保留，包括 “on their on”。这和 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 3 节里「也许一两年后变成正在消失的插件」是同一判断的帖子版。确定性护栏比堆 skill 更省 token，见 [evals-and-quality.md](./evals-and-quality.md) 第 10 节。
+
+**原话：**
+
+> i have said that pstack is a disappearing plugin
+>
+> it will shrink more and more until there are none left
+>
+> you can think of it as a temporary patch until the models naturally do these things on their on
+
+来源：[2026-12-07 01:04](https://x.com/poteto/status/2129623012693725272)
+
 入门技能 `/poteto-help`：不清楚 pstack 能帮什么时先跑它。见 [2026-10-06 01:17](https://x.com/poteto/status/2107158163145576902)。
 
 ## 3. 本版能从原帖核对到的 pstack skill / 模式

@@ -40,6 +40,62 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 
 来源：[2026-12-06 09:10](https://x.com/poteto/status/2129382835240710394)
 
+同日 09:55，有人说个人卓越可以贡献进那座集中式工厂（[对方原帖](https://x.com/shreyas1009/status/2129389700171612667)，不是她的原文）。她补了一句：
+
+> the models will not need centralized factories
+
+来源：[2026-12-06 09:55](https://x.com/poteto/status/2129394289289355290)
+
+2026-12-07 这场争论的中心，是她回复 @ZoharEiny 的长帖。对方引用了上面 09:10 那两句并表示不同意，主张把 coding agent 当成集中式工厂里的共享基础设施（[他的帖](https://x.com/ZoharEiny/status/2129603322252304652)，不是她的原文）。她的回复是长帖全文：
+
+**原话：**
+
+> that’s why in my talk i say to invest in your codebase, static analysis, verification to let your code and workflows govern themselves
+>
+> thinking of engineers as a cost center is precisely the problem. I would rather have a small team of cracked engineers than a large one forced to use some centralized workflow defined by management
+>
+> engineers don’t want a centralized factory, CTOs do
+
+来源：[2026-12-07 01:10](https://x.com/poteto/status/2129624509712138361)
+
+她随后向 @zachlloydtweets 说明自己说的 centralized 是谁来规定工作方式：
+
+> what I mean is that engineers should define core infra, not management. i mean centralized in that your CTO/VPE decides how work gets done
+
+来源：[2026-12-07 01:21](https://x.com/poteto/status/2129627282386071756)
+
+对方接着问：若是大型、并非全是 cracked 工程师的团队，CTO 会选集中式工厂还是个人卓越（[提问](https://x.com/ZoharEiny/status/2129658987880607871)，不是她的原文）。她先只回了一篇文章链接，见 [team-and-process.md](./team-and-process.md) 第 6 节；后又写：
+
+> fire the CTO for building such a team
+
+来源：[2026-12-07 05:55](https://x.com/poteto/status/2129696153935733057)
+
+2026-12-07 04:47 有人接着说，多数公司并没有清一色的 cracked 工程师，大型组织里很多人在 coast，个人卓越对这种组织不可行（[对方原帖](https://x.com/BrandonTam29/status/2129679026268893569)，判断是对方的）。她的回复是：
+
+> these companies may not exist in 5 years
+
+来源：[2026-12-07 07:18](https://x.com/poteto/status/2129717113413906588)
+
+同一串里她还写，集中式工厂是把 agent 出现之前的官僚作风带进 agent 时代；最好的软件仍然来自最熟练的建造者。地板在升高，天花板也在升高：
+
+> yup. centralized factories are for teams that want to bring their pre-agent bureaucracy into their agentic era
+>
+> but the best software has and always will be made by the most skilled builders. the floor is rising, but so is the ceiling
+
+来源：[2026-12-07 06:04](https://x.com/poteto/status/2129698467220197418)
+
+她认为这个词本身已经被用滥，希望讨论的是新的积木和原语：
+
+> this is why the term just needs to go, it’s been so diffused as to be meaningless. it is the web 2.0 of the agentic era
+>
+> it’s just software engineering evolving and i wish we would talk about the new building blocks and primitives rather than sell factories
+
+来源：[2026-12-07 05:51](https://x.com/poteto/status/2129695258489590050)
+
+苦涩教训，以及「任何僵硬流程大约六个月就会过时」，原话在 [evals-and-quality.md](./evals-and-quality.md) 第 11 节。低创造性杂务可以交给 KTLO agent，见 [automation-engineering.md](./automation-engineering.md) 第 7 节。把约束做成确定性的以省 token、以及用 eval 判断 ADR 有没有帮助，见同文件第 10 节和第 8 节。pstack 会收缩到消失，见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。
+
+同日 03:31 她转发了 @ThePrimeagen 反对 software factories 的帖，没有另加文字（[她的转发](https://x.com/poteto/status/2129659987463168423)，[原帖](https://x.com/ThePrimeagen/status/2128938921732309390)）。06:07 她用 💯 表示同意，并转发了 @kunchenguid 的说法：这个词几乎只被正在建造和售卖 software factory 的人使用。那句话是对方写的（[她的回复](https://x.com/poteto/status/2129699172777603338)，[她的转发](https://x.com/poteto/status/2129699260832882856)，[原帖](https://x.com/kunchenguid/status/2129691000952279073)）。
+
 ## 7. 形式化方法的边界与规格漂移
 
 Formal methods 不能证明规格本身正确；规格不是代码，存在 drift 风险，需要经验验证配对。定理证明与有界模型检测各有代价。见 [2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)。验证本身也是近似，仍可能错。见 [2026-10-12 08:09](https://x.com/poteto/status/2109436202554372476)。
