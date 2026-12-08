@@ -112,3 +112,5 @@
 > yep. and it's trivial to setup KTLO agents these days, most harnesses let you do that
 
 来源：[2026-12-07 03:31](https://x.com/poteto/status/2129659946304442814)
+
+2026-12-08 的清单把反馈环（CI、可复现构建、沙箱、快的测试循环、evals）列成让上面这些检查能被 agent 用起来的一层。标题和短摘在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节，不重抄细项。

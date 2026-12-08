@@ -8,6 +8,29 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-08 08:47 | when its ready™ (hopefully soon) | https://x.com/poteto/status/2130101816016953729 |
+| 2026-12-08 08:45 | yep, i'm making a new programming language to fix this | https://x.com/poteto/status/2130101474701324401 |
+| 2026-12-08 08:44 | your codebase is the shared memory for your team | https://x.com/poteto/status/2130101150418346219 |
+| 2026-12-08 08:33 | 🎯（同意 @GergelyOrosz 关于 FDE 的猜测；那句不是她写的） | https://x.com/poteto/status/2130098368341000695 |
+| 2026-12-08 08:17 | grok @bot and grok @build projects solve this for you natively | https://x.com/poteto/status/2130094254751965591 |
+| 2026-12-08 07:20 | create your own suite of evals on all of the unstructured text | https://x.com/poteto/status/2130080052738203742 |
+| 2026-12-08 07:07 | any software or tool could be called a part of a factory | https://x.com/poteto/status/2130076668438200546 |
+| 2026-12-08 07:00 | why not use Pages in grok bot? | https://x.com/poteto/status/2130074928355434618 |
+| 2026-12-08 06:59 | you can use any model in grok @build btw, not just grok models | https://x.com/poteto/status/2130074724189303104 |
+| 2026-12-08 06:48 | is a lint rule a factory? is an eval a factory? | https://x.com/poteto/status/2130071904333484180 |
+| 2026-12-08 06:03 | ooooo must watch（直播预告不是她的；未观看） | https://x.com/poteto/status/2130060536603869441 |
+| 2026-12-08 05:59 | your choice of programming language is a form of a harness | https://x.com/poteto/status/2130059661785133223 |
+| 2026-12-08 05:57 | software engineering | https://x.com/poteto/status/2130059137123807518 |
+| 2026-12-08 05:32 | ah forgot to add statecharts and state machines to my list | https://x.com/poteto/status/2130052859177881847 |
+| 2026-12-08 05:31 | i have an eval suite where i measure how well they can write potetolang | https://x.com/poteto/status/2130052681280434425 |
+| 2026-12-08 05:26 | we have been starting to write more TLA+ and Lean specs | https://x.com/poteto/status/2130051332526489634 |
+| 2026-12-08 05:14 | 清单下的图，图上的字是 wait "software factory" is just good software engineering? | https://x.com/poteto/status/2130048297712636033 |
+| 2026-12-08 05:08 | here's the last thing i'll say about "software factory"… 七类清单 | https://x.com/poteto/status/2130046873268334977 |
+| 2026-12-08 04:56 | potetolang is my working title | https://x.com/poteto/status/2130043797228908683 |
+| 2026-12-08 04:55 | a vague marketing term to sell you a product | https://x.com/poteto/status/2130043464859476063 |
+| 2026-12-08 04:35 | they do, which is why im making a new one | https://x.com/poteto/status/2130038420743618656 |
+| 2026-12-08 04:25 | not yet, we are still exploring what multiplayer directly in grok bot would look like | https://x.com/poteto/status/2130036092456018224 |
+| 2026-12-08 04:18 | we rewrote all of cursor and made it 3-10x faster across multiple metrics | https://x.com/poteto/status/2130034239722971458 |
 | 2026-12-07 07:18 | these companies may not exist in 5 years | https://x.com/poteto/status/2129717113413906588 |
 | 2026-12-07 06:07 | 转发 @kunchenguid：software factory 这个词几乎只被正在建造和售卖它的人使用（原文不是她写的） | https://x.com/poteto/status/2129699260832882856 |
 | 2026-12-07 06:07 | 💯（同意 @kunchenguid 那条；那句话不是她写的） | https://x.com/poteto/status/2129699172777603338 |
@@ -164,6 +187,22 @@
 | @Bsoutherland23 问怎样让 AI 每次格式都一样（她指向已收录长文里的 @bot 模板，不重讲全文） | https://x.com/Bsoutherland23/status/2129236463787077968 |
 | @shreyas1009：个人卓越可以贡献进集中式工厂（她回了 the models will not need centralized factories） | https://x.com/shreyas1009/status/2129389700171612667 |
 | @BrandonTam29：大型组织里很多人在 coast，不能靠个人卓越（她回了 these companies may not exist in 5 years；判断是对方的） | https://x.com/BrandonTam29/status/2129679026268893569 |
+| @build：Grok Build agents are now multiplayer by default（她 2026-12-08 04:18 引用；公告不是她写的） | https://x.com/build/status/2130018821020987417 |
+| @ryanflorence 问 grok bot 的多人是否已经可用（她回了 not yet；问句不是她的） | https://x.com/ryanflorence/status/2130035243172376757 |
+| @giorgiopiatti 问团队里不同的 agent 偏好要不要写进 AGENTS.md 或 skill（她回了 codebase is the shared memory；问句不是她的） | https://x.com/giorgiopiatti/status/2130060941085573546 |
+| @zach_bai：不该把这场变化又叫回 just software engineering（她回了 precision matters；判断是他的） | https://x.com/zach_bai/status/2130067387395539335 |
+| @AdamThyer 问有没有比 software factory 更广的叫法（她只回了 software engineering） | https://x.com/AdamThyer/status/2130054214638579987 |
+| @0xblacklight：vscode 或 cursor 也可以算工厂的一个部件（她回了 any software or tool；这句是他的） | https://x.com/0xblacklight/status/2130073580734185544 |
+| @GergelyOrosz 关于 FDE 与软件工程基本功的猜测（她只回了 🎯；猜测是他的） | https://x.com/GergelyOrosz/status/2130094538043641942 |
+| @tomus_sherman 用流水线比喻追问工厂还缺什么（她指向 projects；比喻是他的） | https://x.com/tomus_sherman/status/2130084399819673724 |
+| @johncrickett：编程语言是否还重要，以及 Fortran 的比方（她回了 they do, which is why im making a new one；比方是他的） | https://x.com/johncrickett/status/2129976982297587723 |
+| @ALL_Jonah 问工作标题（她回了 potetolang is my working title） | https://x.com/ALL_Jonah/status/2130042742789087621 |
+| @codenameirvin：When are we getting potetolang?（她回了 when its ready™；问句不是她的） | https://x.com/codenameirvin/status/2130067146638061832 |
+| @syntaxgeek_：新语言会有 zero model-trained alignment（她回了 eval suite；这句是他的判断，不是她的测量） | https://x.com/syntaxgeek_/status/2130051285671899459 |
+| @EliottTeiss 担心 TLA 证明和代码对不上，并提到 Kani（她回了 making a new programming language；语言设计不是这句问帖） | https://x.com/EliottTeiss/status/2130071136994242857 |
+| @musashi_dev 把 factory 写成 agent-native codebase 的长帖（她转发，原文不是她的，不转载） | https://x.com/musashi_dev/status/2130035999786852628 |
+| @bot 的 Pages 短片公告（她转发；功能描述不是她写的，未观看） | https://x.com/bot/status/2130059351486570836 |
+| @dexhorthy 的 UI 形式化验证 / 性质测试直播预告（她只写了 ooooo must watch；未观看） | https://x.com/dexhorthy/status/2130050508668952936 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |

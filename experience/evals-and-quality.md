@@ -40,6 +40,12 @@
 
 2026-12-06 她公布的 samwise 把同一方向说成定期打理，目标是 make your codebase more deterministic, verifiable, and token efficient for agents。原话与「拔掉的杂草写成规则」见 [tools-and-stack.md](./tools-and-stack.md) 第 7 节。
 
+2026-12-08 她把代码库说成团队的共享记忆。个人可以按自己的方式提示 agent、用自己的工作流或 skill，但确定性检查要保住每一种贡献者的质量，包括写代码的设计师和 PM。对方问的是：团队里大家对回复风格、审查策略、任务拆分偏好不同，尤其有人想把偏好全写进 AGENTS.md 或 skill（[问帖](https://x.com/giorgiopiatti/status/2130060941085573546)，不是她的原文）。
+
+> your codebase is the shared memory for your team, you can prompt your agent in anyway you like and use whatever workflows or skills you want but having deterministic checks ensures a standard quality across every builder - even designers and PMs contributing code
+
+来源：[2026-12-08 08:44](https://x.com/poteto/status/2130101150418346219)。“in anyway” 按原帖保留。
+
 ## 3. 分层：约束 / 经验验证 / 形式化——单独都不完整
 
 **要点：** 她对 formal methods 持谨慎乐观：它不能证明代码没 bug，只能在一定假设下证明符合规格；规格来自人要什么，不是数学。人仍然要判断规格对不对。
@@ -160,6 +166,12 @@
 
 来源：[2026-12-07 03:45](https://x.com/poteto/status/2129663553351069733)
 
+2026-12-08 她又把同一件事说成：可以对仓库里全部非结构化文本（rules、skills、docs）自己做一套 eval，看它是在帮 agent 还是在害 agent。没有附分数：
+
+> i do mention evals, you can create your own suite of evals on all of the unstructured text you have in your repo (rules, skills, docs) to see whether it improves or hurts agent performance
+
+来源：[2026-12-08 07:20](https://x.com/poteto/status/2130080052738203742)
+
 ## 9. 这场对谈把 skill eval 讲得更具体
 
 2026-12-04 她转发的 Latent Space《Deep Dive on Grok Bot 1.0》里，把 skill eval、消融、跨模型家族评委和「人好读不等于 agent 更好」讲得更具体。细节与短摘见 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 4 节；可复用步骤见 [opt-in-short-skills.md](../skills/opt-in-short-skills.md)。本场没有给出公开数据集或指标，不编造数字。
@@ -176,6 +188,8 @@
 
 同一天下午，有人问怎样让输出每次格式都一样。她指向已收录的长文，并说里面的 @bot 模板可以把工作流变成确定性代码。见 [automation-engineering.md](./automation-engineering.md) 第 4 节，不重讲那篇长文。
 
+2026-12-08 的清单把同一方向说成：这些技术大多是把 agent 的判断推进确定性。原话和七个标题在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节，这里不重抄。
+
 ## 11. 苦涩教训：僵硬流程大约六个月就会过时
 
 **要点：** 2026-12-07 她在工厂争论里补了一句 bitter lesson：模型大概会自己以类似工厂的方式干活，所以任何僵硬流程大约六个月就会过时。「六个月」是她当时的说法。这场争论的长帖在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
@@ -185,3 +199,41 @@
 > yes! not to mention that the bitter lesson will probably mean that models will just do work in a factory-like way anyway, so any rigid process is going to be obsolete in 6 months
 
 来源：[2026-12-07 03:27](https://x.com/poteto/status/2129659058378453421)
+
+## 12. potetolang：用 eval 看模型会不会写她的语言
+
+**要点：** 2026-12-08 她说自己在做一门新的编程语言，工作标题叫 potetolang，并说还没好。帖子没有写语法、类型或编译器的实现。有人问编程语言是否还重要，并用「愿不愿意从此只用 Fortran」作比方（[问帖](https://x.com/johncrickett/status/2129976982297587723)，比方是他的）。她回：还重要，所以她在做一门新的。又有人问工作标题（[问帖](https://x.com/ALL_Jonah/status/2130042742789087621)），她说 potetolang。再有人问什么时候能用（[问帖](https://x.com/codenameirvin/status/2130067146638061832)，问句不是她的）。
+
+**原话：**
+
+> they do, which is why im making a new one
+
+来源：[2026-12-08 04:35](https://x.com/poteto/status/2130038420743618656)
+
+> potetolang is my working title
+
+来源：[2026-12-08 04:56](https://x.com/poteto/status/2130043797228908683)
+
+> when its ready™ (hopefully soon)
+
+来源：[2026-12-08 08:47](https://x.com/poteto/status/2130101816016953729)。“its” 按原帖，没有撇号。
+
+她还把语言选择说成 agent 的一种 harness。这句没有展开语言本身：
+
+> btw if you think about it, your choice of programming language is a form of a harness for your agent too
+
+来源：[2026-12-08 05:59](https://x.com/poteto/status/2130059661785133223)
+
+@syntaxgeek_ 写，一门全新的语言没有模型训练过的对齐，并问新语料的成本怎么算（[他的帖](https://x.com/syntaxgeek_/status/2130051285671899459)，「zero model-trained alignment」是他的判断，不是她的测量）。她的回复是：前沿模型写她的语言出乎意料地行；她有一套 eval，看模型能把 potetolang 写成什么样，再据此改语言设计和带有帮助信息的编译器诊断。帖子没有给出分数、样例或诊断文案。她另写，模型智能会泛化到分布外，这件事容易被忘掉：
+
+> frontier models are surprisingly capable at writing my language! i have an eval suite where i measure how well they can write potetolang and i make improvements to the language design & compiler diagnostics with helpful messages that way
+
+> model intelligence generalizes out of distribution, something that people tend to forget
+
+来源：[2026-12-08 05:31](https://x.com/poteto/status/2130052681280434425)
+
+同日她还回 @EliottTeiss：自己在做一门新语言来解决这件事。对方担心的是 TLA 证明和代码实现对不上，并提到从代码生成证明、Kani 这些（[他的帖](https://x.com/EliottTeiss/status/2130071136994242857)，不是她的语言设计）。她没有在回复里说明语法或语义：
+
+> yep, i'm making a new programming language to fix this
+
+来源：[2026-12-08 08:45](https://x.com/poteto/status/2130101474701324401)

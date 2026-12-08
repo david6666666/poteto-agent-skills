@@ -65,11 +65,35 @@ Cursor 被重写并成为 Grok Build 时，她描述了团队用法：Paul 先�
 
 来源：[2026-12-01 02:48](https://x.com/poteto/status/2127474814063645003)
 
+2026-12-08 她又给出一组她自己的数字：在一个 multiplayer 项目里重写了整个 cursor，多项指标上快了 3-10 倍，一个聊天里 28 个人，前后 69 天。这是她帖子里的说法，本仓库没有另做测量。「3-10x」「28」「69」都按原帖，不改成别的数。她引用的 @build 公告说 Grok Build 的 agent 现在默认就是多人的；那句是 @build 写的，不是她的（[公告](https://x.com/build/status/2130018821020987417)）。
+
+**原话：**
+
+> multiplayer agents are one of the best features in both grok @bot and @build!
+
+> fun fact: we rewrote all of cursor and made it 3-10x faster across multiple metrics in a single multiplayer project, with 28 people in a single chat over 69 days
+
+> standups and planning meetings are a thing of the past!
+
+来源：[2026-12-08 04:18](https://x.com/poteto/status/2130034239722971458)
+
+同一串里有人问 grok bot 这边的多人是否已经可用（[问帖](https://x.com/ryanflorence/status/2130035243172376757)，不是她的原文）。她说还在探索 grok bot 里直接做多人会长什么样；可以走 Slack，并且记忆应该会让它更聪明：
+
+> not yet, we are still exploring what multiplayer directly in grok bot would look like. but yeah you can go through slack, and it should have memories that make it smarter.
+
+来源：[2026-12-08 04:25](https://x.com/poteto/status/2130036092456018224)
+
 ## 5. 把高质量 bot 共享给同事
 
 团队计划下，把 bot 放到 Slack，复用团队已维护的高质量 bot 与工作流。见 [2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)、[2026-09-29 04:07](https://x.com/poteto/status/2104664283808428165)。验证类 skill 也可以在向同一代码库贡献的人之间共享。见 [2026-10-03 02:08](https://x.com/poteto/status/2106084005682790549)。
 
 项目组织上，她倾向「一个真实项目对应一个 Project」，例如 grok bot 的性能改进、React 升级各用独立 Project。见 [2026-09-12 14:25](https://x.com/poteto/status/2098659341054398514)。
+
+2026-12-08 她把团队 bot 再说成分享专长的办法：她自己会用别人做好的 bot，从数据 bot 到领域专家搭的 GTM bot，让自己的 bot 拿到高质量上下文。数字见上一节，不在这里重复。
+
+> team bots in grok @bot are also an incredible way of sharing your expertise with your whole team.
+
+来源：同上，[2026-12-08 04:18](https://x.com/poteto/status/2130034239722971458)
 
 ## 6. 管理 agents 的隐喻：经理，而不是「软件工厂」
 

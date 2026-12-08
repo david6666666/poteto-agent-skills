@@ -92,13 +92,85 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 
 来源：[2026-12-07 05:51](https://x.com/poteto/status/2129695258489590050)
 
-苦涩教训，以及「任何僵硬流程大约六个月就会过时」，原话在 [evals-and-quality.md](./evals-and-quality.md) 第 11 节。低创造性杂务可以交给 KTLO agent，见 [automation-engineering.md](./automation-engineering.md) 第 7 节。把约束做成确定性的以省 token、以及用 eval 判断 ADR 有没有帮助，见同文件第 10 节和第 8 节。pstack 会收缩到消失，见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。
+苦涩教训，以及「任何僵硬流程大约六个月就会过时」，原话在 [evals-and-quality.md](./evals-and-quality.md) 第 11 节。低创造性杂务可以交给 KTLO agent，见 [automation-engineering.md](./automation-engineering.md) 第 7 节。把约束做成确定性的以省 token、以及用 eval 判断 ADR 有没有帮助，见同文件第 10 节和第 8 节。pstack 会收缩到消失，见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。2026-12-08 的清单在本节末尾，不另开 skill。
 
 同日 03:31 她转发了 @ThePrimeagen 反对 software factories 的帖，没有另加文字（[她的转发](https://x.com/poteto/status/2129659987463168423)，[原帖](https://x.com/ThePrimeagen/status/2128938921732309390)）。06:07 她用 💯 表示同意，并转发了 @kunchenguid 的说法：这个词几乎只被正在建造和售卖 software factory 的人使用。那句话是对方写的（[她的回复](https://x.com/poteto/status/2129699172777603338)，[她的转发](https://x.com/poteto/status/2129699260832882856)，[原帖](https://x.com/kunchenguid/status/2129691000952279073)）。
+
+2026-12-08 05:08 她说这是自己关于 “software factory” 要说的最后一次，并贴出一份从 AIE 演讲里抽出来的清单，让工程师去问自己的 agent、自己学、自己写进代码库。原帖每条标题下还有细项，这里不整段重抄。她给出的七个标题是：
+
+> 1. Codebase shape (the right thing is the easy thing)
+> 2. Static analysis (catches problems before anything runs)
+> 3. Testing (checks behavior on examples)
+> 4. Formal methods (proves behavior on all inputs)
+> 5. Runtime (checks what actually happens in production)
+> 6. The feedback loop (what makes all of the above usable by agents)
+> 7. Agent judgment
+
+**原话：**
+
+> here's the last thing i'll say about "software factory" - a term that has been so semantically diffused to become a meaningless weasel word.
+
+> most of these techniques push agent judgment into determinism, leading to more predictable results, and much more token efficiency as your codebase governs itself.
+
+> there is a tiny sliver of things that require agent judgment in the form of rules or skills. these need to be eval-ed so you can rigorously confirm if they actually improve outcomes or not.
+
+> the best "factories" are the ones you build and design yourself with your own code!
+
+来源：[2026-12-08 05:08](https://x.com/poteto/status/2130046873268334977)。帖子指向的仍是已收录的 AIE 演讲 [YouTube](https://www.youtube.com/watch?v=O_zcc6Xl12g)。
+
+05:32 她补了一句，清单里漏了 statecharts 和 state machines。帖子没有写它们怎么接进上面七类：
+
+> ah forgot to add statecharts and state machines to my list
+
+来源：[2026-12-08 05:32](https://x.com/poteto/status/2130052859177881847)
+
+05:14 她在清单下面跟了一张图，没有另加文字。图上的句子是：wait "software factory" is just good software engineering? 来源：[2026-12-08 05:14](https://x.com/poteto/status/2130048297712636033)
+
+同日她继续说这个词不值得用。回复 @GergelyOrosz 时，拼写按原帖保留 “succumb”：
+
+> a vague marketing term to sell you a product. it was maybe useful in the beginning, but it has succumb to semantic diffusion and lost all meaning.
+
+> rules and skills and unstructured text should be reserved only for things that actually require agent judgment
+
+来源：[2026-12-08 04:55](https://x.com/poteto/status/2130043464859476063)
+
+@zach_bai 认为不该把这场变化又叫回 “just software engineering”，工厂比喻虽不完美，放弃给它起名显得懒（[他的帖](https://x.com/zach_bai/status/2130067387395539335)，不是她的原文）。她的回复是，工程里要精确，没人说得清 factory 指什么；lint、eval、agent harness 算不算工厂都说不清。代码本身没变，agent 只是替人写。用穿孔卡、编译语言，或用 markdown 让 agent 写（她加了引号里的 “probabilistic programming?”），到头来仍是软件工程：
+
+> is a lint rule a factory? is an eval a factory? is  an agent harness a factory?
+
+> whether you wrote code with punchcards, compiled languages, or in markdown with agents ("probabilistic programming?"), it's still software engineering at the end of the day
+
+来源：[2026-12-08 06:48](https://x.com/poteto/status/2130071904333484180)。引语里 “is” 和 “an” 之间的两个空格按原帖保留。
+
+@AdamThyer 说还是需要一个词才能讨论，并问她能不能给一个比 software factory 更广的叫法；米其林厨房是他转述她用过的比喻（[他的帖](https://x.com/AdamThyer/status/2130054214638579987)，不是她的原文）。她只回了两个词：
+
+> software engineering
+
+来源：[2026-12-08 05:57](https://x.com/poteto/status/2130059137123807518)
+
+@0xblacklight 说在某种定义下，vscode 或 cursor 也可以算工厂的一个部件（[他的帖](https://x.com/0xblacklight/status/2130073580734185544)，不是她的原文）。她回，按这个定义任何软件或工具都能算进去，这个词就并不比 software engineering 更有用：
+
+> but under this definition, any software or tool could be called a part of a factory, so i'm not sure why the term is any more useful than software engineering
+
+来源：[2026-12-08 07:07](https://x.com/poteto/status/2130076668438200546)
+
+@GergelyOrosz 猜，软件工厂厂商这么强调 FDE，是因为他们在客户那里补的其实是软件工程基本功（CI/CD、可观测性、feature flag，也许还有形式化方法入门）；没有这些，「软件工厂」转不起来（[他的帖](https://x.com/GergelyOrosz/status/2130094538043641942)，猜测是他的）。她只回了：
+
+> 🎯
+
+来源：[2026-12-08 08:33](https://x.com/poteto/status/2130098368341000695)
+
+同日她还转发了 @musashi_dev 的长帖。对方把 factory 说成 agent-native codebase，并写了自己的分层和流程。那篇是他写的，这里不转载（[原帖](https://x.com/musashi_dev/status/2130035999786852628)）。
 
 ## 7. 形式化方法的边界与规格漂移
 
 Formal methods 不能证明规格本身正确；规格不是代码，存在 drift 风险，需要经验验证配对。定理证明与有界模型检测各有代价。见 [2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)。验证本身也是近似，仍可能错。见 [2026-10-12 08:09](https://x.com/poteto/status/2109436202554372476)。
+
+2026-12-08 她说团队已经开始为一部分代码写更多 TLA+ 和 Lean 规格。规格和代码仍然难保持同步，但帮他们找到并修过分布式系统的 bug，例子是 grok bot 的用户通知。帖子没有给规格条数或通过率：
+
+> yeah, we have been starting to write more TLA+ and Lean specs for some parts of our code. it's still difficult to keep them in sync with the actual code, but it has helped find and fix distributed system bugs like with user notifications in grok bot
+
+来源：[2026-12-08 05:26](https://x.com/poteto/status/2130051332526489634)（回复 @sbalujaish；问句不是她的原文）
 
 ## 8. 过时 skill / 更新 skill 前要做评估
 
