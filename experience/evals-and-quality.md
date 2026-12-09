@@ -237,3 +237,23 @@
 > yep, i'm making a new programming language to fix this
 
 来源：[2026-12-08 08:45](https://x.com/poteto/status/2130101474701324401)
+
+2026-12-09 03:14 她回复 @southpolesteve。对方说 “we're gonna see a dozen new programming languages by end of jan”（[对方原帖](https://x.com/southpolesteve/status/2130141944017756513)，不是她的原文）。她只回了：
+
+> im doing my part
+
+来源：[2026-12-09 03:14](https://x.com/poteto/status/2130380605074604506)
+
+@AnujFulari 接着问为什么要造新语言（[问帖](https://x.com/AnujFulari/status/2130385369212633312)，不是她的原文）。04:32 她把这门语言说成更好的 pstack：做进语言本身，并且形式化验证。工作标题仍是上面已收录的 potetolang，这里不重复那句。帖子没有写语法。pstack 作为会收缩的临时补丁见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。弯引号按原帖：
+
+> imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified
+
+来源：[2026-12-09 04:32](https://x.com/poteto/status/2130400086610063457)
+
+05:37 她发了命名投票，正文是 “help me name my new programming language”。选项是 potetolang / vodka / soju / other (suggest pls)。投票截止 2026-12-10 05:37（Asia/Shanghai）。截至本次收录，票数还在变，这里不记票数。来源：[2026-12-09 05:37](https://x.com/poteto/status/2130416612415328414)
+
+05:48 她在投票下用一句玩笑解释 vodka / soju：
+
+> lol the idea there was distilled poteto = vodka/soju
+
+来源：[2026-12-09 05:48](https://x.com/poteto/status/2130419173142712498)

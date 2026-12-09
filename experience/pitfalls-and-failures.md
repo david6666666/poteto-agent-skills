@@ -26,6 +26,8 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 
 定时 routine 过密会很贵；她建议定时最密到每小时，订阅型要先过滤事件。并建议改成事件驱动，只在需要时唤醒。见 [2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)、[2026-12-02 02:07](https://x.com/poteto/status/2127826975704088770)。
 
+2026-12-09 她把用量下降多半归因于 routine 太多。原话在 [automation-engineering.md](./automation-engineering.md) 第 3 节。
+
 ## 6. 把「再堆一批 agent」当成工厂
 
 自动化（触发/日程 + cloud agents）是有用积木，但「解决方案就是扔进去越来越多 agent」既贵且在移动目标。见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。在高风险项目上，她也不认为「丢更多 agent」本身能解决问题。见 [2026-11-07 12:09](https://x.com/poteto/status/2118918782924308716)（该帖是对他人「dunk」的回应，核心句是：if the solution to high stakes projects is throwing more agents at …）。
@@ -92,7 +94,7 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 
 来源：[2026-12-07 05:51](https://x.com/poteto/status/2129695258489590050)
 
-苦涩教训，以及「任何僵硬流程大约六个月就会过时」，原话在 [evals-and-quality.md](./evals-and-quality.md) 第 11 节。低创造性杂务可以交给 KTLO agent，见 [automation-engineering.md](./automation-engineering.md) 第 7 节。把约束做成确定性的以省 token、以及用 eval 判断 ADR 有没有帮助，见同文件第 10 节和第 8 节。pstack 会收缩到消失，见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。2026-12-08 的清单在本节末尾，不另开 skill。
+苦涩教训，以及「任何僵硬流程大约六个月就会过时」，原话在 [evals-and-quality.md](./evals-and-quality.md) 第 11 节。低创造性杂务可以交给 KTLO agent，见 [automation-engineering.md](./automation-engineering.md) 第 7 节。把约束做成确定性的以省 token、以及用 eval 判断 ADR 有没有帮助，见同文件第 10 节和第 8 节。pstack 会收缩到消失，见 [tools-and-stack.md](./tools-and-stack.md) 第 2 节。2026-12-08 的清单在本节后文，不另开 skill。2026-12-09 的后续记在清单之后。
 
 同日 03:31 她转发了 @ThePrimeagen 反对 software factories 的帖，没有另加文字（[她的转发](https://x.com/poteto/status/2129659987463168423)，[原帖](https://x.com/ThePrimeagen/status/2128938921732309390)）。06:07 她用 💯 表示同意，并转发了 @kunchenguid 的说法：这个词几乎只被正在建造和售卖 software factory 的人使用。那句话是对方写的（[她的回复](https://x.com/poteto/status/2129699172777603338)，[她的转发](https://x.com/poteto/status/2129699260832882856)，[原帖](https://x.com/kunchenguid/status/2129691000952279073)）。
 
@@ -161,6 +163,68 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 来源：[2026-12-08 08:33](https://x.com/poteto/status/2130098368341000695)
 
 同日她还转发了 @musashi_dev 的长帖。对方把 factory 说成 agent-native codebase，并写了自己的分层和流程。那篇是他写的，这里不转载（[原帖](https://x.com/musashi_dev/status/2130035999786852628)）。
+
+2026-12-08 10:52 她回复 @zach_bai。对方问她是不是不认为把 context、standards、guardrails 集中起来有价值（[对方原帖](https://x.com/zach_bai/status/2130000044338397661)，不是她的原文）。她说这是稻草人：她一直在讲把事情推进确定性，代码库是一种共享记忆。代码库作为共享记忆的更早说法见 [evals-and-quality.md](./evals-and-quality.md) 第 2 节，这里不重抄。
+
+**原话：**
+
+> that's a straw man argument. i have always spoken about moving things into determinism, and that your codebase is a form of shared memory
+>
+> tell me more concretely, how exactly do you think people should centralize context, standards, guardrails? by buying a software factory product?
+
+来源：[2026-12-08 10:52](https://x.com/poteto/status/2130133484932858104)
+
+13:04 她回复 @zachdavis。对方认为她的 software factory 概念是问题而不是答案（[对方原帖](https://x.com/zachdavis/status/2130132902520446999)，不是她的原文）。她指向已收录的 AIE 演讲，说讲的是 grok bot 团队（含设计师和 PM）的真实例子，并要 factory 那边拿出收据。五张图上的按月数字在 [team-and-process.md](./team-and-process.md) 第 1 节，不在这里重抄。2026-11-07 的 11k PR 那句仍留在该节，不重复。
+
+**原话：**
+
+> have you seen my AIE talk? all of what i talk about is based on the very real example of the grok bot team building grok bot, and i have examples and real data in the talk of how my entire team, including designers and PMs, are shipping at an incredible pace. have you seen the grok bot changelog? we ship daily and it absolutely scales
+>
+> i would like to see the factory people bring receipts
+
+来源：[2026-12-08 13:04](https://x.com/poteto/status/2130166576238469603)。演讲仍是 [youtu.be/O_zcc6Xl12g](https://youtu.be/O_zcc6Xl12g)，本仓库未观看。
+
+13:36 对方说她选了稻草人定义的 factory（[对方原帖](https://x.com/zachdavis/status/2130173539772993781)，不是她的原文）。她回，自己给过 grok bot 团队在用的具体定义，并问对方的定义、工具和手法是什么。她说的定义指向上面已收录的七类清单，这里不重列标题。
+
+> i have given a very concrete definition of a "software factory" that we use on the grok bot team! i'm curious what you define as a factory, in specific terms, tools, techniques
+
+来源：[2026-12-08 13:36](https://x.com/poteto/status/2130174684885143676)
+
+13:45 她回复 @clairevo。对方认为中位数团队要靠清单第 1–6 项补第 7 项（[对方原帖](https://x.com/clairevo/status/2130172767551287329)，不是她的原文）。她认为钟形曲线中段的工程团队也能做，难的是公司把 agent 之前的做法带进 agent 时代。每个工程师严格一个月 $100 的 token 预算、不给最好的工具、或把工具限制死（她称为 IT jail），只会让 AI 转型失败。就算向厂商买一座 software factory，最多继续产出平庸软件。她把真正的 AI 转型同时说成文化变化和技术采用。更长的 token 预算与换工作说法在 [team-and-process.md](./team-and-process.md) 第 6 节。
+
+**原话：**
+
+> i think my view is that even middle of the bell curve eng teams can do this, but it's very hard when companies try to bring their pre-agent practices into the agentic era. for example the idea that every engineer gets a strict $100 a month token budget, not giving them the best tools or severely restricting what those tools can do (IT jail) will only result in a failed AI transformation.
+>
+> even if a company like that was to institute a software factory by buying one from a vendor, it would only continue to produce mediocre software at best, and one of the labs or an AI-native startup will probably eat their lunch at some point. true AI transformation imo is as much about this culture change as it is with adopting the technology
+
+来源：[2026-12-08 13:45](https://x.com/poteto/status/2130176937515450725)
+
+13:50 她接着说，团队公开讲这些，是因为相信工程师能从他们在前沿的经验里学。可以贴进自己的 agent，也可以用他们共享的 bot 模板和 skill：
+
+> and also, that's why our team talks about the content that we do - because we believe that engineers can learn from our experiences at the frontier. they can very easily paste the content we put out into their agents to explain it to them, use our shared bot templates and skills, etc
+
+来源：[2026-12-08 13:50](https://x.com/poteto/status/2130178209178112191)
+
+14:02 她回复 @NavenJohnson3rd。对方问团队有没有标准、是不是各自为政（[对方原帖](https://x.com/NavenJohnson3rd/status/2130170883540918572)，不是她的原文）。她说标准由代码库执行；沟通和协作的时间主要花在产品和设计决策上。
+
+**原话：**
+
+> the standards are enforced by the codebase. where we spend our time communicating and collaborating is on product and design decisions, but largely the "coding is solved" thanks to our investment in deterministic checks, good API design, and runtime/formal verification
+
+来源：[2026-12-08 14:02](https://x.com/poteto/status/2130181103583400368)
+
+14:38 她回复 @mkanat。对方说清单里多数做法十年前 DevEx 负责人就能列出（[对方原帖](https://x.com/mkanat/status/2130139551544787283)，不是她的原文）。她同意，这些做法大多不新。变的是 property based testing、fuzzing、formal verification 以前更贵，因为要花很多时间去写、去积累专门经验：
+
+> yep, few of these are novel. it's just that some practices like property based testing, fuzzing, formal verification used to be much more expensive to invest in as they took a lot of time to write and gain expertise in
+
+来源：[2026-12-08 14:38](https://x.com/poteto/status/2130190356708737172)
+
+2026-12-09 05:05 她回复 @GergelyOrosz。对方说最 AI-pilled 的开发者做的是最扎实的软件工程，包括 tests、fast builds、enforced dependency rules、verification、formal validation（[对方原帖](https://x.com/GergelyOrosz/status/2130344990576697653)，不是她的原文）。弯引号按原帖保留：
+
+> yes, it’s a golden age for software engineering and testing!
+
+来源：[2026-12-09 05:05](https://x.com/poteto/status/2130408343391076561)
 
 ## 7. 形式化方法的边界与规格漂移
 

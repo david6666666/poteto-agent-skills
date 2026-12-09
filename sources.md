@@ -8,6 +8,27 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-09 05:48 | lol the idea there was distilled poteto = vodka/soju | https://x.com/poteto/status/2130419173142712498 |
+| 2026-12-09 05:37 | help me name my new programming language（potetolang / vodka / soju / other；不记票数） | https://x.com/poteto/status/2130416612415328414 |
+| 2026-12-09 05:05 | yes, it’s a golden age for software engineering and testing! | https://x.com/poteto/status/2130408343391076561 |
+| 2026-12-09 04:32 | imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified | https://x.com/poteto/status/2130400086610063457 |
+| 2026-12-09 03:14 | im doing my part | https://x.com/poteto/status/2130380605074604506 |
+| 2026-12-09 02:57 | usually it comes from having too many routines | https://x.com/poteto/status/2130376229849354339 |
+| 2026-12-09 02:41 | 再次推荐《Automate Anything with Grok Bot》（长文已索引，不重讲） | https://x.com/poteto/status/2130372149483393160 |
+| 2026-12-08 22:21 | It’s just automation … you’re just automating more slop to be written | https://x.com/poteto/status/2130306877506679129 |
+| 2026-12-08 14:38 | yep, few of these are novel. … property based testing, fuzzing, formal verification | https://x.com/poteto/status/2130190356708737172 |
+| 2026-12-08 14:18 | we don't even track this … ask about  in 1:1s（两个空格按原帖） | https://x.com/poteto/status/2130185233714573445 |
+| 2026-12-08 14:10 | # of PRs is not a goal, but it's another background metric | https://x.com/poteto/status/2130183219127460228 |
+| 2026-12-08 14:02 | the standards are enforced by the codebase | https://x.com/poteto/status/2130181103583400368 |
+| 2026-12-08 13:50 | that's why our team talks about the content that we do | https://x.com/poteto/status/2130178209178112191 |
+| 2026-12-08 13:45 | even middle of the bell curve eng teams can do this | https://x.com/poteto/status/2130176937515450725 |
+| 2026-12-08 13:36 | i have given a very concrete definition of a "software factory" | https://x.com/poteto/status/2130174684885143676 |
+| 2026-12-08 13:18 | 五张 receipts 图（无文字）：按月 PR、发布节奏、贡献人数、revert rate、性能 | https://x.com/poteto/status/2130170003983081566 |
+| 2026-12-08 13:04 | i would like to see the factory people bring receipts | https://x.com/poteto/status/2130166576238469603 |
+| 2026-12-08 11:29 | exactly! the other big flaw in Zohar's question… | https://x.com/poteto/status/2130142774087291366 |
+| 2026-12-08 11:23 | also very relevant（引用她 2026-12-03 的帖 2128197700608790626；旧帖不重抄） | https://x.com/poteto/status/2130141129429692770 |
+| 2026-12-08 11:03 | i actually entirely reject the premise of Zohar's premise… small token budgets | https://x.com/poteto/status/2130136029373804932 |
+| 2026-12-08 10:52 | that's a straw man argument. … by buying a software factory product? | https://x.com/poteto/status/2130133484932858104 |
 | 2026-12-08 08:47 | when its ready™ (hopefully soon) | https://x.com/poteto/status/2130101816016953729 |
 | 2026-12-08 08:45 | yep, i'm making a new programming language to fix this | https://x.com/poteto/status/2130101474701324401 |
 | 2026-12-08 08:44 | your codebase is the shared memory for your team | https://x.com/poteto/status/2130101150418346219 |
@@ -157,7 +178,8 @@
 | --- | --- | --- |
 | 2026-12-06 03:51（她发帖给出） | 公开 bot 页 “samwise by Lauren”（页上描述，不是推文正文） | https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP |
 | 2026-10-09（Huntley 发帖；她于 2026-12-07 03:47 只回了链接） | 文章页标题：if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced。正文不是她的，本仓库不转载 | https://ghuntley.com/replaced/ |
-| 2026-11-19 05:00（发帖） | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
+| 2026-11-19 05:00（发帖）；她于 2026-12-09 02:41 再次推荐，不重讲全文 | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
+| 2026-12-09 02:57（她发帖给出） | 公开 bot 页 “dr eggbot v2 by Lauren” | https://x.ai/bot/rJW52lmFLtCvy2tSHcIag |
 | 2026-11-15 02:36（她转发） | AI Engineer 演讲视频页（本版未观看） | https://youtu.be/O_zcc6Xl12g |
 | 多次提及 | pstack 插件目录 | https://github.com/cursor/plugins/tree/main/pstack |
 | 2026-09-12 13:44 | 加入 Cursor 前 side project 中的 principles | https://github.com/poteto/noodle/tree/main/brain/principles |
@@ -203,6 +225,18 @@
 | @musashi_dev 把 factory 写成 agent-native codebase 的长帖（她转发，原文不是她的，不转载） | https://x.com/musashi_dev/status/2130035999786852628 |
 | @bot 的 Pages 短片公告（她转发；功能描述不是她写的，未观看） | https://x.com/bot/status/2130059351486570836 |
 | @dexhorthy 的 UI 形式化验证 / 性质测试直播预告（她只写了 ooooo must watch；未观看） | https://x.com/dexhorthy/status/2130050508668952936 |
+| @zach_bai 问她是不是不认为集中 context / standards / guardrails 有价值（她回了 straw man；这句不是她的） | https://x.com/zach_bai/status/2130000044338397661 |
+| @zachdavis 认为她的 software factory 概念是问题而不是答案（她要对方看 AIE 演讲和 changelog；这句不是她的） | https://x.com/zachdavis/status/2130132902520446999 |
+| @zachdavis 说她选了稻草人定义的 factory（她回了 concrete definition；这句不是她的） | https://x.com/zachdavis/status/2130173539772993781 |
+| @clairevo 认为中位数团队要靠清单第 1–6 项补第 7 项（她回了 middle of the bell curve；判断是对方的） | https://x.com/clairevo/status/2130172767551287329 |
+| @NavenJohnson3rd 问团队有没有标准、是否各自为政（她回了 standards are enforced by the codebase；问句不是她的） | https://x.com/NavenJohnson3rd/status/2130170883540918572 |
+| @charbs_io 问为什么 PR 数重要（她回了 background metric；问句不是她的） | https://x.com/charbs_io/status/2130177056092877004 |
+| @mkanat 说清单里多数做法十年前 DevEx 负责人就能列出（她回了 few of these are novel；判断是他的） | https://x.com/mkanat/status/2130139551544787283 |
+| @GergelyOrosz 说最 AI-pilled 的开发者做的是最扎实的软件工程（她回了 golden age；那句不是她写的） | https://x.com/GergelyOrosz/status/2130344990576697653 |
+| @yairwein 主张用生产信号抓 bug、调查并开 PR（她回了 just automation；主张不是她的） | https://x.com/yairwein/status/2130264689514778737 |
+| @justdeepam 抱怨额度大幅下降（她回了 too many routines；抱怨不是她的） | https://x.com/justdeepam/status/2130374165094117612 |
+| @southpolesteve：we're gonna see a dozen new programming languages by end of jan（她回了 im doing my part；这句不是她的） | https://x.com/southpolesteve/status/2130141944017756513 |
+| @AnujFulari 问为什么要造新语言（她回了 pstack integrated into the language；问句不是她的） | https://x.com/AnujFulari/status/2130385369212633312 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |

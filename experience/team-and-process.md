@@ -29,6 +29,20 @@ Grok Bot / Cursor 团队如何用 agent 大规模交付，以及她建议的团�
 
 2026-12-04 这场对谈里她补充：那 11,000 个 PR 里不到两成是新功能。同场她举例，让自己的 bot 去跟同事的 bot 谈，再带回一个 PR。见 [talk-grok-bot-1-0-deep-dive.md](./talk-grok-bot-1-0-deep-dive.md) 第 2、5 节。
 
+2026-12-08 13:18 她在要 factory 那边 “bring receipts” 之后贴了五张图，帖子本身没有文字。那句在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。下面只记图上能看清的标题和数字，是她贴出的自述，本仓库没有另测。上面 2026-11-07 的 “merged 11k PRs last month” 不在这里重复。图 3 各档分段人数和图顶总数对不齐，分段数字不记。
+
+来源：[2026-12-08 13:18](https://x.com/poteto/status/2130170003983081566)
+
+**图 1** 标题 “grok bot team merged 11k PRs in oct”。左上 “23,370 total”。各月合并 PR：jun 809、jul 1,784、aug 4,203、sep 5,648、oct 10,926。
+
+**图 2** 标题 “desktop app releases a month”。左上 “41 total”。每月发布次数：aug, from the launch 为 7、sep 19、oct 15。图下方 “median time between releases”：44 hours、25 hours、28 hours。
+
+**图 3** 标题 “everyone is more productive”，纵轴 people。柱顶人数：jun 15、jul 48、aug 95（标 “launch, aug 11”）、sep 163、oct 227。图例 “PRs each”：1,000+ PRs 为 core、100–999 为 core、10–99 为 casual、2–9 为 drive by、1 PR 为 drive by。
+
+**图 4** 标题 “revert rate”，副标 “% of commits reverted”：jun 0.98%、jul 0.61%、aug 0.47%、sep 0.48%、oct 0.47%。
+
+**图 5** 标题 “velocity without compromise”，may 对比 now。变好的百分比标绿，变差的标红。startup：cold launch 2,304→1,395 ms（-39%）、relaunch 1,348→829 ms（-39%）、first paint, cold 2,268→1,379 ms（-39%）。typing（图上标 “one frame”）：short chat, median 3.8→2.8 ms（-26%）、long chat, median 8.4→2.9 ms（-65%）、long chat, p90 9.7→3.4 ms（-65%）。opening（图上有 100 ms 参照线）：settings 112→92 ms（-18%）、long chat, cold 153→165 ms（+8%）、long chat, warm 138→86 ms（-38%）。switching, resizing：to a short chat 88→49 ms（-44%）、back to long chat 105→63 ms（-40%）、resize the window 3.0→6.9 ms（+130%，图上标 “one frame”）。resources：memory, idle 488→545 MiB（+12%）、idle cpu 0.40%→0.80%（+100%）、js+css at startup 2.0→7.7 MB（+285%）。底部两行是 “there is a ceiling, but electron apps can be decently fast” 和 “(i am however toying with the idea of a rust rewrite)”。PR 数量她另说不是目标，见第 6 节。
+
 ## 2. 用 bot 做 bot；团队日常 dogfood
 
 **原话：**
@@ -116,6 +130,50 @@ Cursor 被重写并成为 Grok Build 时，她描述了团队用法：Paul 先�
 > the same way we did in the past, by communicating
 
 来源：[2026-12-06 09:24](https://x.com/poteto/status/2129386573150171546)
+
+2026-12-08 11:03 她就 Zohar 的提问写了一则长回复，并说因此才对那条推给了严厉的回答。上面 12-07 的 “don't impose token budgets” 不在这里重抄。原帖在 “Zohar's premise in” 后面嵌了一个链接，本次没有另记它指向哪里，引语里保留 [link]。$100 一个月的预算、买来的工厂，以及文化变化，见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
+
+**原话：**
+
+> i actually entirely reject the premise of Zohar's premise in [link], hence my harsh answer to that tweet.
+>
+> if the entire engineering team is truly full of people who can't code, then what i said is true: leadership has messed up big time by hiring the wrong folks, and so who else is more accountable than the CTO who built the team?
+>
+> the reality is that there is talent everywhere even if they're not FAANG or engineers working in labs. the CTO just doesn't recognize it, and has even enabled them to stay mid.
+>
+> engineers working in companies like that are hamstrung in the agentic era because they're not given any autonomy to experiment with AI and only allowed to have small token budgets. they are not cracked (yet) because they haven't had the resources to explore the frontiers of what agents can do. solid engineers like that should find a new job where they actually have a big or unlimited token budget, or they risk getting left behind. only you are responsible for your own career after all, the company owes you nothing. but it can certainly hold you back
+>
+> if i was an engineer in this situation, i would definitely start investing in Ultra plans with the various labs and start learning how to use agents effectively, and then find a new job. $200 a month is a small investment to stay relevant
+
+来源：[2026-12-08 11:03](https://x.com/poteto/status/2130136029373804932)
+
+11:23 她在同一串里补了一句 “also very relevant”，引用的是她自己 2026-12-03 的帖，讲旧公司拆掉 pre-agent 官僚、对比 agent-native 公司。那条旧帖的正文这次不重抄。来源：[2026-12-08 11:23](https://x.com/poteto/status/2130141129429692770)，被引用帖 [2026-12-03](https://x.com/poteto/status/2128197700608790626)。
+
+11:29 她又回：
+
+> exactly! the other big flaw in Zohar's question is that it assumes engineers never get better or learn new things, which is completely silly
+
+来源：[2026-12-08 11:29](https://x.com/poteto/status/2130142774087291366)
+
+2026-12-08 14:10 她回复 @charbs_io。对方问为什么 PR 数重要（[对方原帖](https://x.com/charbs_io/status/2130177056092877004)，不是她的原文）。她说多发 PR 不是目标，但是曲线两端有用的信号。第 1 节的按月数字是这个背景，不是目标本身。
+
+**原话：**
+
+> it's not a goal of ours to ship a lot of PRs of course. but it's still a useful signal to look at at the tail ends of the curve.
+>
+> think about it: we have models that can solve Navier Stokes and the Riemann Hypothesis now. but if someone is still shipping the same amount of stuff as they were before agents, wouldn't you be suspicious? where is all their time going?
+>
+> on the reverse side, if you have an engineer on your team who is shipping high quality work at a pace no one else is, that's an interesting outlier and you would want to know how exactly they can move so much faster than everyone else without compromising on quality
+>
+> # of PRs is not a goal, but it's another background metric that tells a story and gets you asking questions.
+
+来源：[2026-12-08 14:10](https://x.com/poteto/status/2130183219127460228)
+
+14:18 她补充。“about” 和 “in” 之间的两个空格按原帖保留：
+
+> yeah and to be clear we don't even track this, i just had my bot do a count of commits manually for my talk lol. i do think managers should look at it every now and then though, just as a signal to ask about  in 1:1s
+
+来源：[2026-12-08 14:18](https://x.com/poteto/status/2130185233714573445)
 
 Peter Yang 访谈的节目介绍里，引用了厨房隐喻、以及「先看 bot 工作并纠正 → 把有效做法写成 skill → 一次做对后改成 routine」的流程。该引述来自 [Peter 的发帖](https://x.com/petergyang/status/2104213287353356531)，她转发时只说一起聊了 Grok Bot 配置。本版**未观看**访谈视频，这些句子不作她已核实的逐字讲稿，仅作相关公开转述索引。见 [2026-09-28 01:24](https://x.com/poteto/status/2104260894004039831)。
 

@@ -57,6 +57,22 @@
 
 2026-12-06 她公布的 Grok Bot samwise，公开说法是用一套定期例行去打理代码库，底层用 pstack。原话见 [tools-and-stack.md](./tools-and-stack.md) 第 7 节。
 
+2026-12-08 22:21 她回复 @yairwein。对方说被忽略的是生产里发生的 signals，并主张 software factory 就是持续用生产信号抓 bug、调查并开 PR（[对方原帖](https://x.com/yairwein/status/2130264689514778737)，不是她的原文）。她说自己在 AIE 演讲里讲过：这就是自动化，事件或 cron 都行，任何 harness 都能搭。若 agent 在写 slop，自动化只会让更多 slop 被写出来。弯引号按原帖。堆 agent 不等于工厂，见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
+
+**原话：**
+
+> I talk about it in my AIE talk. It’s just automation (whether it’s event or cron based) which you can setup in any harness. But if your agents write slop then you’re just automating more slop to be written
+
+来源：[2026-12-08 22:21](https://x.com/poteto/status/2130306877506679129)
+
+2026-12-09 02:57 她回复 @justdeepam。对方抱怨额度大幅下降（[对方原帖](https://x.com/justdeepam/status/2130374165094117612)，不是她的原文）。她说用量上已经做了很多改进，可以加上她的 bot 让它帮忙优化用量，通常是因为 routine 太多。帖末链到她的 bot “dr eggbot v2 by Lauren”（https://x.ai/bot/rJW52lmFLtCvy2tSHcIag）。触发过勤的更早提醒见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 5 节。
+
+**原话：**
+
+> we have made a lot of improvements to usage! try adding my bot and asking it to optimize your usage, usually it comes from having too many routines
+
+来源：[2026-12-09 02:57](https://x.com/poteto/status/2130376229849354339)
+
 ## 4. 能写成代码/脚本的，就不要每次让 bot 现场做
 
 **要点：** 代码比 bot 每次亲自做更省 token。让 bot 指出哪些流程可以变成脚本和 skill，并把脚本放到私有 GitHub 仓库。
@@ -92,6 +108,8 @@
 来源：[2026-10-07 00:37](https://x.com/poteto/status/2107510472601985336)
 
 同类思路也出现在云端工程 bot 的用法：建团队工程师 bot 进 Slack，需要写代码时 @ 它，并可让它创建 Projects，把相关 agent 收进同一对话。见 [2026-10-01 03:19](https://x.com/poteto/status/2105377066942349794)。
+
+2026-12-08 她把「用生产信号抓 bug、再开 PR」说成任何 harness 都能搭的自动化；agent 若在写 slop，自动化只会写出更多 slop。原话在第 3 节。
 
 ## 6. 像管理者那样要求质量，把人的时间腾给更难的事
 
