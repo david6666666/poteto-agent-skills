@@ -8,8 +8,17 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-10 08:23 | i have some ideas im toying with | https://x.com/poteto/status/2130820774428860920 |
+| 2026-12-10 08:23 | turns out computer science is not dead after all | https://x.com/poteto/status/2130820658011517434 |
+| 2026-12-10 08:19 | model intelligence generalizes out of distribution（再次重申，并以自己的语言为例；不补分数） | https://x.com/poteto/status/2130819641778012596 |
+| 2026-12-10 08:13 | my bet is that DSLs go extinct because we already have the ultimate DSL: English | https://x.com/poteto/status/2130818087310311526 |
+| 2026-12-10 08:05 | how much value to the world the maintainers of Lean have brought | https://x.com/poteto/status/2130816063491186772 |
+| 2026-12-10 07:57 | Roblox Studio / SDK / Luau，以及 in-house framework 的长回复 | https://x.com/poteto/status/2130814202428194898 |
+| 2026-12-10 07:45 | 分层图：language designer、library maintainer、framework author、product engineer / consumer with taste | https://x.com/poteto/status/2130810986537885779 |
+| 2026-12-10 01:44 | people who’ve never coded … taste；also, delusional goals work! | https://x.com/poteto/status/2130720250438230217 |
+| 2026-12-09 15:20 | we need to go way faster. way, way, way, way, way, way faster | https://x.com/poteto/status/2130563337302004007 |
 | 2026-12-09 05:48 | lol the idea there was distilled poteto = vodka/soju | https://x.com/poteto/status/2130419173142712498 |
-| 2026-12-09 05:37 | help me name my new programming language（potetolang / vodka / soju / other；不记票数） | https://x.com/poteto/status/2130416612415328414 |
+| 2026-12-09 05:37 | help me name my new programming language（potetolang / vodka / soju / other；投票已于 2026-12-10 05:37 截止，potetolang 得票最多，不记票数） | https://x.com/poteto/status/2130416612415328414 |
 | 2026-12-09 05:05 | yes, it’s a golden age for software engineering and testing! | https://x.com/poteto/status/2130408343391076561 |
 | 2026-12-09 04:32 | imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified | https://x.com/poteto/status/2130400086610063457 |
 | 2026-12-09 03:14 | im doing my part | https://x.com/poteto/status/2130380605074604506 |
@@ -237,6 +246,13 @@
 | @justdeepam 抱怨额度大幅下降（她回了 too many routines；抱怨不是她的） | https://x.com/justdeepam/status/2130374165094117612 |
 | @southpolesteve：we're gonna see a dozen new programming languages by end of jan（她回了 im doing my part；这句不是她的） | https://x.com/southpolesteve/status/2130141944017756513 |
 | @AnujFulari 问为什么要造新语言（她回了 pstack integrated into the language；问句不是她的） | https://x.com/AnujFulari/status/2130385369212633312 |
+| @matvelloso 问工程师深入语言设计是不是 overkill（她回了 Roblox / Luau 长帖；问句不是她的） | https://x.com/matvelloso/status/2130811943032390046 |
+| @matvelloso 问这是否只适用于 DSL，还是连成熟的通用语言也要重做（她回了 English 是终极 DSL；问句不是她的） | https://x.com/matvelloso/status/2130816434544812246 |
+| @kudarivinay 问这是否取决于语言在训练数据里的占比（她再次重申 generalizes out of distribution；问句不是她的） | https://x.com/kudarivinay/status/2130818060491919803 |
+| @topclanker 说不需要被读就能理解的语言是矛盾的（她只回了 i have some ideas im toying with；矛盾这句不是她的） | https://x.com/topclanker/status/2130817646081740875 |
+| @Vjeux：用她的手法让 agent 做到 100x faster，并补了 mini-retros（她于 2026-12-10 00:28 转发 https://x.com/poteto/status/2130701222621679926 ；mini-retros 是他的做法，不是她的建议） | https://x.com/Vjeux/status/2130699471885586822 |
+| @drahirt 的视频帖，文字说是 xQc 第一次用 Claude Code 的 Ultra 计划做 Roblox 游戏（她于 2026-12-10 01:44 附带；2026-12-09 10:51，约 118 秒，未观看，口播不是她的） | https://x.com/drahirt/status/2130495484896969158 |
+| @superlinear_fm 的工程词汇节目（约 41 分钟，13 个术语，来自她、@swyx 等人；她于 2026-12-10 03:27 转发，链接是她的转发，未观看，口播不是她的） | https://x.com/poteto/status/2130746164744204491 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |

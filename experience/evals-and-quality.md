@@ -250,10 +250,22 @@
 
 来源：[2026-12-09 04:32](https://x.com/poteto/status/2130400086610063457)
 
-05:37 她发了命名投票，正文是 “help me name my new programming language”。选项是 potetolang / vodka / soju / other (suggest pls)。投票截止 2026-12-10 05:37（Asia/Shanghai）。截至本次收录，票数还在变，这里不记票数。来源：[2026-12-09 05:37](https://x.com/poteto/status/2130416612415328414)
+05:37 她发了命名投票，正文是 “help me name my new programming language”。选项是 potetolang / vodka / soju / other (suggest pls)。投票已于 2026-12-10 05:37（Asia/Shanghai）截止，potetolang 得票最多。不记票数和百分比。她本人没有发帖宣布结果。来源：[2026-12-09 05:37](https://x.com/poteto/status/2130416612415328414)
 
 05:48 她在投票下用一句玩笑解释 vodka / soju：
 
 > lol the idea there was distilled poteto = vodka/soju
 
 来源：[2026-12-09 05:48](https://x.com/poteto/status/2130419173142712498)
+
+2026-12-10 08:19 她回复 @kudarivinay。对方问这是否取决于语言在训练数据里的占比（[对方原帖](https://x.com/kudarivinay/status/2130818060491919803)，不是她的）。她再次重申模型智能会泛化到分布外，并以自己的语言为例：前沿模型写它完全不吃力，她有 eval 套件可以证明。本节前面 12-08 05:31 的 “generalizes out of distribution” 不在这里重抄。帖子没有给分数，不补。弯引号按原帖：
+
+> model intelligence generalizes out of distribution. for example in my language, frontier models don’t struggle at all to write it well (I have eval suites proving it)
+
+来源：[2026-12-10 08:19](https://x.com/poteto/status/2130819641778012596)
+
+08:23 她回复 @topclanker。对方说，一种不需要被读就能理解的语言是矛盾的（[对方原帖](https://x.com/topclanker/status/2130817646081740875)，不是她的）。她没有展开，只写了一句。分层图和 Roblox 那条长回复在 [team-and-process.md](./team-and-process.md) 第 8 节。
+
+> i have some ideas im toying with
+
+来源：[2026-12-10 08:23](https://x.com/poteto/status/2130820774428860920)

@@ -180,3 +180,63 @@ Peter Yang 访谈的节目介绍里，引用了厨房隐喻、以及「先看 bo
 ## 7. 用 agent 团练做真实产品实验
 
 她与同事在 Grok Bot Galaxy 直播里用「只用 Grok Bot、三天时间」去速通组建公司/游戏工作室，并公开过回顾视频与后续游戏更新。直播入口她给出 [x.ai/galaxy](https://x.ai/galaxy)。见 [2026-09-13 00:48](https://x.com/poteto/status/2098815981787414978)、[2026-09-15 22:59](https://x.com/poteto/status/2099875666313527436)、[2026-09-24 03:01](https://x.com/poteto/status/2102835770784694385)。这些是公开演示，不是可逐条复现的内部 playbook；视频本身本版未做内容分析。
+
+## 8. 软件工程师往上走：框架作者 → 库维护者 → 语言设计者
+
+2026-12-10 07:45 她发了一张分层图（图片，不是视频），用来框软件工程师这份工作正在怎么变。图本身不纳入仓库。图上文字按图逐字：
+
+- 自上而下五个盒子：language designer、library maintainer、framework author、（虚线框）product engineer / consumer with taste。相邻盒子之间向上的箭头标 “uses stuff from”。
+- 右侧指向上面三个盒子：“software engineers need to move up here to have more leverage/impact”
+- 右侧指向下面虚线框：“anyone can build, so these are merging”
+
+她把造一门新语言说成同一张图的原因。12-08 05:59 已经把「语言是 agent harness」收进 [evals-and-quality.md](./evals-and-quality.md) 第 12 节，这里不重抄那条。
+
+**原话：**
+
+> i'm working on a new way to frame how the job of the software engineer is changing/evolving. does this resonate?
+>
+> it's also why i'm creating a new programming language: the language you choose is a form of agent harness
+
+来源：[2026-12-10 07:45](https://x.com/poteto/status/2130810986537885779)
+
+07:57 她回复 @matvelloso。对方问为什么工程师要深入语言设计、是不是 overkill（[对方原帖](https://x.com/matvelloso/status/2130811943032390046)，不是她的）。她说这张图的一部分想法，来自她怎么看 AI 时代最有条件爆发的公司：像 Roblox 这样的平台，自己做框架（Roblox Studio）、库（SDK）和语言（Luau），现在被 AI 赋能的用户可以来做游戏。同样，在团队里做内部服务框架的工程师，对其他工程师做出来的东西的质量影响特别大；设计师、PM、GTM 也可能在不操心技术细节的情况下就在搭应用和产品。她认为编程语言杠杆最大，某种意义上是纵向整合的，因为语言对 agent 能做什么的约束，大于 “a library of framework author” 所能做的。这半句按原帖保留。她还相信，需要发明给 agent 写、给人不用读就能懂的语言。
+
+**原话：**
+
+> well some of this thinking was inspired by how i think about companies that are most poised for breakout success in the AI era: platforms like Roblox, where they build the framework (Roblox Studio), libraries (SDK), and language (Luau) and where users who are now empowered by AI can build games
+>
+> in the same sense, the engineer working on an in-house framework for building services in their team has outsized impact on the quality of stuff being built by other engineers and even designers/PMs/GTM who might be spinning up apps and products without needing to worry about the technical details
+>
+> programming languages i think have the most leverage and are vertically integrated in a sense as the language constrains what agents can do to a greater degree than a library of framework author can. and that i also believe that languages designed for agents to write and humans to understand without reading will need to be invented
+
+来源：[2026-12-10 07:57](https://x.com/poteto/status/2130814202428194898)
+
+「不用读就能懂」这句，08:23 她回复 @topclanker 时没有展开。那条只记在 [evals-and-quality.md](./evals-and-quality.md) 第 12 节。
+
+08:05 她在同一串接着说，用 Lean 的维护者作例子：
+
+> also like think about how much value to the world the maintainers of Lean have brought to mathematicians who might not know how to code
+
+来源：[2026-12-10 08:05](https://x.com/poteto/status/2130816063491186772)
+
+08:13 她再回复 @matvelloso。对方问这是否只适用于 DSL，还是连成熟的通用语言也要重做（[对方原帖](https://x.com/matvelloso/status/2130816434544812246)，不是她的）。她赌 DSL 会消失，因为已经有了终极 DSL：English。通用语言和框架（例如 @trueadm 的 Octane）仍有很大创新空间，而且都是给 agent 写的。
+
+**原话：**
+
+> my bet is that DSLs go extinct because we already have the ultimate DSL: English
+>
+> I do think there is still much more room to innovate in general purpose languages as well as frameworks (eg Octane from @trueadm), all designed for agents to write
+
+来源：[2026-12-10 08:13](https://x.com/poteto/status/2130818087310311526)
+
+08:23 她在分层图那条下面回复：
+
+> turns out computer science is not dead after all
+
+来源：[2026-12-10 08:23](https://x.com/poteto/status/2130820658011517434)
+
+同日 01:44 她写，最有意思的软件和游戏，会由一辈子没写过代码、但已经积累了很多 taste 的人做出来。这句和分层图底部的 consumer with taste，以及 “anyone can build, so these are merging”，是同一方向。后半句 “delusional goals work” 见 [prompts.md](./prompts.md) 5.1。附带的视频不是她的口播，未观看、未转写，见 [videos.md](../videos.md)。弯引号按原帖：
+
+> some of the most interesting software and games are gonna be built by people who’ve never coded in their lives but have built up a lot of taste
+
+来源：[2026-12-10 01:44](https://x.com/poteto/status/2130720250438230217)
