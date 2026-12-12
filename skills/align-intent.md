@@ -20,3 +20,5 @@
 > … use voice mode … Then, at the end, tell your bot to “restate this in your own words”
 
 出处：[2026-10-14](https://x.com/poteto/status/2110047236369547621)，[2026-11-01](https://x.com/poteto/status/2116576229319233596)（Asia/Shanghai）
+
+她在 2026-12-04 这场对谈里再次把 `/in-your-own-words` 说成约一句话的技能，并强调意图才是瓶颈。详见 [talk-grok-bot-1-0-deep-dive.md](../experience/talk-grok-bot-1-0-deep-dive.md)。

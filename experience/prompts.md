@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-整理日期：2026-12-03（Asia/Shanghai，UTC+8）。下文日期一律为此时区。点赞等公开指标以整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -217,6 +217,39 @@
 
 **来源：** 她的完整建议 [2026-11-09 04:02](https://x.com/poteto/status/2119521036660314339)（引用 [@steveruizok 的短 prompt](https://x.com/steveruizok/status/2116552016218710389)，作者不是 @poteto）；`/statechart` 说明 [2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)；可视化补充 [2026-11-09 09:43](https://x.com/poteto/status/2119606813767385164)、[2026-11-09 09:40](https://x.com/poteto/status/2119606119559782488)。口播里也提到 statechart skill，见 [talk-all-code-is-slop.md](./talk-all-code-is-slop.md)。
 
+#### 3.5 审计面向 agent 的非结构化文本，并用盲目消融 eval 证明哪些文字配得上上下文
+
+**适用：** 仓库里堆了 AGENTS.md、skills、cursor rules、架构/规格文档，不确定这些文字是否真的在帮模型，或担心它们浪费/伤害上下文。
+
+同一帖串里，她认为这类非结构化文本大多是负债；要严谨就跑 evals，因为它可能伤害模型表现；更好的做法是把意图写进代码，让文本变得不必要。见 [evals-and-quality.md](./evals-and-quality.md) 第 8 节。
+
+**可复用原句：**
+
+> here's a prompt you can try
+>
+> Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+>
+> 1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+>    - Restates code or types (delete)
+>    - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+>    - Irreducible judgment call (candidate to keep, only if concise)
+>
+> 2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+>
+> 3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+>    - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+>    - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+>    - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+>      - A: full current instructions/skills
+>      - B: domain-only instructions
+>      - C: minimal root instructions only (0 skills/extra docs)
+>    - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+>    - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+>
+> 4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+
+**来源：** 审计 prompt [2026-12-04 05:01](https://x.com/poteto/status/2128595523787431957)；原则帖 [2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)。2026-12-07 她把 ADR 举成同一原则的例子，并说要 eval 它帮不帮 agent；短摘见 [evals-and-quality.md](./evals-and-quality.md) 第 8 节，不把 12-04 的 prompt 再抄一遍。
+
 ---
 
 ### 4. 流程与自动化
@@ -322,6 +355,18 @@
 
 **来源：** [2026-11-29 03:04](https://x.com/poteto/status/2126754224843473374)。
 
+2026-12-09 15:20 她又给了一个把速度说满的例子：
+
+> sometimes you just gotta hit em with a "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg"
+
+来源：[2026-12-09 15:20](https://x.com/poteto/status/2130563337302004007)
+
+2026-12-10 01:44 她把同一方向收成一句。前半句讲没写过代码但有 taste 的人，见 [team-and-process.md](./team-and-process.md) 第 8 节，这里不重抄。
+
+> also, delusional goals work!
+
+来源：[2026-12-10 01:44](https://x.com/poteto/status/2130720250438230217)
+
 #### 5.2 完整的 Project prompt：先查历史坑，再交出可审查的重构计划
 
 **适用：** 想让 Project agent 以「对 agent 更友好」为目标做重构/再架构，并且你先看计划、再批准执行。
@@ -347,6 +392,8 @@
 `/no-comments` 的定位是除草剂：去掉无用注释，保留真正该留的（例如解释某个浏览器 quirk），并尽量从第一性原理解决原问题。
 
 **来源：** [2026-10-14 07:24](https://x.com/poteto/status/2110149626133438732)。
+
+2026-12-04 她再次确认注释算非结构化文本，并再次指向 `/no-comments`：[2026-12-04 05:05](https://x.com/poteto/status/2128596544651927852)。
 
 #### 5.4 她转发过的仓库清理提示（不是她的原文）
 

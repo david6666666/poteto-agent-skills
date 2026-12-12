@@ -2,7 +2,7 @@
 
 日期均为 Asia/Shanghai（UTC+8）。
 
-本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。
+本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。2026-12-12 又索引了与 Matt Palmer 的 software factories 对谈，见 `experience/talk-software-factories-discussion.md`。依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。
 
 下载目录：`/workspace/poteto-agent-notes/videos/`（合计约 569MB）。推送到 Git 时建议使用 Git LFS，或不要把二进制放进仓库。
 
@@ -106,6 +106,41 @@
 | 原帖 | https://x.com/petergyang/status/2104213287353356531 |
 | 说明 | Peter 发帖称与她和 @pengzheng_ 聊了他们用于工作与生活的 14 个 bot。成片链接在该帖中。本版**未观看**，不把节目介绍里的引语当作已核对的逐字稿。 |
 
+### 9. Latent Space：Deep Dive on Grok Bot 1.0（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的发帖 | 转发 https://x.com/poteto/status/2128724861879230593 （2026-12-04 13:35 UTC+8）；引用评语 “this was a ton of fun!” https://x.com/poteto/status/2128726142148628828 （2026-12-04 13:40 UTC+8） |
+| 原帖 | https://x.com/swyx/status/2128724609763877013 |
+| 节目页 | https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/ （页上标注 2026-12-03，约 63 分钟） |
+| 带标注的 YouTube 成片 | https://youtu.be/wyM8cSv85hk （标题 *Why Bots are Hot*，Latent Space 频道） |
+| 官方文字稿 | https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt |
+| 时长 | X 成片 `duration_ms` 3760429（约 62 分 40 秒）；1080p https://video.twimg.com/amplify_video/2128719713375301632/vid/avc1/1920x1080/-mkl235Y_IqhMhkn.mp4 |
+| 说明 | 与 @mattyp 在 AI Engineer CODE 现场录的 Grok Bot 1.0 对谈。不是已整理的 38 分钟讲演，也不是主舞台《All Code Is Slop》。口播分析见 [experience/talk-grok-bot-1-0-deep-dive.md](./experience/talk-grok-bot-1-0-deep-dive.md)。未把视频二进制或完整转写纳入 git。 |
+
+### 10. Ben Davis（@davis7）的 agent 会话拆解（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的发帖 | https://x.com/poteto/status/2128750754047611190 （2026-12-04 15:18 UTC+8，转发） |
+| 原帖 | https://x.com/davis7/status/2128710033798214020 |
+| 时长 | `duration_ms` 1269935（约 21 分 10 秒） |
+| 说明 | 作者说受到她「your prompts should feel a little delusional」等帖启发，拆了自己近一周的真实 agent 会话。主体是对方的实践，不是她的口播。本版未找到公开文字稿，**未做内容分析**，不把发帖介绍写成已核对逐字稿。 |
+
+### 11. 与 Matt Palmer 的 software factories 对谈（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的直播入口 | https://x.com/poteto/status/2130862011382947984 （2026-12-10 11:07 UTC+8）。正文 “the debate continues! come hang with us”。广播 https://x.com/i/broadcasts/2JQpXzoKkleqbm |
+| 她的转发 | https://x.com/poteto/status/2131413123383144784 （2026-12-11 23:37 UTC+8） |
+| 原帖 | https://x.com/mattyp/status/2131403649116979420 （2026-12-11 23:00 UTC+8）。正文 “A discussion on software factories with @poteto” 是 @mattyp 写的 |
+| YouTube | https://www.youtube.com/watch?v=7_kbBlaCQ9k |
+| 标题 | Software factories, the future of engineering, and mindset with Lauren Tan（Matt Palmer 频道） |
+| 时长 | 1:32:41，约 5561 秒 |
+| 原帖章节 | 0:00 Intro；2:54 The future of engineering；10:42 Taste (sorry)；18:53 What is a software factory?；32:24 Verification at scale；39:25 The poteto pyramid v2；53:54 DevEx；58:38 Ira Glass；1:05:56 Buyhards；1:13:03 Ship at 85%；1:20:59 Q&A。YouTube 章节更细，本页不另抄摘录里没有的标题 |
+| 说明文字 | 页面写他们在 X 上直播辩论 software factories。这是说明文字，不是她的原话 |
+| 内容分析 | 口播笔记见 [experience/talk-software-factories-discussion.md](./experience/talk-software-factories-discussion.md)。依据是 YouTube 公开文字稿，**不是**观看画面。文字稿没有说话人标签，也没有时间码。未把视频或完整转写提交进 git。 |
+
 ## C. 检索命中、但主体是别人的视频（未下载）
 
 `from:poteto has:videos` 在 2026-10 还命中一些她引用/引用他人视频的帖，工程方法论弱或版权主体不在她：
@@ -124,6 +159,19 @@
 - 「三天只用 Grok Bot 速通开公司」预告：https://x.com/poteto/status/2099875666313527436 ，广播链 https://x.com/i/broadcasts/1AxRnZbVpjaxl  
 本版未拉取直播回放文件。
 
+## E. 本次监测：只索引、未观看
+
+下面两条都不是她的口播。本版没有下载、没有看画面，也没有做转写。
+
+| 日期 (UTC+8) | 她的帖 | 说明 |
+| --- | --- | --- |
+| 2026-12-07 01:13 | 转发 https://x.com/poteto/status/2129625326347284971 | 原帖是 [@theo 的 gardener 视频](https://x.com/theo/status/2129511998375555301)。仅索引。她在 2026-12-06 已经把 samwise 叫做 gardener，见 [tools-and-stack.md](./experience/tools-and-stack.md) 第 7 节；那条跟帖不是本视频的内容。 |
+| 2026-12-06 16:53 | https://x.com/poteto/status/2129499522242146793 | 她只写了 “this is a really nice skill!”，引用 [@Ibelick 的 extract-taste 演示](https://x.com/Ibelick/status/2128766346716500384)。原帖带短视频。仅索引，未做内容分析。 |
+| 2026-12-08 06:03 | https://x.com/poteto/status/2130060536603869441 | 她只写了 “ooooo must watch”，回复 [@dexhorthy 的直播预告](https://x.com/dexhorthy/status/2130050508668952936)。预告说 12 月 8 日 11am PT 谈 UI 的形式化验证 / 性质测试。口播不是她的。未观看，没有转写。 |
+| 2026-12-08（原帖 05:58） | 她转发了 https://x.com/bot/status/2130059351486570836 | @bot 的 Pages 短片，时长约 48 秒。公告正文是 @bot 的，不是她的。未观看，没有下载。 |
+| 2026-12-10 01:44 | https://x.com/poteto/status/2130720250438230217 | 她附了一段 [@drahirt 的视频](https://x.com/drahirt/status/2130495484896969158)（2026-12-09 10:51，约 118 秒）。该帖文字说是 xQc 第一次用 Claude Code 的 Ultra 计划做 Roblox 游戏。视频不是她的口播。未观看，没有转写。 |
+| 2026-12-10 03:27 | 转发 https://x.com/poteto/status/2130746164744204491 | @superlinear_fm 的工程词汇节目，约 41 分钟，收集了 13 个术语，来自她、@swyx 等人。节目不是她主讲，口播不是她的。未观看，没有转写。 |
+
 ## 检索覆盖说明
 
-对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。
+对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。2026-12-07 监测在上面 E 节只加了两条索引：她转发的 @theo gardener 视频，以及她称赞的 extract-taste 短片。两条都未观看。2026-12-08 再索引两条：她称赞的 @dexhorthy 直播预告，以及她转发的 @bot Pages 短片。都未观看。2026-12-09 监测没有新视频，本页不新增条目。2026-12-10 监测在 E 节只索引两条：她附带的 @drahirt 视频，以及她转发的 @superlinear_fm 工程词汇节目。都未观看，没有转写。2026-12-12 在 B 节索引了与 Matt Palmer 的 software factories 对谈（YouTube 1:32:41）。口播依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。

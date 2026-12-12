@@ -8,6 +8,111 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-12 07:13 | @SIGKITTEN factory guys in shambles（对方说 rethink your factories，并引用 theo 谈 GPT 6.3 persistent mode；那些不是她的） | https://x.com/poteto/status/2131527897408000414 |
+| 2026-12-12 05:31 | 同串再贴一张图，没有正文；图上文字 YOU WOULDN'T DOWNLOAD A SOFTWARE FACTORY | https://x.com/poteto/status/2131502238858424473 |
+| 2026-12-12 03:35 | @zachlloydtweets don't forget the qr code（对方的 “your factory is ready” 和 GitHub 示例不是她的） | https://x.com/poteto/status/2131472854730653937 |
+| 2026-12-11 23:37 | 转发 @mattyp：A discussion on software factories with @poteto（原帖不是她写的） | https://x.com/poteto/status/2131413123383144784 |
+| 2026-12-11 15:02 | here's a better one（第二张二维码；software factory 被画成一个土豆） | https://x.com/poteto/status/2131283341597106297 |
+| 2026-12-11 14:56 | introducing software factories as code（讽刺图，不是她给出的工厂实现） | https://x.com/poteto/status/2131281895103385616 |
+| 2026-12-11 12:08 | yeah i think so, but i think teams may want to keep them internal | https://x.com/poteto/status/2131239705173799002 |
+| 2026-12-11 11:05 | @johncrickett here’s another example（引用 Uber Vibe；数字不是她的） | https://x.com/poteto/status/2131223922339373227 |
+| 2026-12-11 11:04 | one real world example（引用 @UberEng，不是她的帖） | https://x.com/poteto/status/2131223616629191101 |
+| 2026-12-11 07:37 | greenfield with agents is harder（“11k PRs per day” 是转述对方，不是她的数字） | https://x.com/poteto/status/2131171538686931271 |
+| 2026-12-11 07:27 | do you think mathematics would've advanced as much if languages like Lean didn't exist? | https://x.com/poteto/status/2131168945348767916 |
+| 2026-12-11 03:16 | yes it’s just my prediction… Roblox and Unreal Engine | https://x.com/poteto/status/2131105826056409097 |
+| 2026-12-11 02:58 | yeah I need to redraw it, it was a quick 2 min scribble | https://x.com/poteto/status/2131101157288513668 |
+| 2026-12-11 02:26 | engineers might prefer moving lower into the stack, obviously not every engineer will become a language designer | https://x.com/poteto/status/2131093315357663600 |
+| 2026-12-11 02:22 | swes might prefer moving lower into the stack（“saying,” 后两个空格按原帖） | https://x.com/poteto/status/2131092185181462807 |
+| 2026-12-10 13:18 | @hunvreus 100%. delete as much unstructured text in your repo as possible（重复已有观点，正文不新写） | https://x.com/poteto/status/2130894980352983076 |
+| 2026-12-10 11:07 | the debate continues! come hang with us | https://x.com/poteto/status/2130862011382947984 |
+| 2026-12-10 09:23 | @duyng_dev take courses on programming languages and compilers | https://x.com/poteto/status/2130835870576202005 |
+| 2026-12-10 08:23 | i have some ideas im toying with | https://x.com/poteto/status/2130820774428860920 |
+| 2026-12-10 08:23 | turns out computer science is not dead after all | https://x.com/poteto/status/2130820658011517434 |
+| 2026-12-10 08:19 | model intelligence generalizes out of distribution（再次重申，并以自己的语言为例；不补分数） | https://x.com/poteto/status/2130819641778012596 |
+| 2026-12-10 08:13 | my bet is that DSLs go extinct because we already have the ultimate DSL: English | https://x.com/poteto/status/2130818087310311526 |
+| 2026-12-10 08:05 | how much value to the world the maintainers of Lean have brought | https://x.com/poteto/status/2130816063491186772 |
+| 2026-12-10 07:57 | Roblox Studio / SDK / Luau，以及 in-house framework 的长回复 | https://x.com/poteto/status/2130814202428194898 |
+| 2026-12-10 07:45 | 分层图：language designer、library maintainer、framework author、product engineer / consumer with taste | https://x.com/poteto/status/2130810986537885779 |
+| 2026-12-10 01:44 | people who’ve never coded … taste；also, delusional goals work! | https://x.com/poteto/status/2130720250438230217 |
+| 2026-12-09 15:20 | we need to go way faster. way, way, way, way, way, way faster | https://x.com/poteto/status/2130563337302004007 |
+| 2026-12-09 05:48 | lol the idea there was distilled poteto = vodka/soju | https://x.com/poteto/status/2130419173142712498 |
+| 2026-12-09 05:37 | help me name my new programming language（potetolang / vodka / soju / other；投票已于 2026-12-10 05:37 截止，potetolang 得票最多，不记票数） | https://x.com/poteto/status/2130416612415328414 |
+| 2026-12-09 05:05 | yes, it’s a golden age for software engineering and testing! | https://x.com/poteto/status/2130408343391076561 |
+| 2026-12-09 04:32 | imagine an even better version of pstack but it’s fully integrated into the language itself and formally verified | https://x.com/poteto/status/2130400086610063457 |
+| 2026-12-09 03:14 | im doing my part | https://x.com/poteto/status/2130380605074604506 |
+| 2026-12-09 02:57 | usually it comes from having too many routines | https://x.com/poteto/status/2130376229849354339 |
+| 2026-12-09 02:41 | 再次推荐《Automate Anything with Grok Bot》（长文已索引，不重讲） | https://x.com/poteto/status/2130372149483393160 |
+| 2026-12-08 22:21 | It’s just automation … you’re just automating more slop to be written | https://x.com/poteto/status/2130306877506679129 |
+| 2026-12-08 14:38 | yep, few of these are novel. … property based testing, fuzzing, formal verification | https://x.com/poteto/status/2130190356708737172 |
+| 2026-12-08 14:18 | we don't even track this … ask about  in 1:1s（两个空格按原帖） | https://x.com/poteto/status/2130185233714573445 |
+| 2026-12-08 14:10 | # of PRs is not a goal, but it's another background metric | https://x.com/poteto/status/2130183219127460228 |
+| 2026-12-08 14:02 | the standards are enforced by the codebase | https://x.com/poteto/status/2130181103583400368 |
+| 2026-12-08 13:50 | that's why our team talks about the content that we do | https://x.com/poteto/status/2130178209178112191 |
+| 2026-12-08 13:45 | even middle of the bell curve eng teams can do this | https://x.com/poteto/status/2130176937515450725 |
+| 2026-12-08 13:36 | i have given a very concrete definition of a "software factory" | https://x.com/poteto/status/2130174684885143676 |
+| 2026-12-08 13:18 | 五张 receipts 图（无文字）：按月 PR、发布节奏、贡献人数、revert rate、性能 | https://x.com/poteto/status/2130170003983081566 |
+| 2026-12-08 13:04 | i would like to see the factory people bring receipts | https://x.com/poteto/status/2130166576238469603 |
+| 2026-12-08 11:29 | exactly! the other big flaw in Zohar's question… | https://x.com/poteto/status/2130142774087291366 |
+| 2026-12-08 11:23 | also very relevant（引用她 2026-12-03 的帖 2128197700608790626；旧帖不重抄） | https://x.com/poteto/status/2130141129429692770 |
+| 2026-12-08 11:03 | i actually entirely reject the premise of Zohar's premise… small token budgets | https://x.com/poteto/status/2130136029373804932 |
+| 2026-12-08 10:52 | that's a straw man argument. … by buying a software factory product? | https://x.com/poteto/status/2130133484932858104 |
+| 2026-12-08 08:47 | when its ready™ (hopefully soon) | https://x.com/poteto/status/2130101816016953729 |
+| 2026-12-08 08:45 | yep, i'm making a new programming language to fix this | https://x.com/poteto/status/2130101474701324401 |
+| 2026-12-08 08:44 | your codebase is the shared memory for your team | https://x.com/poteto/status/2130101150418346219 |
+| 2026-12-08 08:33 | 🎯（同意 @GergelyOrosz 关于 FDE 的猜测；那句不是她写的） | https://x.com/poteto/status/2130098368341000695 |
+| 2026-12-08 08:17 | grok @bot and grok @build projects solve this for you natively | https://x.com/poteto/status/2130094254751965591 |
+| 2026-12-08 07:20 | create your own suite of evals on all of the unstructured text | https://x.com/poteto/status/2130080052738203742 |
+| 2026-12-08 07:07 | any software or tool could be called a part of a factory | https://x.com/poteto/status/2130076668438200546 |
+| 2026-12-08 07:00 | why not use Pages in grok bot? | https://x.com/poteto/status/2130074928355434618 |
+| 2026-12-08 06:59 | you can use any model in grok @build btw, not just grok models | https://x.com/poteto/status/2130074724189303104 |
+| 2026-12-08 06:48 | is a lint rule a factory? is an eval a factory? | https://x.com/poteto/status/2130071904333484180 |
+| 2026-12-08 06:03 | ooooo must watch（直播预告不是她的；未观看） | https://x.com/poteto/status/2130060536603869441 |
+| 2026-12-08 05:59 | your choice of programming language is a form of a harness | https://x.com/poteto/status/2130059661785133223 |
+| 2026-12-08 05:57 | software engineering | https://x.com/poteto/status/2130059137123807518 |
+| 2026-12-08 05:32 | ah forgot to add statecharts and state machines to my list | https://x.com/poteto/status/2130052859177881847 |
+| 2026-12-08 05:31 | i have an eval suite where i measure how well they can write potetolang | https://x.com/poteto/status/2130052681280434425 |
+| 2026-12-08 05:26 | we have been starting to write more TLA+ and Lean specs | https://x.com/poteto/status/2130051332526489634 |
+| 2026-12-08 05:14 | 清单下的图，图上的字是 wait "software factory" is just good software engineering? | https://x.com/poteto/status/2130048297712636033 |
+| 2026-12-08 05:08 | here's the last thing i'll say about "software factory"… 七类清单 | https://x.com/poteto/status/2130046873268334977 |
+| 2026-12-08 04:56 | potetolang is my working title | https://x.com/poteto/status/2130043797228908683 |
+| 2026-12-08 04:55 | a vague marketing term to sell you a product | https://x.com/poteto/status/2130043464859476063 |
+| 2026-12-08 04:35 | they do, which is why im making a new one | https://x.com/poteto/status/2130038420743618656 |
+| 2026-12-08 04:25 | not yet, we are still exploring what multiplayer directly in grok bot would look like | https://x.com/poteto/status/2130036092456018224 |
+| 2026-12-08 04:18 | we rewrote all of cursor and made it 3-10x faster across multiple metrics | https://x.com/poteto/status/2130034239722971458 |
+| 2026-12-07 07:18 | these companies may not exist in 5 years | https://x.com/poteto/status/2129717113413906588 |
+| 2026-12-07 06:07 | 转发 @kunchenguid：software factory 这个词几乎只被正在建造和售卖它的人使用（原文不是她写的） | https://x.com/poteto/status/2129699260832882856 |
+| 2026-12-07 06:07 | 💯（同意 @kunchenguid 那条；那句话不是她写的） | https://x.com/poteto/status/2129699172777603338 |
+| 2026-12-07 06:04 | yup. centralized factories are for teams that want to bring their pre-agent bureaucracy… | https://x.com/poteto/status/2129698467220197418 |
+| 2026-12-07 05:55 | fire the CTO for building such a team | https://x.com/poteto/status/2129696153935733057 |
+| 2026-12-07 05:51 | this is why the term just needs to go, it’s been so diffused as to be meaningless | https://x.com/poteto/status/2129695258489590050 |
+| 2026-12-07 03:47 | 只回了链接 https://ghuntley.com/replaced/（文章不是她写的） | https://x.com/poteto/status/2129663962300260834 |
+| 2026-12-07 03:45 | 感谢实测！（对方自称的 43% / 30% 不是她的指标） | https://x.com/poteto/status/2129663553351069733 |
+| 2026-12-07 03:39 | let your engineers experiment with AI and upgrade their craft, don't impose token budgets on them | https://x.com/poteto/status/2129662071524725004 |
+| 2026-12-07 03:31 | 转发 @ThePrimeagen 反对 software factories 的帖（原文不是她写的） | https://x.com/poteto/status/2129659987463168423 |
+| 2026-12-07 03:31 | yep. and it's trivial to setup KTLO agents these days, most harnesses let you do that | https://x.com/poteto/status/2129659946304442814 |
+| 2026-12-07 03:27 | yes! not to mention that the bitter lesson will probably mean that models will just do work in a factory-like way anyway… | https://x.com/poteto/status/2129659058378453421 |
+| 2026-12-07 01:59 | wrote about it here. you should eval whether ADRs help or hurt your agents | https://x.com/poteto/status/2129636897622516071 |
+| 2026-12-07 01:47 | agree（同意 @andrewingram 关于 ADR 的判断；那句不是她写的） | https://x.com/poteto/status/2129633934023770114 |
+| 2026-12-07 01:21 | what I mean is that engineers should define core infra, not management | https://x.com/poteto/status/2129627282386071756 |
+| 2026-12-07 01:13 | 转发 @theo 的 gardener 视频（仅索引，未观看；口播不是她的） | https://x.com/poteto/status/2129625326347284971 |
+| 2026-12-07 01:10 | that’s why in my talk i say to invest in your codebase, static analysis, verification… engineers don’t want a centralized factory, CTOs do | https://x.com/poteto/status/2129624509712138361 |
+| 2026-12-07 01:04 | i have said that pstack is a disappearing plugin（引语保留她写下的 on their on） | https://x.com/poteto/status/2129623012693725272 |
+| 2026-12-06 16:53 | this is a really nice skill!（称赞 @Ibelick 的 extract-taste；视频未观看） | https://x.com/poteto/status/2129499522242146793 |
+| 2026-12-06 16:48 | making constraints and guardrails deterministic is a great way to save tokens | https://x.com/poteto/status/2129498256610832769 |
+| 2026-12-06 13:24 | there's a @bot template in there that you can use to turn these workflows into deterministic code | https://x.com/poteto/status/2129446769574736124 |
+| 2026-12-06 09:55 | the models will not need centralized factories | https://x.com/poteto/status/2129394289289355290 |
+| 2026-12-06 09:24 | the same way we did in the past, by communicating | https://x.com/poteto/status/2129386573150171546 |
+| 2026-12-06 09:10 | centralized software factories are planned economies  bet on individual excellence instead | https://x.com/poteto/status/2129382835240710394 |
+| 2026-12-06 07:06 | super cool!（回应 @donlinuxdev 的使用报告；数字不是她的指标） | https://x.com/poteto/status/2129351704005214339 |
+| 2026-12-06 03:59 | lol thank u for noticing (also samwise is a gardener!!) | https://x.com/poteto/status/2129304633516724588 |
+| 2026-12-06 03:51 | it's a good day to do some gardening of your code! introducing my new @bot samwise | https://x.com/poteto/status/2129302748898484386 |
+| 2026-12-04 13:40 | this was a ton of fun!（引用 Latent Space / swyx 的 Grok Bot 1.0 深访） | https://x.com/poteto/status/2128726142148628828 |
+| 2026-12-04 13:35 | 转发 swyx：Deep Dive on Grok Bot 1.0 | https://x.com/poteto/status/2128724861879230593 |
+| 2026-12-04 15:18 | 转发 @davis7 受她启发的 agent 会话视频（仅索引，未做口播分析） | https://x.com/poteto/status/2128750754047611190 |
+| 2026-12-04 05:08 | @Unfettered_on3 agents don’t need it | https://x.com/poteto/status/2128597343419396354 |
+| 2026-12-04 05:05 | @garima2510 yes! pstack has a /no-comments skill you can run to get rid of the comments | https://x.com/poteto/status/2128596544651927852 |
+| 2026-12-04 05:01 | here's a prompt you can try  Audit all unstructured agent-facing text… | https://x.com/poteto/status/2128595523787431957 |
+| 2026-12-04 04:52 | increasingly feel like most if not all of the unstructured text you have in your codebase is a liability | https://x.com/poteto/status/2128593148456898836 |
 | 2026-12-03 04:38 | try pstack's /reframe to help you learn and use these words! | https://x.com/poteto/status/2128227297828421937 |
 | 2026-12-03 04:28 | learn new words. you can only ask for what you can imagine  • coyote time • hits… | https://x.com/poteto/status/2128224903812006072 |
 | 2026-12-03 00:53 | @ClassicGamerTWR It is definitely possible (although still difficult) to enginee… | https://x.com/poteto/status/2128170764520260001 |
@@ -98,18 +203,81 @@
 
 | 日期 (UTC+8) | 说明 | 链接 |
 | --- | --- | --- |
-| 2026-11-19 05:00（发帖） | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
+| 2026-12-06 03:51（她发帖给出） | 公开 bot 页 “samwise by Lauren”（页上描述，不是推文正文） | https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP |
+| 2026-10-09（Huntley 发帖；她于 2026-12-07 03:47 只回了链接） | 文章页标题：if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced。正文不是她的，本仓库不转载 | https://ghuntley.com/replaced/ |
+| 2026-11-19 05:00（发帖）；她于 2026-12-09 02:41 再次推荐，不重讲全文 | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
+| 2026-12-09 02:57（她发帖给出） | 公开 bot 页 “dr eggbot v2 by Lauren” | https://x.ai/bot/rJW52lmFLtCvy2tSHcIag |
 | 2026-11-15 02:36（她转发） | AI Engineer 演讲视频页（本版未观看） | https://youtu.be/O_zcc6Xl12g |
 | 多次提及 | pstack 插件目录 | https://github.com/cursor/plugins/tree/main/pstack |
 | 2026-09-12 13:44 | 加入 Cursor 前 side project 中的 principles | https://github.com/poteto/noodle/tree/main/brain/principles |
 | 2026-11-10 01:16 | AI Engineer Code 2026 日程中的场次 | https://ai.engineer/code/2026/schedule?day=2026-11-11&session=1373446 |
 | 2026-09-24 03:01 | Grok Bot Galaxy 直播入口 | https://x.ai/galaxy |
+| 2026-12-03（节目页标注）/ 她于 2026-12-04 13:40 转发 | Latent Space《Deep Dive on Grok Bot 1.0》节目页 | https://latent.space/p/deep_dive_on_grok_bot_1_0_lauren_tan_matt_palmer_spacexsi/ |
+| 同上 | 官方 VTT 文字稿（本仓库不收录全文） | https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt |
+| 同上 | YouTube 成片 *Why Bots are Hot* | https://youtu.be/wyM8cSv85hk |
+| 2026-12-04 13:34（UTC+8） | swyx 原帖（含章节时间码） | https://x.com/swyx/status/2128724609763877013 |
+| 2026-12-11 23:00（@mattyp 发帖；她于 2026-12-11 23:37 转发） | YouTube 成片 Software factories, the future of engineering, and mindset with Lauren Tan。口播笔记依据页面公开文字稿，不是观看画面。未把视频或完整转写纳入 git | https://www.youtube.com/watch?v=7_kbBlaCQ9k |
+| 2026-12-10 11:07（她发帖给出） | X 直播入口 the debate continues | https://x.com/i/broadcasts/2JQpXzoKkleqbm |
 
 ## 他人帖子（仅作上下文，不是她的原文）
 
 | 说明 | 链接 |
 | --- | --- |
+| @donlinuxdev 自述 samwise 把测试从 1300 减到 500（她只回 “super cool!”，数字不是她的指标） | https://x.com/donlinuxdev/status/2129334438332870880 |
+| @ZoharEiny 引用她 2026-12-06 09:10 的工厂两句并表示不同意（上下文，不是她的原文） | https://x.com/ZoharEiny/status/2129603322252304652 |
+| @ZoharEiny 问大型非 cracked 团队的 CTO 会选集中式工厂还是个人卓越（提问，不是她的原文） | https://x.com/ZoharEiny/status/2129658987880607871 |
+| @andrewingram：ADRs cause waaay more problems than they solve for agent-authored codebases（她只回了 agree，这句不是她写的） | https://x.com/andrewingram/status/2129588477800939900 |
+| @karrisaarinen：工厂留给低创造性的杂务（她回了 KTLO agent 那句；范围划分是他的） | https://x.com/karrisaarinen/status/2129481373199343979 |
+| Geoffrey Huntley 2026-10-09 的帖，她在 2026-12-07 03:39 引用；帖子正文不是她的 | https://x.com/GeoffreyHuntley/status/2108484955437416543 |
+| @KinGao476942 自述用她的审计 prompt 后 token 少 43%、快 30%（她只回 “感谢实测！”，数字不是她的指标） | https://x.com/KinGao476942/status/2129583426621898869 |
+| @kunchenguid：the term "software factory" is almost only being used by people building and selling software factories（她回了 💯 并转发，原文不是她写的） | https://x.com/kunchenguid/status/2129691000952279073 |
+| @theo 的 gardener 视频帖（她于 2026-12-07 01:13 转发；未观看，口播不是她的） | https://x.com/theo/status/2129511998375555301 |
+| @ThePrimeagen 反对 software factories 的帖（她于 2026-12-07 03:31 转发，没有另加文字） | https://x.com/ThePrimeagen/status/2128938921732309390 |
+| @Ibelick 的 extract-taste skill 演示（她于 2026-12-06 16:53 称赞；视频未观看） | https://x.com/Ibelick/status/2128766346716500384 |
+| @un_montagnard 问怎样避免多个开发者的 agent 同时做同一件事（她回了 by communicating） | https://x.com/un_montagnard/status/2129385612667236592 |
+| @Bsoutherland23 问怎样让 AI 每次格式都一样（她指向已收录长文里的 @bot 模板，不重讲全文） | https://x.com/Bsoutherland23/status/2129236463787077968 |
+| @shreyas1009：个人卓越可以贡献进集中式工厂（她回了 the models will not need centralized factories） | https://x.com/shreyas1009/status/2129389700171612667 |
+| @BrandonTam29：大型组织里很多人在 coast，不能靠个人卓越（她回了 these companies may not exist in 5 years；判断是对方的） | https://x.com/BrandonTam29/status/2129679026268893569 |
+| @build：Grok Build agents are now multiplayer by default（她 2026-12-08 04:18 引用；公告不是她写的） | https://x.com/build/status/2130018821020987417 |
+| @ryanflorence 问 grok bot 的多人是否已经可用（她回了 not yet；问句不是她的） | https://x.com/ryanflorence/status/2130035243172376757 |
+| @giorgiopiatti 问团队里不同的 agent 偏好要不要写进 AGENTS.md 或 skill（她回了 codebase is the shared memory；问句不是她的） | https://x.com/giorgiopiatti/status/2130060941085573546 |
+| @zach_bai：不该把这场变化又叫回 just software engineering（她回了 precision matters；判断是他的） | https://x.com/zach_bai/status/2130067387395539335 |
+| @AdamThyer 问有没有比 software factory 更广的叫法（她只回了 software engineering） | https://x.com/AdamThyer/status/2130054214638579987 |
+| @0xblacklight：vscode 或 cursor 也可以算工厂的一个部件（她回了 any software or tool；这句是他的） | https://x.com/0xblacklight/status/2130073580734185544 |
+| @GergelyOrosz 关于 FDE 与软件工程基本功的猜测（她只回了 🎯；猜测是他的） | https://x.com/GergelyOrosz/status/2130094538043641942 |
+| @tomus_sherman 用流水线比喻追问工厂还缺什么（她指向 projects；比喻是他的） | https://x.com/tomus_sherman/status/2130084399819673724 |
+| @johncrickett：编程语言是否还重要，以及 Fortran 的比方（她回了 they do, which is why im making a new one；比方是他的） | https://x.com/johncrickett/status/2129976982297587723 |
+| @ALL_Jonah 问工作标题（她回了 potetolang is my working title） | https://x.com/ALL_Jonah/status/2130042742789087621 |
+| @codenameirvin：When are we getting potetolang?（她回了 when its ready™；问句不是她的） | https://x.com/codenameirvin/status/2130067146638061832 |
+| @syntaxgeek_：新语言会有 zero model-trained alignment（她回了 eval suite；这句是他的判断，不是她的测量） | https://x.com/syntaxgeek_/status/2130051285671899459 |
+| @EliottTeiss 担心 TLA 证明和代码对不上，并提到 Kani（她回了 making a new programming language；语言设计不是这句问帖） | https://x.com/EliottTeiss/status/2130071136994242857 |
+| @musashi_dev 把 factory 写成 agent-native codebase 的长帖（她转发，原文不是她的，不转载） | https://x.com/musashi_dev/status/2130035999786852628 |
+| @bot 的 Pages 短片公告（她转发；功能描述不是她写的，未观看） | https://x.com/bot/status/2130059351486570836 |
+| @dexhorthy 的 UI 形式化验证 / 性质测试直播预告（她只写了 ooooo must watch；未观看） | https://x.com/dexhorthy/status/2130050508668952936 |
+| @zach_bai 问她是不是不认为集中 context / standards / guardrails 有价值（她回了 straw man；这句不是她的） | https://x.com/zach_bai/status/2130000044338397661 |
+| @zachdavis 认为她的 software factory 概念是问题而不是答案（她要对方看 AIE 演讲和 changelog；这句不是她的） | https://x.com/zachdavis/status/2130132902520446999 |
+| @zachdavis 说她选了稻草人定义的 factory（她回了 concrete definition；这句不是她的） | https://x.com/zachdavis/status/2130173539772993781 |
+| @clairevo 认为中位数团队要靠清单第 1–6 项补第 7 项（她回了 middle of the bell curve；判断是对方的） | https://x.com/clairevo/status/2130172767551287329 |
+| @NavenJohnson3rd 问团队有没有标准、是否各自为政（她回了 standards are enforced by the codebase；问句不是她的） | https://x.com/NavenJohnson3rd/status/2130170883540918572 |
+| @charbs_io 问为什么 PR 数重要（她回了 background metric；问句不是她的） | https://x.com/charbs_io/status/2130177056092877004 |
+| @mkanat 说清单里多数做法十年前 DevEx 负责人就能列出（她回了 few of these are novel；判断是他的） | https://x.com/mkanat/status/2130139551544787283 |
+| @GergelyOrosz 说最 AI-pilled 的开发者做的是最扎实的软件工程（她回了 golden age；那句不是她写的） | https://x.com/GergelyOrosz/status/2130344990576697653 |
+| @yairwein 主张用生产信号抓 bug、调查并开 PR（她回了 just automation；主张不是她的） | https://x.com/yairwein/status/2130264689514778737 |
+| @justdeepam 抱怨额度大幅下降（她回了 too many routines；抱怨不是她的） | https://x.com/justdeepam/status/2130374165094117612 |
+| @southpolesteve：we're gonna see a dozen new programming languages by end of jan（她回了 im doing my part；这句不是她的） | https://x.com/southpolesteve/status/2130141944017756513 |
+| @AnujFulari 问为什么要造新语言（她回了 pstack integrated into the language；问句不是她的） | https://x.com/AnujFulari/status/2130385369212633312 |
+| @matvelloso 问工程师深入语言设计是不是 overkill（她回了 Roblox / Luau 长帖；问句不是她的） | https://x.com/matvelloso/status/2130811943032390046 |
+| @matvelloso 问这是否只适用于 DSL，还是连成熟的通用语言也要重做（她回了 English 是终极 DSL；问句不是她的） | https://x.com/matvelloso/status/2130816434544812246 |
+| @kudarivinay 问这是否取决于语言在训练数据里的占比（她再次重申 generalizes out of distribution；问句不是她的） | https://x.com/kudarivinay/status/2130818060491919803 |
+| @topclanker 说不需要被读就能理解的语言是矛盾的（她只回了 i have some ideas im toying with；矛盾这句不是她的） | https://x.com/topclanker/status/2130817646081740875 |
+| @Vjeux：用她的手法让 agent 做到 100x faster，并补了 mini-retros（她于 2026-12-10 00:28 转发 https://x.com/poteto/status/2130701222621679926 ；mini-retros 是他的做法，不是她的建议） | https://x.com/Vjeux/status/2130699471885586822 |
+| @drahirt 的视频帖，文字说是 xQc 第一次用 Claude Code 的 Ultra 计划做 Roblox 游戏（她于 2026-12-10 01:44 附带；2026-12-09 10:51，约 118 秒，未观看，口播不是她的） | https://x.com/drahirt/status/2130495484896969158 |
+| @mattyp：A discussion on software factories with @poteto（她于 2026-12-11 23:37 转发；章节列表是原帖的，原帖正文不是她写的） | https://x.com/mattyp/status/2131403649116979420 |
+| @UberEng 介绍内部平台 Vibe（她只写了 one real world example / here’s another example；“Uber built Vibe as an internal forward-deployed engineer…” 和 “30k+ apps built. 25k+ users.” 不是她的结论） | https://x.com/UberEng/status/2131092922678608292 |
+| warpdotdev 的 poteto-factory 示例（@zachlloydtweets 做的，不是她的；她只回了 don't forget the qr code） | https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/poteto-factory |
+| @superlinear_fm 的工程词汇节目（约 41 分钟，13 个术语，来自她、@swyx 等人；她于 2026-12-10 03:27 转发，链接是她的转发，未观看，口播不是她的） | https://x.com/poteto/status/2130746164744204491 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |
 | @RayFernando1337 的仓库清理提示：Use /poteto-mode on this repo…（2026-11-22 03:22；她转发，不是她的原文） | https://x.com/RayFernando1337/status/2124222002076733869 |
+| @davis7 的 agent 会话拆解视频，她转发，未做逐字整理 | https://x.com/davis7/status/2128710033798214020 |
