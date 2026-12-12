@@ -35,6 +35,8 @@ Grok Bot / Cursor 团队如何用 agent 大规模交付，以及她建议的团�
 
 **图 1** 标题 “grok bot team merged 11k PRs in oct”。左上 “23,370 total”。各月合并 PR：jun 809、jul 1,784、aug 4,203、sep 5,648、oct 10,926。
 
+2026-12-11 07:37 她在另一条回复里转述了对方的 “11k PRs per day cannot being be meaningfully done in a large enough scale”。引号里的数字和 “cannot being be” 是对方的说法，不是这张图的 “grok bot team merged 11k PRs in oct”，也不是上面 2026-11-07 的 “merged 11k PRs last month”。原话在 [tools-and-stack.md](./tools-and-stack.md) 第 7 节，不在这里重抄。
+
 **图 2** 标题 “desktop app releases a month”。左上 “41 total”。每月发布次数：aug, from the launch 为 7、sep 19、oct 15。图下方 “median time between releases”：44 hours、25 hours、28 hours。
 
 **图 3** 标题 “everyone is more productive”，纵轴 people。柱顶人数：jun 15、jul 48、aug 95（标 “launch, aug 11”）、sep 163、oct 227。图例 “PRs each”：1,000+ PRs 为 core、100–999 为 core、10–99 为 casual、2–9 为 drive by、1 PR 为 drive by。
@@ -240,3 +242,73 @@ Peter Yang 访谈的节目介绍里，引用了厨房隐喻、以及「先看 bo
 > some of the most interesting software and games are gonna be built by people who’ve never coded in their lives but have built up a lot of taste
 
 来源：[2026-12-10 01:44](https://x.com/poteto/status/2130720250438230217)
+
+2026-12-10 09:23 她回复 @duyng_dev。对方问 CS 学生现在有什么建议，问句不是她的。她只写：
+
+> @duyng_dev take courses on programming languages and compilers
+
+来源：[2026-12-10 09:23](https://x.com/poteto/status/2130835870576202005)
+
+2026-12-11 她在分层图下面继续回复。图右侧的标签是 “move up here”。下面几条里她写的是 “moving lower into the stack”，12:08 那条写的是 “moving down the stack”。两种说法都是往框架、库、语言那一层。用词按各帖原样保留，不把其中一种改写成另一种。
+
+02:22 她回复 @johncrickett 的长帖。长帖不是她的。“saying,” 后面的两个空格按原帖保留。本节 08:05 已有一句更短的 Lean 维护者说法；下面这句是另一条帖，用词不同，不并成一句。
+
+**原话：**
+
+> that’s not incompatible with what I’m saying,  which is that swes might prefer moving lower into the stack.
+>
+> the reason they might not want to go in the reverse direction, going into domains they’re not experts in, is that a consumer with taste there (like a doctor for example) will be able to build something much more likely to succeed given their depth in the domain which you can’t simply get without years of experience. and also, that would make them not swes anymore but product managers which not every engineer wants.
+>
+> you’ll have more leverage of your engineering abilities going lower in the stack and empowering others to build with high quality and confidence. that doctor will build on top.
+>
+> just think about how much impact the creators and maintainers of Lean have on the world, by empowering mathematicians who might not know how to code.
+
+来源：[2026-12-11 02:22](https://x.com/poteto/status/2131092185181462807)
+
+02:26 同串补充，并点了 @waterenjoyer42。对方的话不是她的：
+
+> @johncrickett @waterenjoyer42 how is what i said incompatible with distributed systems? it’s shortsighted to not see from my quick diagram that what im saying is engineers might prefer moving lower into the stack, obviously not every engineer will become a language designer
+
+来源：[2026-12-11 02:26](https://x.com/poteto/status/2131093315357663600)
+
+02:58 她说这张图要重画，当时只是两分钟的草图：
+
+> @the_dismal_tide @johncrickett yeah I need to redraw it, it was a quick 2 min scribble
+
+来源：[2026-12-11 02:58](https://x.com/poteto/status/2131101157288513668)
+
+03:16 她引用自己 12-10 的 Roblox / Luau 长帖（已在本节，不重抄），并补上 Unreal Engine。她把这说成自己的预测，并说自己当然可能错：
+
+> @johncrickett yes it’s just my prediction, I could certainly be wrong. I do think Roblox and Unreal Engine are interesting examples however, where the consumer with taste is rapidly becoming a product engineer because the platform enables them to
+
+来源：[2026-12-11 03:16](https://x.com/poteto/status/2131105826056409097)
+
+07:27 她回复 @The_Leitmotiv。对方的看法不是她的：
+
+> @The_Leitmotiv i can see that pov! do you think mathematics would've advanced as much if languages like Lean didn't exist?
+
+来源：[2026-12-11 07:27](https://x.com/poteto/status/2131168945348767916)
+
+11:04 她在分层图那条下面引用了 @UberEng 介绍 Uber 内部平台 Vibe 的帖（[原帖](https://x.com/UberEng/status/2131092922678608292)，不是她的）。她只写：
+
+> one real world example
+
+来源：[2026-12-11 11:04](https://x.com/poteto/status/2131223616629191101)
+
+11:05 她回复 @johncrickett，同样引用该帖：
+
+> @johncrickett here’s another example
+
+来源：[2026-12-11 11:05](https://x.com/poteto/status/2131223922339373227)
+
+Uber 帖自己的说法（不是她的）：“Uber built Vibe as an internal forward-deployed engineer…” “30k+ apps built. 25k+ users.” 这些数字不是她的结论。
+
+12:08 她回复「以后还需要库/框架吗」。问句不是她的。她再次引用 Uber Vibe。这一条写的是 “moving down the stack”：
+
+**原话：**
+
+> yeah i think so, but i think teams may want to keep them internal.
+>
+> for example i created/maintain our virtualization library and the client framework that powers grok bot and grok build. and as another example, the Uber team builds their own internal vibecoding platform, which similarly is an example of engineers moving down the stack to operating a platform instead of building products themselves (designers/PMs/anyone else can now do that)
+
+来源：[2026-12-11 12:08](https://x.com/poteto/status/2131239705173799002)

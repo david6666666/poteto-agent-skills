@@ -8,6 +8,24 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-12 07:13 | @SIGKITTEN factory guys in shambles（对方说 rethink your factories，并引用 theo 谈 GPT 6.3 persistent mode；那些不是她的） | https://x.com/poteto/status/2131527897408000414 |
+| 2026-12-12 05:31 | 同串再贴一张图，没有正文；图上文字 YOU WOULDN'T DOWNLOAD A SOFTWARE FACTORY | https://x.com/poteto/status/2131502238858424473 |
+| 2026-12-12 03:35 | @zachlloydtweets don't forget the qr code（对方的 “your factory is ready” 和 GitHub 示例不是她的） | https://x.com/poteto/status/2131472854730653937 |
+| 2026-12-11 23:37 | 转发 @mattyp：A discussion on software factories with @poteto（原帖不是她写的） | https://x.com/poteto/status/2131413123383144784 |
+| 2026-12-11 15:02 | here's a better one（第二张二维码；software factory 被画成一个土豆） | https://x.com/poteto/status/2131283341597106297 |
+| 2026-12-11 14:56 | introducing software factories as code（讽刺图，不是她给出的工厂实现） | https://x.com/poteto/status/2131281895103385616 |
+| 2026-12-11 12:08 | yeah i think so, but i think teams may want to keep them internal | https://x.com/poteto/status/2131239705173799002 |
+| 2026-12-11 11:05 | @johncrickett here’s another example（引用 Uber Vibe；数字不是她的） | https://x.com/poteto/status/2131223922339373227 |
+| 2026-12-11 11:04 | one real world example（引用 @UberEng，不是她的帖） | https://x.com/poteto/status/2131223616629191101 |
+| 2026-12-11 07:37 | greenfield with agents is harder（“11k PRs per day” 是转述对方，不是她的数字） | https://x.com/poteto/status/2131171538686931271 |
+| 2026-12-11 07:27 | do you think mathematics would've advanced as much if languages like Lean didn't exist? | https://x.com/poteto/status/2131168945348767916 |
+| 2026-12-11 03:16 | yes it’s just my prediction… Roblox and Unreal Engine | https://x.com/poteto/status/2131105826056409097 |
+| 2026-12-11 02:58 | yeah I need to redraw it, it was a quick 2 min scribble | https://x.com/poteto/status/2131101157288513668 |
+| 2026-12-11 02:26 | engineers might prefer moving lower into the stack, obviously not every engineer will become a language designer | https://x.com/poteto/status/2131093315357663600 |
+| 2026-12-11 02:22 | swes might prefer moving lower into the stack（“saying,” 后两个空格按原帖） | https://x.com/poteto/status/2131092185181462807 |
+| 2026-12-10 13:18 | @hunvreus 100%. delete as much unstructured text in your repo as possible（重复已有观点，正文不新写） | https://x.com/poteto/status/2130894980352983076 |
+| 2026-12-10 11:07 | the debate continues! come hang with us | https://x.com/poteto/status/2130862011382947984 |
+| 2026-12-10 09:23 | @duyng_dev take courses on programming languages and compilers | https://x.com/poteto/status/2130835870576202005 |
 | 2026-12-10 08:23 | i have some ideas im toying with | https://x.com/poteto/status/2130820774428860920 |
 | 2026-12-10 08:23 | turns out computer science is not dead after all | https://x.com/poteto/status/2130820658011517434 |
 | 2026-12-10 08:19 | model intelligence generalizes out of distribution（再次重申，并以自己的语言为例；不补分数） | https://x.com/poteto/status/2130819641778012596 |
@@ -198,6 +216,8 @@
 | 同上 | 官方 VTT 文字稿（本仓库不收录全文） | https://rss.beehiiv.com/podcasts/transcriptions/01a23f49-35b8-7e4b-966e-e7154afe9eb1.vtt |
 | 同上 | YouTube 成片 *Why Bots are Hot* | https://youtu.be/wyM8cSv85hk |
 | 2026-12-04 13:34（UTC+8） | swyx 原帖（含章节时间码） | https://x.com/swyx/status/2128724609763877013 |
+| 2026-12-11 23:00（@mattyp 发帖；她于 2026-12-11 23:37 转发） | YouTube 成片 Software factories, the future of engineering, and mindset with Lauren Tan。口播笔记依据页面公开文字稿，不是观看画面。未把视频或完整转写纳入 git | https://www.youtube.com/watch?v=7_kbBlaCQ9k |
+| 2026-12-10 11:07（她发帖给出） | X 直播入口 the debate continues | https://x.com/i/broadcasts/2JQpXzoKkleqbm |
 
 ## 他人帖子（仅作上下文，不是她的原文）
 
@@ -252,6 +272,9 @@
 | @topclanker 说不需要被读就能理解的语言是矛盾的（她只回了 i have some ideas im toying with；矛盾这句不是她的） | https://x.com/topclanker/status/2130817646081740875 |
 | @Vjeux：用她的手法让 agent 做到 100x faster，并补了 mini-retros（她于 2026-12-10 00:28 转发 https://x.com/poteto/status/2130701222621679926 ；mini-retros 是他的做法，不是她的建议） | https://x.com/Vjeux/status/2130699471885586822 |
 | @drahirt 的视频帖，文字说是 xQc 第一次用 Claude Code 的 Ultra 计划做 Roblox 游戏（她于 2026-12-10 01:44 附带；2026-12-09 10:51，约 118 秒，未观看，口播不是她的） | https://x.com/drahirt/status/2130495484896969158 |
+| @mattyp：A discussion on software factories with @poteto（她于 2026-12-11 23:37 转发；章节列表是原帖的，原帖正文不是她写的） | https://x.com/mattyp/status/2131403649116979420 |
+| @UberEng 介绍内部平台 Vibe（她只写了 one real world example / here’s another example；“Uber built Vibe as an internal forward-deployed engineer…” 和 “30k+ apps built. 25k+ users.” 不是她的结论） | https://x.com/UberEng/status/2131092922678608292 |
+| warpdotdev 的 poteto-factory 示例（@zachlloydtweets 做的，不是她的；她只回了 don't forget the qr code） | https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/poteto-factory |
 | @superlinear_fm 的工程词汇节目（约 41 分钟，13 个术语，来自她、@swyx 等人；她于 2026-12-10 03:27 转发，链接是她的转发，未观看，口播不是她的） | https://x.com/poteto/status/2130746164744204491 |
 | Peter Yang 访谈介绍（含对她/同事的转述，本版未观看成片） | https://x.com/petergyang/status/2104213287353356531 |
 | 她认同的 frameworks × agents 讨论（她只回了 “yep”，未展开） | 见对话 https://x.com/poteto/status/2128225139720630757 |

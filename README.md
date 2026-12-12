@@ -2,7 +2,7 @@
 
 本仓库是对公开 X 账号 [lauren / @poteto](https://x.com/poteto)（中文社区常称「土豆姐」，poteto ≈ potato）的主题整理，聚焦她在 **Agent 使用** 与 **自动化 AI 工程** 上的公开经验，便于后续持续监测与沉淀 skill。第一版写于 2026 年 12 月 3 日，之后按监测继续补充。
 
-> 第一版根据 2026 年 12 月 3 日（Asia/Shanghai，UTC+8）通过 X 官方公开读取接口收集到的帖子写成，之后按监测继续补充（本版补至 2026-12-04）。2026-12-05 增补她转发的这场对谈的口播笔记。2026-12-06 的监测也覆盖了 samwise 的公布，以及她关于集中式软件工厂的两句。2026-12-07 再补这场工厂争论的后续：长回复、确定性护栏、pstack 会消失、ADR 要拿去 eval。2026-12-08 再补她从 AIE 演讲抽出的七类清单、multiplayer 的 3-10x / 28 人 / 69 天，以及 potetolang 的工作标题和 eval。语言设计和分数没有写进帖子的，笔记里不补。2026-12-09 再补工厂争论的后续（bring receipts、由代码库执行标准、做法本身不新但现在更便宜、golden age）、五张按月收据图、token 预算与 PR 数作为背景指标、生产信号自动化会放大 slop、routine 过多与用量，以及 potetolang 把 pstack 做进语言并形式化验证的那句和命名投票。投票不记票数。图上的数字是她贴出的自述，本仓库没有另测。2026-12-10 再补她的软件工程师分层图（language designer、library maintainer、framework author，以及 anyone can build 之后 product engineer 与 consumer with taste 汇合）、Roblox / 内部框架的杠杆、Lean 维护者、DSL 让位给 English、way faster 和 delusional goals，以及命名投票已截止、potetolang 得票最多。投票仍不记票数。「语言是 agent harness」和 generalizes out of distribution 只交叉引用 12-08，不整段重抄。没有新开 skill。两场关键讲演另据公开文字稿和/或本地音频转写整理，见 `experience/talk-*.md`；未把视频二进制纳入仓库，也没有做画面逐镜分析。
+> 第一版根据 2026 年 12 月 3 日（Asia/Shanghai，UTC+8）通过 X 官方公开读取接口收集到的帖子写成，之后按监测继续补充（本版补至 2026-12-04）。2026-12-05 增补她转发的这场对谈的口播笔记。2026-12-06 的监测也覆盖了 samwise 的公布，以及她关于集中式软件工厂的两句。2026-12-07 再补这场工厂争论的后续：长回复、确定性护栏、pstack 会消失、ADR 要拿去 eval。2026-12-08 再补她从 AIE 演讲抽出的七类清单、multiplayer 的 3-10x / 28 人 / 69 天，以及 potetolang 的工作标题和 eval。语言设计和分数没有写进帖子的，笔记里不补。2026-12-09 再补工厂争论的后续（bring receipts、由代码库执行标准、做法本身不新但现在更便宜、golden age）、五张按月收据图、token 预算与 PR 数作为背景指标、生产信号自动化会放大 slop、routine 过多与用量，以及 potetolang 把 pstack 做进语言并形式化验证的那句和命名投票。投票不记票数。图上的数字是她贴出的自述，本仓库没有另测。2026-12-10 再补她的软件工程师分层图（language designer、library maintainer、framework author，以及 anyone can build 之后 product engineer 与 consumer with taste 汇合）、Roblox / 内部框架的杠杆、Lean 维护者、DSL 让位给 English、way faster 和 delusional goals，以及命名投票已截止、potetolang 得票最多。投票仍不记票数。「语言是 agent harness」和 generalizes out of distribution 只交叉引用 12-08，不整段重抄。没有新开 skill。两场关键讲演另据公开文字稿和/或本地音频转写整理，见 `experience/talk-*.md`；未把视频二进制纳入仓库，也没有做画面逐镜分析。2026-12-12 再补 2026-12-10 08:29 之后尚未入库的帖：分层图后续回复（原话保留 “moving lower into the stack” 与 “moving down the stack”，不改写成图上的 “move up here”）、greenfield 比 brownfield 更难、三张讽刺工厂图（不是她给出的实现；图上的 99.4% 与 10,000 PRs 不是她的指标），以及她转发的与 Matt Palmer 的 software factories 对谈（https://www.youtube.com/watch?v=7_kbBlaCQ9k ，笔记见 `experience/talk-software-factories-discussion.md`）。口播依据是 YouTube 公开文字稿，没有说话人标签，不是观看画面。重复已有观点的 “delete as much unstructured text” 只补进行索引。没有新开 skill。没有把图片、二维码、视频、音频或完整转写放进仓库。
 
 ## 她是谁（公开资料）
 
@@ -33,9 +33,9 @@
 - 主题词包括：agent / agents / Grok Bot / Cursor / skill / routine / automation / eval / MCP / computer use / pstack / formal verification 等；并检索了中文词与 `lang:zh`。
 - 长帖全文取自 `note_tweet` / `note_post`；长文取自帖子附带的 `article.plain_text`。
 - 时间戳一律换算为 **Asia/Shanghai（UTC+8）**。
-- 本版覆盖的主题帖时间范围：**2026-09-12 至 2026-12-04**。第一版整理到 2026-12-03，约 289 条去重后的原帖/回复；此后按监测补充，不在这里重计条数。2026-12-05、2026-12-06、2026-12-07、2026-12-08、2026-12-09、2026-12-10 只追加当次监测的几条，没有把第一版语料重新点数。更早历史（2025 年及以前、2026 年 9 月 12 日之前）主题检索仍有下一页 token，**本版未穷尽**，见文末缺口。
+- 本版覆盖的主题帖时间范围：**2026-09-12 至 2026-12-04**。第一版整理到 2026-12-03，约 289 条去重后的原帖/回复；此后按监测补充，不在这里重计条数。2026-12-05、2026-12-06、2026-12-07、2026-12-08、2026-12-09、2026-12-10、2026-12-11、2026-12-12 只追加当次监测的几条，没有把第一版语料重新点数。更早历史（2025 年及以前、2026 年 9 月 12 日之前）主题检索仍有下一页 token，**本版未穷尽**，见文末缺口。本次上沿是 2026-12-12（Asia/Shanghai，UTC+8）。
 
-**最后更新：** 2026-12-10（Asia/Shanghai，UTC+8）
+**最后更新：** 2026-12-12（Asia/Shanghai，UTC+8）
 
 ## 目录
 
@@ -51,6 +51,7 @@ experience/               按主题整理的经验条目（每条含要点、原
   talk-2500-prs.md        38 分钟讲演「如何把大量 PR 做到生产」笔记
   talk-all-code-is-slop.md  AIE 演讲《All Code Is Slop (Except Mine)》笔记
   talk-grok-bot-1-0-deep-dive.md  Latent Space《Deep Dive on Grok Bot 1.0》口播笔记
+  talk-software-factories-discussion.md  与 Matt Palmer 的 software factories 对谈口播笔记
   prompts.md              常用 prompt / 指令分类手册
 skills/                   从上述经验蒸馏出的可复用 skill（有足够证据才写）
 sources.md                本版引用过的帖子与视频索引

@@ -2,7 +2,7 @@
 
 日期均为 Asia/Shanghai（UTC+8）。
 
-本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。
+本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。2026-12-12 又索引了与 Matt Palmer 的 software factories 对谈，见 `experience/talk-software-factories-discussion.md`。依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。
 
 下载目录：`/workspace/poteto-agent-notes/videos/`（合计约 569MB）。推送到 Git 时建议使用 Git LFS，或不要把二进制放进仓库。
 
@@ -127,6 +127,20 @@
 | 时长 | `duration_ms` 1269935（约 21 分 10 秒） |
 | 说明 | 作者说受到她「your prompts should feel a little delusional」等帖启发，拆了自己近一周的真实 agent 会话。主体是对方的实践，不是她的口播。本版未找到公开文字稿，**未做内容分析**，不把发帖介绍写成已核对逐字稿。 |
 
+### 11. 与 Matt Palmer 的 software factories 对谈（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的直播入口 | https://x.com/poteto/status/2130862011382947984 （2026-12-10 11:07 UTC+8）。正文 “the debate continues! come hang with us”。广播 https://x.com/i/broadcasts/2JQpXzoKkleqbm |
+| 她的转发 | https://x.com/poteto/status/2131413123383144784 （2026-12-11 23:37 UTC+8） |
+| 原帖 | https://x.com/mattyp/status/2131403649116979420 （2026-12-11 23:00 UTC+8）。正文 “A discussion on software factories with @poteto” 是 @mattyp 写的 |
+| YouTube | https://www.youtube.com/watch?v=7_kbBlaCQ9k |
+| 标题 | Software factories, the future of engineering, and mindset with Lauren Tan（Matt Palmer 频道） |
+| 时长 | 1:32:41，约 5561 秒 |
+| 原帖章节 | 0:00 Intro；2:54 The future of engineering；10:42 Taste (sorry)；18:53 What is a software factory?；32:24 Verification at scale；39:25 The poteto pyramid v2；53:54 DevEx；58:38 Ira Glass；1:05:56 Buyhards；1:13:03 Ship at 85%；1:20:59 Q&A。YouTube 章节更细，本页不另抄摘录里没有的标题 |
+| 说明文字 | 页面写他们在 X 上直播辩论 software factories。这是说明文字，不是她的原话 |
+| 内容分析 | 口播笔记见 [experience/talk-software-factories-discussion.md](./experience/talk-software-factories-discussion.md)。依据是 YouTube 公开文字稿，**不是**观看画面。文字稿没有说话人标签，也没有时间码。未把视频或完整转写提交进 git。 |
+
 ## C. 检索命中、但主体是别人的视频（未下载）
 
 `from:poteto has:videos` 在 2026-10 还命中一些她引用/引用他人视频的帖，工程方法论弱或版权主体不在她：
@@ -160,4 +174,4 @@
 
 ## 检索覆盖说明
 
-对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。2026-12-07 监测在上面 E 节只加了两条索引：她转发的 @theo gardener 视频，以及她称赞的 extract-taste 短片。两条都未观看。2026-12-08 再索引两条：她称赞的 @dexhorthy 直播预告，以及她转发的 @bot Pages 短片。都未观看。2026-12-09 监测没有新视频，本页不新增条目。2026-12-10 监测在 E 节只索引两条：她附带的 @drahirt 视频，以及她转发的 @superlinear_fm 工程词汇节目。都未观看，没有转写。
+对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。2026-12-07 监测在上面 E 节只加了两条索引：她转发的 @theo gardener 视频，以及她称赞的 extract-taste 短片。两条都未观看。2026-12-08 再索引两条：她称赞的 @dexhorthy 直播预告，以及她转发的 @bot Pages 短片。都未观看。2026-12-09 监测没有新视频，本页不新增条目。2026-12-10 监测在 E 节只索引两条：她附带的 @drahirt 视频，以及她转发的 @superlinear_fm 工程词汇节目。都未观看，没有转写。2026-12-12 在 B 节索引了与 Matt Palmer 的 software factories 对谈（YouTube 1:32:41）。口播依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。

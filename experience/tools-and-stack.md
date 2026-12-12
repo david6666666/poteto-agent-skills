@@ -155,3 +155,21 @@ Grok Bot 的 multiplayer：可做团队 bot，带上 plugins、skills、credenti
 > super cool!
 
 来源：[2026-12-06 07:06](https://x.com/poteto/status/2129351704005214339)
+
+2026-12-11 07:37 她回复 @waterenjoyer42。对方说 agents 在 brownfield、中等规模的项目里，不如在较小的 greenfield 里有效。对方原话不是她的。她认为方向反了：greenfield 一旦超出演示级代码，agent 更吃力；人要更有本事，才能设计出一种架构，让 agent 少被审、更自主地干活。agent 出现之前就开工的 brownfield，往往已经有人仔细维护过的模式、lint 规则和测试，因此更容易。她把这和自己在 Meta 的 React 团队待过的 6 年放在一起：agent 出现之前，他们花了很多力气用 codemod 和 lint 去挡人会写出的 React anti-pattern。第 3 节的 `/architect` 只记过「如何设计 agent 友好架构」这个说明，这里不另开 skill。把坏模式写成约束见 [codebase-as-memory.md](../skills/codebase-as-memory.md)。
+
+引号里的 “11k PRs per day cannot being be meaningfully done in a large enough scale” 是她转述对方的说法，包括 “cannot being be”，不是她给出的数字。不要和 [team-and-process.md](./team-and-process.md) 第 1 节收据图上的 “grok bot team merged 11k PRs in oct”，或 2026-11-07 的 “merged 11k PRs last month”，当成同一个口径。对方把 grok bot 和 grok build 称为 “small”；那是对方的用词。
+
+**原话：**
+
+> i think you have it the other way around though. i think agents struggle more with greenfield beyond just demo grade code, and it requires more skill on the human's part to design an architecture that allows them to have agents work more autonomously without review. greenfield with agents is harder
+>
+> also calling grok bot and grok build "small" is quite amusing. all of us, myself included, work on both client and backend changes. you have all these points that you're stating here but you're really just guessing, you don't know anything about how we ship code
+>
+> brownfield projects that were started prior to agents tend to have it easier, as they've likely already had established patterns, lint rules, tests that were carefully maintained by people.
+>
+> a lot of what i say is informed by the 6 years i spent at meta working on the react team. prior to agents, we spent considerable effort codemodding and linting against anti-patterns in react that humans would write, making sure we had good quality code throughout the codebase.
+>
+> "11k PRs per day cannot being be meaningfully done in a large enough scale" is not true at all on large teams, if you look around you will see that it's not just us who are seeing significant increases in productivity
+
+来源：[2026-12-11 07:37](https://x.com/poteto/status/2131171538686931271)

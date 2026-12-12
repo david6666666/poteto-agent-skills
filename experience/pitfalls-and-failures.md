@@ -226,6 +226,38 @@ Agent 会复制已有注释与 workaround，使技术债快速扩散。见 [2026
 
 来源：[2026-12-09 05:05](https://x.com/poteto/status/2130408343391076561)
 
+2026-12-11 14:56 她发了一张二维码图，正文只有一句。这是对工厂话术的讽刺，不是她给出的工厂实现。图里的 agent 名称、99.4%、10,000 PRs 是图上的字，不是她主张的指标或流程。二维码指向 mermaid.live。图片和二维码载荷没有放进仓库。
+
+> introducing software factories as code
+
+来源：[2026-12-11 14:56](https://x.com/poteto/status/2131281895103385616)
+
+图上三个分区和关键节点文字：
+
+- “1. Strategic Alignment & Intake”：“Customer Bug (Checkout broken since Oct)” 经 “auto-triage: out of scope” 到 “Backlog Icebox (Est. Q4 2029)”；“VP reads X post about Software Factories” 到 “factory.yaml v4.1”。
+- “2. Enterprise Software Factory”：Spec Linter Agent（“validates indentation”）到 Orchestrator Agent，再到 Meta-Architect、Whitespace Quota、RFC Writer、Prompt Refiner。RFC Writer 标 “RFC-419”；Prompt Refiner 标 “adds rigor”；Meta-Architect 标 “proposes v4.2”；Spec Reviewer Agent 标 “approves own PR”。Governance Gate 标 “needs more rigor”，再到 Sub-Factory Generator（“emits factory.yaml”），再到 Meta-Factory v1.0（“generates prompts”），回到 Orchestrator。Gate 标 “approved” 时，到 Eval Harness（“grades yaml formatting”），再到 Factory Dashboard（“99.4% Rigor Score”）。Whitespace Quota Agent 标 “10,000 PRs merged”，再到 Dashboard。Dashboard 标 “drift detected”，回到 Meta-Architect。
+- “3. Governance & Synergy”：Dashboard 到 Factory Sync，标 “(48 attendees, MWF)”。行动项 “Migrate factory.yaml to factory.qr.png”，再 “opens RFC”，回到 Spec Linter。Q4 交付物标 “Net Output: 1 (one) poteto”。虚线 “last 2m if time” 到 “Actual Product”，再虚线 “blocked on Meta-Factory v2” 回到 Backlog Icebox。
+
+15:02 同串她又贴了一张二维码，指向 asciiflow。解出来的是一幅土豆 ASCII 画，底下写着 “software factory”。整幅画没有放进仓库。第二张把 “software factory” 画成一个土豆。
+
+> here's a better one
+
+来源：[2026-12-11 15:02](https://x.com/poteto/status/2131283341597106297)
+
+2026-12-12 05:31 同串再贴一张图，没有正文。图上文字是 “YOU WOULDN'T DOWNLOAD A SOFTWARE FACTORY”。图片没有放进仓库。来源：[2026-12-12 05:31](https://x.com/poteto/status/2131502238858424473)
+
+相关短回复各记一句。2026-12-12 03:35 她回复 @zachlloydtweets。对方引用她的工厂图并写 “your factory is ready”，附的 GitHub（https://github.com/warpdotdev/warp-factory-examples/tree/main/examples/poteto-factory）是对方做的示例，不是她的。她只回：
+
+> @zachlloydtweets don't forget the qr code
+
+来源：[2026-12-12 03:35](https://x.com/poteto/status/2131472854730653937)
+
+2026-12-12 07:13 她回复 @SIGKITTEN。对方引用 theo 谈 GPT 6.3 persistent mode，并说 “I think you should rethink your factories”。那些不是她的话。她只回：
+
+> @SIGKITTEN factory guys in shambles
+
+来源：[2026-12-12 07:13](https://x.com/poteto/status/2131527897408000414)
+
 ## 7. 形式化方法的边界与规格漂移
 
 Formal methods 不能证明规格本身正确；规格不是代码，存在 drift 风险，需要经验验证配对。定理证明与有界模型检测各有代价。见 [2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)。验证本身也是近似，仍可能错。见 [2026-10-12 08:09](https://x.com/poteto/status/2109436202554372476)。
