@@ -8,6 +8,13 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-13 05:36 | @swyx @Coding_Career yes!! there's a x̶k̶c̶d̶ swyx for that（附和，正文不展开） | https://x.com/poteto/status/2131865802949165378 |
+| 2026-12-13 03:56 | a consumer with taste … “make it really fast” … product taste will compress for consumers. engineering taste will move into frameworks…（1,000 concurrent players 是举例，不是指标；提问不是她的） | https://x.com/poteto/status/2131840674303738211 |
+| 2026-12-13 02:29 | @rae1101x what else are u seeing? Uber’s Vibe platform looks cool and directionally right imo（对方的话不是她的） | https://x.com/poteto/status/2131818672524329410 |
+| 2026-12-13 02:14 | we are seeing this happen in real time（引用 2026-10-10 的 skill compression） | https://x.com/poteto/status/2131814953074192871 |
+| 2026-12-13 02:13 | @clipsbyaditi exactly. i think ugc platforms are gonna be huge…（剪辑文字不是她写的） | https://x.com/poteto/status/2131814703123095655 |
+| 2026-12-13 00:09 | @xQc try these n have fun! | https://x.com/poteto/status/2131783551976636550 |
+| 2026-12-13 00:08 | rageprompt like a super overlord | https://x.com/poteto/status/2131783153215766591 |
 | 2026-12-12 07:13 | @SIGKITTEN factory guys in shambles（对方说 rethink your factories，并引用 theo 谈 GPT 6.3 persistent mode；那些不是她的） | https://x.com/poteto/status/2131527897408000414 |
 | 2026-12-12 05:31 | 同串再贴一张图，没有正文；图上文字 YOU WOULDN'T DOWNLOAD A SOFTWARE FACTORY | https://x.com/poteto/status/2131502238858424473 |
 | 2026-12-12 03:35 | @zachlloydtweets don't forget the qr code（对方的 “your factory is ready” 和 GitHub 示例不是她的） | https://x.com/poteto/status/2131472854730653937 |
@@ -171,6 +178,7 @@
 | 2026-10-11 23:32 | my hypothesis is that maintainability is not as important as it used to be. the … | https://x.com/poteto/status/2109306052495946239 |
 | 2026-10-11 23:06 | @CoderCarl if your agent is writing bad code, that’s on you | https://x.com/poteto/status/2109299685982929063 |
 | 2026-10-11 04:52 | /bro catch me up on everything since my last message, and if there are any actio… | https://x.com/poteto/status/2109024196760305861 |
+| 2026-10-10 07:15 | skill compression（i'm a bit torn；因 2026-12-13 被引用而补入） | https://x.com/poteto/status/2108697834581340358 |
 | 2026-10-08 05:42 | @julian_le_roux @theo you can specify a budget now with /setup-pstack! | https://x.com/poteto/status/2107949669695582437 |
 | 2026-10-07 04:23 | @brophdawg11 @AlemTuzlak i give plenty of direction to my agents in the beginnin… | https://x.com/poteto/status/2107567417316831523 |
 | 2026-10-07 00:37 | my favorite use case for Grok Bot is for the first and the last mile of getting … | https://x.com/poteto/status/2107510472601985336 |
@@ -281,3 +289,5 @@
 | @steveruizok 的短 prompt：find all of the implicit state machines in my app（她引用并延伸；作者不是 @poteto） | https://x.com/steveruizok/status/2116552016218710389 |
 | @RayFernando1337 的仓库清理提示：Use /poteto-mode on this repo…（2026-11-22 03:22；她转发，不是她的原文） | https://x.com/RayFernando1337/status/2124222002076733869 |
 | @davis7 的 agent 会话拆解视频，她转发，未做逐字整理 | https://x.com/davis7/status/2128710033798214020 |
+| @clipsbyaditi 的访谈剪辑：xQc 直播做 Roblox 游戏、产品工程向所有人开放（剪自已收录的与 Matt Palmer 的对谈，不是新内容；剪辑文字不是她写的。她 2026-12-13 02:13 回复了 exactly…） | https://x.com/clipsbyaditi/status/2131773572720857308 |
+| @clipsbyaditi 的另一条剪辑，同样剪自已收录的与 Matt Palmer 的对谈，不是新内容（她只回了 “yep”，该回复不收录） | https://x.com/clipsbyaditi/status/2131758470948884864 |

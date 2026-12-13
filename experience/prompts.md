@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -164,7 +164,7 @@
 
 **适用：** 当前对话不够，但过去的对话里可能已有答案。公开帖里它是作为项目指令的一部分被提起，不是单独定义的套话。
 
-她在重构项目指令里写过：如果相关，也可以用 `/recall` 从过往对话里找上下文。完整句子见 5.2。
+她在重构项目指令里写过：如果相关，也可以用 `/recall` 从过往对话里找上下文。完整句子见 5.3。
 
 **来源：** [2026-10-04 08:31](https://x.com/poteto/status/2106542593656111276)。
 
@@ -367,7 +367,62 @@
 
 来源：[2026-12-10 01:44](https://x.com/poteto/status/2130720250438230217)
 
-#### 5.2 完整的 Project prompt：先查历史坑，再交出可审查的重构计划
+#### 5.2 rageprompt：并行多个版本，用 swarm 找崩溃和退化策略
+
+**适用：** 让一群 agent 并行做出多个版本，用 headless bot 把地图和服务器打到崩溃，找出退化策略，把 bug 做成以后的 swarm 不能再引入的 property test，并且必须把东西真正跑起来。2026-12-13 00:08 这条用了模仿 xQc 的 rage 口吻。背景是 xQc 直播用 agent 做游戏。00:09 她把这条引用给 @xQc：
+
+> @xQc try these n have fun!
+
+来源：[2026-12-13 00:09](https://x.com/poteto/status/2131783551976636550)
+
+和 5.1 是同一思路的游戏场景版本。5.1 已有 “delete half the codebase without breaking anything”、“turn every bug we've ever fixed into a property test”、“find all implicit invariants, formally prove them or find counterexamples”。这条另加了并行 5 个版本后留下最好的、headless bot 把崩溃存成 replay seed、bot 对局去找 degenerate strategy，以及 “stop telling me "it works."” 的实证验证。10,000、1,000、5、200、120fps 是 prompt 里的指令数字，不是实测结果。「some words to yell at the swarm」是一组游戏设计术语，用来给 swarm 指方向；下面按原帖列出，不逐词解释。这是一条 prompt，和已有的 verification-first-loop、layered-verification 重叠，不另开 skill。
+
+**可复用原句：**
+
+> rageprompt like a super overlord
+>
+> • spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others
+> • mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass
+> • swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones
+> • effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes
+> • turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it
+> • spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything
+> • stop telling me "it works." i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad
+>
+> some words to yell at the swarm:
+>
+> • favor the shooter
+> • bullet magnetism
+> • hit confirmation
+> • sound occlusion
+> • audio prioritization
+> • silhouette readability
+> • air strafing
+> • momentum preservation
+> • coyote time
+> • input buffering
+> • the 40 second rule (for open world games)
+> • visual weenies
+> • sightlines
+> • weight transfer
+> • drift forgiveness
+> • active ragdolls
+> • systemic interactions
+> • diegetic UI
+> • audio ducking
+> • loot gradient
+> • variable ratio rewards
+> • pity timer
+> • economy sink
+> • encumbrance
+> • rubber banding
+> • oneshot protection
+> • AI director
+> • invisible tutorial
+
+**来源：** [2026-12-13 00:08](https://x.com/poteto/status/2131783153215766591)。“turn every scuffed bug into a permanent property test” 在 [evals-and-quality.md](./evals-and-quality.md) 第 2 节只做交叉引用。
+
+#### 5.3 完整的 Project prompt：先查历史坑，再交出可审查的重构计划
 
 **适用：** 想让 Project agent 以「对 agent 更友好」为目标做重构/再架构，并且你先看计划、再批准执行。
 
@@ -377,11 +432,11 @@
 
 同帖还介绍了 `/correct`：若你不断纠正同一类错误，它会找出模式，并用架构、类型和检查去修；`/architect` 含如何设计 agent 友好架构的说明。
 
-用户整理里「先读 review 评论，再提重构方案（节选）」与上段并不逐字相同：她原文强调的是 **past commits**（以及可选的 `/recall`），不是「先读 review 评论」。更接近「读 git log、过往修 bug 和 review 评论」的，是她转发过的他人提示，见 5.4。
+用户整理里「先读 review 评论，再提重构方案（节选）」与上段并不逐字相同：她原文强调的是 **past commits**（以及可选的 `/recall`），不是「先读 review 评论」。更接近「读 git log、过往修 bug 和 review 评论」的，是她转发过的他人提示，见 5.5。
 
 **来源：** [2026-10-04 08:31](https://x.com/poteto/status/2106542593656111276)。相关笔记：[agent-workflows.md](./agent-workflows.md)。
 
-#### 5.3 用 Project + swarm 清掉无用注释，并区分该重构还是该删除
+#### 5.4 用 Project + swarm 清掉无用注释，并区分该重构还是该删除
 
 **适用：** 注释和临时 workaround 正在被 agent 复制扩散时。
 
@@ -395,7 +450,7 @@
 
 2026-12-04 她再次确认注释算非结构化文本，并再次指向 `/no-comments`：[2026-12-04 05:05](https://x.com/poteto/status/2128596544651927852)。
 
-#### 5.4 她转发过的仓库清理提示（不是她的原文）
+#### 5.5 她转发过的仓库清理提示（不是她的原文）
 
 **适用：** 想先从「人和 agent 反复踩的坑」入手，把问题做成不可能再发生。下面是 **@RayFernando1337 的原文**；她于 2026-11-22 23:27 转发，属于明确可见的推荐，但不要写成她自己写的 prompt。接口返回的正文在 “instead” 处可能尚未结束（原帖带媒体），此处不加字。
 
@@ -443,7 +498,7 @@
 
 **适用：** 你发现自己仍是流程里的人工瓶颈，或 agent 一遇开放问题就停下来问你。公开帖里没有「这一步为什么还需要我」这句定型问法；下面是已核实的相近指令与说法。
 
-嵌在 5.2 里的关键要求：
+嵌在 5.3 里的关键要求：
 
 > it should also answer its own open questions by prototyping rather than defer to me. come back to me with a plan backed by real data.
 

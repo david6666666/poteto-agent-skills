@@ -312,3 +312,41 @@ Uber 帖自己的说法（不是她的）：“Uber built Vibe as an internal fo
 > for example i created/maintain our virtualization library and the client framework that powers grok bot and grok build. and as another example, the Uber team builds their own internal vibecoding platform, which similarly is an example of engineers moving down the stack to operating a platform instead of building products themselves (designers/PMs/anyone else can now do that)
 
 来源：[2026-12-11 12:08](https://x.com/poteto/status/2131239705173799002)
+
+2026-12-13 02:13 她回复 @clipsbyaditi，并引用自己 2026-10-10 07:15 的旧帖。对方那条是访谈剪辑，讲 xQc 直播做 Roblox 游戏、产品工程向所有人开放。剪辑文字不是她写的（[剪辑](https://x.com/clipsbyaditi/status/2131773572720857308)，剪自已收录的与 Matt Palmer 的对谈，不是新内容）。10-10 那条仓库此前未收。第一段是 “i'm a bit torn”：她觉得软件工程原则和模式仍然重要，同时又在想，会不会有一天不必再显式知道 agent 在做什么，靠自己的直觉补上缺口。她把这叫做 “skill compression”。12-10 01:44 “never coded in their lives but have built up a lot of taste” 和分层图底部 consumer with taste 是同一方向，原句见本节前面，不重抄。
+
+**原话：**
+
+> on a related note, there's been some chatter recently about software engineering skills (eg the ruby/rust/elixir drama). i'm a bit torn because while i do feel like they're software engineering principles and patterns are still important, at the same time i wonder if there will come a point in time when they just won't matter anymore. not that they're no longer useful, but that your own intuition can fill in the gaps as you use agents in an intuitive sense rather than knowing explicitly what they're doing
+>
+> if that doesn't make sense, the analogy i have is the first iphone. 20 years ago you had to be a professional with expensive equipment, now just with a phone and some creativity you can film content that's compelling to a new audience. i don't know if there's a term for this but i want to call it "skill compression". where what used to be gatekept and prohibitive to experts becomes accessible to a new audience of creators with a whole new meta. the details have sort of faded away and now the craft is not in knowing the equipment and how to use it, but how you use it creatively
+>
+> we're going to see a whole new generation of builders who've never seen or written a line of code build incredible things
+
+来源：[2026-10-10 07:15](https://x.com/poteto/status/2108697834581340358)
+
+2026-12-13 02:13 的回复：
+
+> @clipsbyaditi exactly. i think ugc platforms are gonna be huge, and my prediction from a few months ago looks like it was directionally right
+
+来源：[2026-12-13 02:13](https://x.com/poteto/status/2131814703123095655)
+
+02:14 她另发一条主帖，同样引用 10-10 那条：
+
+> we are seeing this happen in real time
+
+来源：[2026-12-13 02:14](https://x.com/poteto/status/2131814953074192871)
+
+02:29 她回复 @rae1101x。对方说在 Uber 试验她的理念。对方的话不是她的。本节 12-11 已记 Uber Vibe 帖里的 “30k+ apps built. 25k+ users.”，那些数字不是她的。撇号按原帖：
+
+> @rae1101x what else are u seeing? Uber’s Vibe platform looks cool and directionally right imo
+
+来源：[2026-12-13 02:29](https://x.com/poteto/status/2131818672524329410)
+
+03:56 她回复一条提问：怎样区分软件工程技能和直觉。提问不是她的。她引用 12-10 的分层图（本节开头，不重抄）。1,000 concurrent players 是她举的消费者说法，不是指标。弯引号按原帖：
+
+> i think a consumer with taste and high standards will be able to say things like “make it really fast”, “this shit keeps breaking”, “needs to support 1,000 concurrent players” and models will just figure it for you
+>
+> a lot to be done lower in the stack though. product taste will compress for consumers. engineering taste will move into frameworks, libraries, databases, compilers, runtimes, languages, etc. the work we should now be doing will unlock high quality for everyone
+
+来源：[2026-12-13 03:56](https://x.com/poteto/status/2131840674303738211)

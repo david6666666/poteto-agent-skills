@@ -46,6 +46,8 @@
 
 来源：[2026-12-08 08:44](https://x.com/poteto/status/2130101150418346219)。“in anyway” 按原帖保留。
 
+2026-12-13 的 rageprompt 把同一方向写成 “turn every scuffed bug into a permanent property test”。全文见 [prompts.md](./prompts.md) 5.2，不在这里展开。
+
 ## 3. 分层：约束 / 经验验证 / 形式化——单独都不完整
 
 **要点：** 她对 formal methods 持谨慎乐观：它不能证明代码没 bug，只能在一定假设下证明符合规格；规格来自人要什么，不是数学。人仍然要判断规格对不对。
