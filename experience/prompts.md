@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。2026-12-14 只在 1.4 末尾续写，没有改已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -87,6 +87,32 @@
 > you can only prompt what you can imagine
 
 **来源：** [2026-12-03 04:28](https://x.com/poteto/status/2128224903812006072)；[2026-11-24 08:50](https://x.com/poteto/status/2125029185379008573)。
+
+2026-12-14 她再次表述同一主题：词汇、概念、心智模型让你把愿景说得更清楚，并再次点名 `/reframe` 与 `/sharpen` 用来改进 prompt。上面两句原句不改。背景是她与 @trq212、@xQc 的直播。@vishalvinjapuri 发了约 15 秒剪辑，帖文不是她写的；未观看，没有转写，见 [videos.md](../videos.md)。
+
+09:00 她发帖并附上该剪辑：
+
+> learn more words
+
+来源：[2026-12-14 09:00](https://x.com/poteto/status/2132279637657235527)
+
+09:01 她在同串补充，说明是认真的：
+
+> i was being genuine btw lmao
+>
+> know more words/concepts/mental models = you can describe your vision more clearly
+
+来源：[2026-12-14 09:01](https://x.com/poteto/status/2132279889122476512)
+
+09:04 她回复 @meladdoil13。对方问 “what are the two skills? `/shapen` and ?”（`/shapen` 是对方的拼写，不是她的）：
+
+> @meladdoil13 /reframe and /sharpen are good for improving your prompts
+>
+> https://t.co/g25teQTNvh
+
+`https://t.co/g25teQTNvh` 展开为 https://github.com/cursor/plugins/tree/main/pstack/skills 。
+
+来源：[2026-12-14 09:04](https://x.com/poteto/status/2132280461514924209)
 
 #### 1.5 先说清目标；说不清就让 bot 采访你
 

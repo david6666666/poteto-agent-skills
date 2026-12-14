@@ -4,10 +4,16 @@
 
 采集范围说明见 [README.md](./README.md)。视频详见 [videos.md](./videos.md)。
 
+本次扫描上沿：2026-12-14 09:04（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132280461514924209 。上一次上沿是 2026-12-13 08:30 的 https://x.com/poteto/status/2131909567265243621 。
+
 ## 她的帖子
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-14 09:04 | @meladdoil13 /reframe and /sharpen are good for improving your prompts（对方写的 `/shapen` 不是她的拼写） | https://x.com/poteto/status/2132280461514924209 |
+| 2026-12-14 09:01 | i was being genuine btw lmao；know more words/concepts/mental models = you can describe your vision more clearly | https://x.com/poteto/status/2132279889122476512 |
+| 2026-12-14 09:00 | learn more words（附带的剪辑文字不是她写的） | https://x.com/poteto/status/2132279637657235527 |
+| 2026-12-14 06:39 | @trq212 i like not having a spec and keeping it fluid and iterative（对方的 spec / mockup 主张不是她的） | https://x.com/poteto/status/2132243920314872156 |
 | 2026-12-13 05:36 | @swyx @Coding_Career yes!! there's a x̶k̶c̶d̶ swyx for that（附和，正文不展开） | https://x.com/poteto/status/2131865802949165378 |
 | 2026-12-13 03:56 | a consumer with taste … “make it really fast” … product taste will compress for consumers. engineering taste will move into frameworks…（1,000 concurrent players 是举例，不是指标；提问不是她的） | https://x.com/poteto/status/2131840674303738211 |
 | 2026-12-13 02:29 | @rae1101x what else are u seeing? Uber’s Vibe platform looks cool and directionally right imo（对方的话不是她的） | https://x.com/poteto/status/2131818672524329410 |
@@ -291,3 +297,5 @@
 | @davis7 的 agent 会话拆解视频，她转发，未做逐字整理 | https://x.com/davis7/status/2128710033798214020 |
 | @clipsbyaditi 的访谈剪辑：xQc 直播做 Roblox 游戏、产品工程向所有人开放（剪自已收录的与 Matt Palmer 的对谈，不是新内容；剪辑文字不是她写的。她 2026-12-13 02:13 回复了 exactly…） | https://x.com/clipsbyaditi/status/2131773572720857308 |
 | @clipsbyaditi 的另一条剪辑，同样剪自已收录的与 Matt Palmer 的对谈，不是新内容（她只回了 “yep”，该回复不收录） | https://x.com/clipsbyaditi/status/2131758470948884864 |
+| @trq212（Thariq）2026-12-14 03:52：用 agent 做复杂新项目时先写详细 spec、让模型采访、做交互式 html mockup 再迭代实现，并说一次生成仍然不好（她回复的是不想要 spec；这是他的说法，不是她的方法） | https://x.com/trq212/status/2132202069406994826 |
+| @vishalvinjapuri 2026-12-14 08:51 约 15 秒剪辑，帖文 “XQC ASKED A GROK ENGINEER FOR PROMPT ENGINEERING TIPS AND GOT TOLD TO READ A DICTIONARY 😭”（剪辑文字不是她写的；她 09:00 附带。未观看，没有转写） | https://x.com/vishalvinjapuri/status/2132277240033583578 |
