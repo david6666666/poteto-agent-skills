@@ -4,12 +4,16 @@
 
 采集范围说明见 [README.md](./README.md)。视频详见 [videos.md](./videos.md)。
 
-本次扫描上沿：2026-12-14 09:04（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132280461514924209 。上一次上沿是 2026-12-13 08:30 的 https://x.com/poteto/status/2131909567265243621 。
+本次扫描上沿：2026-12-15 07:09（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132614003549778325 。上一次上沿是 2026-12-14 09:04 的 https://x.com/poteto/status/2132280461514924209 。
 
 ## 她的帖子
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-14 15:15 | @dnapway he described it very well! i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking（xQc 与 @dnapway 的话不是她的） | https://x.com/poteto/status/2132373899623178489 |
+| 2026-12-14 15:07 | definitely not my intention! was just trying to make a small joke；diegetic ui 比 “i don't like this ui, there's too much stuff on the screen” 更清楚（对方说她居高临下，是对方的评价） | https://x.com/poteto/status/2132371862160347289 |
+| 2026-12-14 09:21 | also（同一链接，回复自己 09:01 的帖 2132279889122476512） | https://x.com/poteto/status/2132284698831507849 |
+| 2026-12-14 09:19 | @baketnk_en yeah but you can use agents to teach you anything in however your brain learns best, starting from the prerequisites you dont have yet | https://x.com/poteto/status/2132284194713960710 |
 | 2026-12-14 09:04 | @meladdoil13 /reframe and /sharpen are good for improving your prompts（对方写的 `/shapen` 不是她的拼写） | https://x.com/poteto/status/2132280461514924209 |
 | 2026-12-14 09:01 | i was being genuine btw lmao；know more words/concepts/mental models = you can describe your vision more clearly | https://x.com/poteto/status/2132279889122476512 |
 | 2026-12-14 09:00 | learn more words（附带的剪辑文字不是她写的） | https://x.com/poteto/status/2132279637657235527 |
@@ -217,6 +221,7 @@
 
 | 日期 (UTC+8) | 说明 | 链接 |
 | --- | --- | --- |
+| 2024-08-19（文章日期；她于 2026-12-14 09:19 与 09:21 附上同一链接） | 文章标题 “You Are NOT Dumb, You Just Lack the Prerequisites”（lelouch.dev）。不是她写的，不把文中观点写成她的 | https://lelouch.dev/blog/you-are-probably-not-dumb/ |
 | 2026-12-06 03:51（她发帖给出） | 公开 bot 页 “samwise by Lauren”（页上描述，不是推文正文） | https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP |
 | 2026-10-09（Huntley 发帖；她于 2026-12-07 03:47 只回了链接） | 文章页标题：if your team is too busy doing their 'normal job' to experiment with AI, you're preparing them to be replaced。正文不是她的，本仓库不转载 | https://ghuntley.com/replaced/ |
 | 2026-11-19 05:00（发帖）；她于 2026-12-09 02:41 再次推荐，不重讲全文 | X Article《Automate Anything with Grok Bot》 | https://x.com/i/article/2122921713864171520 |
@@ -237,6 +242,8 @@
 
 | 说明 | 链接 |
 | --- | --- |
+| @dnapway 2026-12-14 08:40：标题 “xQc says being non technical is an advantage when vibe coding”，并引用 xQc “I like fully rage prompting, because I don't even know what it can't do.”（xQc 的话，经 @dnapway 转述；她回复了 curse of knowledge。未观看该视频） | https://x.com/dnapway/status/2132274395163066497 |
+| @baketnk_en 2026-12-14 09:07：在 “know more words” 串下谈 constructing the graph to move on，以及 “poe passive tree but but all human knowledge”（对方写的，不是她的；她回复了用 agent 从缺的前置知识教起） | https://x.com/poteto/status/2132281332999078200 |
 | @donlinuxdev 自述 samwise 把测试从 1300 减到 500（她只回 “super cool!”，数字不是她的指标） | https://x.com/donlinuxdev/status/2129334438332870880 |
 | @ZoharEiny 引用她 2026-12-06 09:10 的工厂两句并表示不同意（上下文，不是她的原文） | https://x.com/ZoharEiny/status/2129603322252304652 |
 | @ZoharEiny 问大型非 cracked 团队的 CTO 会选集中式工厂还是个人卓越（提问，不是她的原文） | https://x.com/ZoharEiny/status/2129658987880607871 |

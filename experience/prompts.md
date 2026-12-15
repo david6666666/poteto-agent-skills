@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。2026-12-14 只在 1.4 末尾续写，没有改已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。2026-12-14 只在 1.4 末尾续写，没有改已有原句。2026-12-15 在 1.4 末尾续写 diegetic ui 的例子，并新增 2.5 与 6.5，没有改已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -114,6 +114,20 @@
 
 来源：[2026-12-14 09:04](https://x.com/poteto/status/2132280461514924209)
 
+2026-12-14 15:07 她回复 @yifever，给 “knowing more words” 补了一个例子。上面 09:00–09:04 的原句不改。对方说她直播时听起来居高临下，那是对方的评价，不写成事实。
+
+> definitely not my intention! was just trying to make a small joke
+>
+> my point about "knowing more words" was about helping him communicate his vision more clearly. eg it's clearer to say "diegetic ui" than it is to say "i don't like this ui, there's too much stuff on the screen"
+>
+> it was hard to come up with a good explanation for this on the spot. i hope i can share more of what i mean when i stream tomorrow
+
+她的要点：知道 “diegetic ui” 这个词，比说 “i don't like this ui, there's too much stuff on the screen” 更清楚；她也说明当时是想开个小玩笑。5.2 的词表里已有 diegetic UI，这里只记下这个例子。原帖里的 “him” 保持原样。后一句说希望明天直播再多讲一点；那场直播没有公开文字稿，未观看，不写口播。
+
+来源：[2026-12-14 15:07](https://x.com/poteto/status/2132371862160347289)
+
+用 agent 从还缺的前置知识教起，见 2.5。工程师有时把 prompt 写得太具体，见 6.5。两处都是她当天的原话，这里只做指针，不合成一句她没说过的结论。
+
 #### 1.5 先说清目标；说不清就让 bot 采访你
 
 **适用：** 开始自动化、建新 bot，或把过程和目标搞混了的时候。来自 X 长文里的示例句，不是推文里的短帖套话。
@@ -193,6 +207,40 @@
 她在重构项目指令里写过：如果相关，也可以用 `/recall` 从过往对话里找上下文。完整句子见 5.3。
 
 **来源：** [2026-10-04 08:31](https://x.com/poteto/status/2106542593656111276)。
+
+#### 2.5 用 agent 补前置知识：按最适合你的方式教，从你缺的开始
+
+**适用：** 想学一块自己还不会的东西，卡在缺前置知识时。这是她对一条回复的回应，不是要原样发送的任务 prompt。和 1.4 的 “learn more words” 相邻，两句都按原帖记，不合成她没写过的结论。
+
+背景是 @baketnk_en 在她 “know more words” 那串下的回复（2026-12-14 09:07）。下面是对方写的，不是她的：
+
+> @poteto i was gonna reply to the post about knowing computer science stuff
+>
+> its not knowing how to do it from scratch but constructing the graph to move on
+>
+> you can't move on an edge you don't have linked
+>
+> poe passive tree but but all human knowledge
+
+来源（对方的帖）：[2026-12-14 09:07](https://x.com/poteto/status/2132281332999078200)
+
+09:19 她回复：
+
+> @baketnk_en yeah but you can use agents to teach you anything in however your brain learns best, starting from the prerequisites you dont have yet
+>
+> https://t.co/NbUGHBaFnb
+
+来源：[2026-12-14 09:19](https://x.com/poteto/status/2132284194713960710)
+
+09:21 她在同串自己的帖下再贴一次同一链接。那条回复的是 2132279889122476512，即 1.4 里 09:01 那条。
+
+> also
+>
+> https://t.co/NbUGHBaFnb
+
+来源：[2026-12-14 09:21](https://x.com/poteto/status/2132284698831507849)
+
+两处 `https://t.co/NbUGHBaFnb` 都展开为 https://lelouch.dev/blog/you-are-probably-not-dumb/ ，文章标题 “You Are NOT Dumb, You Just Lack the Prerequisites”（lelouch.dev，2024-08-19）。文章不是她写的。这里只记她附上的延伸阅读，不把文章里的观点写成她的。
 
 ---
 
@@ -543,6 +591,28 @@
 > think like a manager: how do you get bots to do your tasks with the same or even better quality than you can?
 
 **来源：** [2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)。她后来还推荐用《High Output Management》理解如何管理 agents，见 [team-and-process.md](./team-and-process.md)，该条不是 prompt 正文。
+
+#### 6.5 工程师的知识诅咒：prompt 写得太具体，反而妨碍模型发挥
+
+**适用：** 写 prompt 时已经知道实现细节，容易把步骤规定死。这是她对一条帖的附和，不是一句要原样发送的任务 prompt。
+
+背景是 @dnapway 2026-12-14 08:40 的帖，标题 “xQc says being non technical is an advantage when vibe coding”，并引用 xQc 的话，包括：
+
+> I like fully rage prompting, because I don't even know what it can't do.
+
+这些引语是 xQc 的，经 @dnapway 转述，不是她的。未观看该视频。
+
+来源（对方的帖）：[2026-12-14 08:40](https://x.com/dnapway/status/2132274395163066497)
+
+15:15 她回复：
+
+> @dnapway he described it very well! i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking
+
+来源：[2026-12-14 15:15](https://x.com/poteto/status/2132373899623178489)
+
+她写的是：工程师有知识诅咒，有时 prompt 写得过于具体，反而让模型不能放手发挥（“stop the model from cooking”）。
+
+1.4 同一天的 “knowing more words” 是另一句原话：掌握词汇能把愿景说得更清楚，例子是 “diegetic ui”。这里说的是 prompt 有时写得太具体。两句都按原帖并列，不合成她没说过的结论。5.2 已收录她自己的 rageprompt；上面 “fully rage prompting” 是 xQc 的话，不把 5.2 改写成对那句话的注解。
 
 ---
 
