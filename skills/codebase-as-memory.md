@@ -21,3 +21,7 @@ Agent 反复犯同一类错、或你发现自己在微管理同一类纠正时�
 > it's easy to fall into the trap of micromanaging your agents instead of correcting the environment that shapes its behavior.
 
 出处：[2026-10-13](https://x.com/poteto/status/2109699980248408574)，[2026-10-04](https://x.com/poteto/status/2106542593656111276)（Asia/Shanghai）
+
+## 相关
+
+2026-12-06 她公布的 Grok Bot samwise，公开页写的是把拔掉的杂草变成规则、以免再长。这是同一原则，不另开 skill。见 [tools-and-stack.md](../experience/tools-and-stack.md) 第 7 节，[2026-12-06 03:51](https://x.com/poteto/status/2129302748898484386)，公开页 [samwise by Lauren](https://x.ai/bot/XVhPCRTLUKviN4Lr4-AlP)。

@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-整理日期：2026-12-03（Asia/Shanghai，UTC+8）。下文日期一律为此时区。点赞等公开指标以整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。2026-12-14 只在 1.4 末尾续写，没有改已有原句。2026-12-15 在 1.4 末尾续写 diegetic ui 的例子，并新增 2.5 与 6.5，没有改已有原句。2026-12-16 在 5.5 之后新增 5.6，收录 embrace the slop 的 prompt 全文；5.2 末尾只加了一句指向 5.6，没有改已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -88,6 +88,46 @@
 
 **来源：** [2026-12-03 04:28](https://x.com/poteto/status/2128224903812006072)；[2026-11-24 08:50](https://x.com/poteto/status/2125029185379008573)。
 
+2026-12-14 她再次表述同一主题：词汇、概念、心智模型让你把愿景说得更清楚，并再次点名 `/reframe` 与 `/sharpen` 用来改进 prompt。上面两句原句不改。背景是她与 @trq212、@xQc 的直播。@vishalvinjapuri 发了约 15 秒剪辑，帖文不是她写的；未观看，没有转写，见 [videos.md](../videos.md)。
+
+09:00 她发帖并附上该剪辑：
+
+> learn more words
+
+来源：[2026-12-14 09:00](https://x.com/poteto/status/2132279637657235527)
+
+09:01 她在同串补充，说明是认真的：
+
+> i was being genuine btw lmao
+>
+> know more words/concepts/mental models = you can describe your vision more clearly
+
+来源：[2026-12-14 09:01](https://x.com/poteto/status/2132279889122476512)
+
+09:04 她回复 @meladdoil13。对方问 “what are the two skills? `/shapen` and ?”（`/shapen` 是对方的拼写，不是她的）：
+
+> @meladdoil13 /reframe and /sharpen are good for improving your prompts
+>
+> https://t.co/g25teQTNvh
+
+`https://t.co/g25teQTNvh` 展开为 https://github.com/cursor/plugins/tree/main/pstack/skills 。
+
+来源：[2026-12-14 09:04](https://x.com/poteto/status/2132280461514924209)
+
+2026-12-14 15:07 她回复 @yifever，给 “knowing more words” 补了一个例子。上面 09:00–09:04 的原句不改。对方说她直播时听起来居高临下，那是对方的评价，不写成事实。
+
+> definitely not my intention! was just trying to make a small joke
+>
+> my point about "knowing more words" was about helping him communicate his vision more clearly. eg it's clearer to say "diegetic ui" than it is to say "i don't like this ui, there's too much stuff on the screen"
+>
+> it was hard to come up with a good explanation for this on the spot. i hope i can share more of what i mean when i stream tomorrow
+
+她的要点：知道 “diegetic ui” 这个词，比说 “i don't like this ui, there's too much stuff on the screen” 更清楚；她也说明当时是想开个小玩笑。5.2 的词表里已有 diegetic UI，这里只记下这个例子。原帖里的 “him” 保持原样。后一句说希望明天直播再多讲一点；那场直播没有公开文字稿，未观看，不写口播。
+
+来源：[2026-12-14 15:07](https://x.com/poteto/status/2132371862160347289)
+
+用 agent 从还缺的前置知识教起，见 2.5。工程师有时把 prompt 写得太具体，见 6.5。两处都是她当天的原话，这里只做指针，不合成一句她没说过的结论。
+
 #### 1.5 先说清目标；说不清就让 bot 采访你
 
 **适用：** 开始自动化、建新 bot，或把过程和目标搞混了的时候。来自 X 长文里的示例句，不是推文里的短帖套话。
@@ -164,9 +204,43 @@
 
 **适用：** 当前对话不够，但过去的对话里可能已有答案。公开帖里它是作为项目指令的一部分被提起，不是单独定义的套话。
 
-她在重构项目指令里写过：如果相关，也可以用 `/recall` 从过往对话里找上下文。完整句子见 5.2。
+她在重构项目指令里写过：如果相关，也可以用 `/recall` 从过往对话里找上下文。完整句子见 5.3。
 
 **来源：** [2026-10-04 08:31](https://x.com/poteto/status/2106542593656111276)。
+
+#### 2.5 用 agent 补前置知识：按最适合你的方式教，从你缺的开始
+
+**适用：** 想学一块自己还不会的东西，卡在缺前置知识时。这是她对一条回复的回应，不是要原样发送的任务 prompt。和 1.4 的 “learn more words” 相邻，两句都按原帖记，不合成她没写过的结论。
+
+背景是 @baketnk_en 在她 “know more words” 那串下的回复（2026-12-14 09:07）。下面是对方写的，不是她的：
+
+> @poteto i was gonna reply to the post about knowing computer science stuff
+>
+> its not knowing how to do it from scratch but constructing the graph to move on
+>
+> you can't move on an edge you don't have linked
+>
+> poe passive tree but but all human knowledge
+
+来源（对方的帖）：[2026-12-14 09:07](https://x.com/poteto/status/2132281332999078200)
+
+09:19 她回复：
+
+> @baketnk_en yeah but you can use agents to teach you anything in however your brain learns best, starting from the prerequisites you dont have yet
+>
+> https://t.co/NbUGHBaFnb
+
+来源：[2026-12-14 09:19](https://x.com/poteto/status/2132284194713960710)
+
+09:21 她在同串自己的帖下再贴一次同一链接。那条回复的是 2132279889122476512，即 1.4 里 09:01 那条。
+
+> also
+>
+> https://t.co/NbUGHBaFnb
+
+来源：[2026-12-14 09:21](https://x.com/poteto/status/2132284698831507849)
+
+两处 `https://t.co/NbUGHBaFnb` 都展开为 https://lelouch.dev/blog/you-are-probably-not-dumb/ ，文章标题 “You Are NOT Dumb, You Just Lack the Prerequisites”（lelouch.dev，2024-08-19）。文章不是她写的。这里只记她附上的延伸阅读，不把文章里的观点写成她的。
 
 ---
 
@@ -216,6 +290,39 @@
 她引用并延伸了别人的短 prompt `find all of the implicit state machines in my app`（原句来自他人帖，不是她先写的）。`/statechart` 的目的是让代码里隐含的状态机对人可读，从而缩小审查面、确认是否符合意图；她还说过，它让你从用户视角可视化这条状态机，因为只有你知道产品应该怎样。
 
 **来源：** 她的完整建议 [2026-11-09 04:02](https://x.com/poteto/status/2119521036660314339)（引用 [@steveruizok 的短 prompt](https://x.com/steveruizok/status/2116552016218710389)，作者不是 @poteto）；`/statechart` 说明 [2026-11-06 02:52](https://x.com/poteto/status/2118416074601545968)；可视化补充 [2026-11-09 09:43](https://x.com/poteto/status/2119606813767385164)、[2026-11-09 09:40](https://x.com/poteto/status/2119606119559782488)。口播里也提到 statechart skill，见 [talk-all-code-is-slop.md](./talk-all-code-is-slop.md)。
+
+#### 3.5 审计面向 agent 的非结构化文本，并用盲目消融 eval 证明哪些文字配得上上下文
+
+**适用：** 仓库里堆了 AGENTS.md、skills、cursor rules、架构/规格文档，不确定这些文字是否真的在帮模型，或担心它们浪费/伤害上下文。
+
+同一帖串里，她认为这类非结构化文本大多是负债；要严谨就跑 evals，因为它可能伤害模型表现；更好的做法是把意图写进代码，让文本变得不必要。见 [evals-and-quality.md](./evals-and-quality.md) 第 8 节。
+
+**可复用原句：**
+
+> here's a prompt you can try
+>
+> Audit all unstructured agent-facing text in this repo (AGENTS.md, skills, cursor rules, architecture/spec markdown docs) and replace as much of it as possible with executable code, types, lints, and tests. Then prove empirically what text actually earns its context window.
+>
+> 1. Inventory: list every doc, rule, and skill file, its byte size, and classify each claim into:
+>    - Restates code or types (delete)
+>    - Mechanically enforceable (convert into a linter, compiler check, typed API, or test, then delete the prose)
+>    - Irreducible judgment call (candidate to keep, only if concise)
+>
+> 2. Prune and enforce: move enforceable rules into CI/lints/tests first, delete the dead prose, and shrink root instructions to only what automated checks cannot catch.
+>
+> 3. Run a blinded ablation eval before keeping any remaining instructions/skills:
+>    - Pick 1 to 2 representative real tasks from this repo with an objective rubric and stress tests.
+>    - Pre-register a prune rule before running (for example: drop the larger text set unless its median beats the smaller set by at least 2 points).
+>    - Run 3 fresh isolated replicates per condition on clean commits that differ ONLY in the text under test:
+>      - A: full current instructions/skills
+>      - B: domain-only instructions
+>      - C: minimal root instructions only (0 skills/extra docs)
+>    - Audit transcripts for leaks (verify which files were actually opened vs just sitting in the system prompt).
+>    - Grade blinded diffs + built artifacts only (strip branch names, SHAs, and notes) using a separate judge model + automated probe tests.
+>
+> 4. Report the scorecard, which docs/skills were never opened, where extra text hurt or helped, and delete everything that fails the pre-registered prune rule. Turn any recurring failure modes into tests or lints, not new prose.
+
+**来源：** 审计 prompt [2026-12-04 05:01](https://x.com/poteto/status/2128595523787431957)；原则帖 [2026-12-04 04:52](https://x.com/poteto/status/2128593148456898836)。2026-12-07 她把 ADR 举成同一原则的例子，并说要 eval 它帮不帮 agent；短摘见 [evals-and-quality.md](./evals-and-quality.md) 第 8 节，不把 12-04 的 prompt 再抄一遍。
 
 ---
 
@@ -322,7 +429,76 @@
 
 **来源：** [2026-11-29 03:04](https://x.com/poteto/status/2126754224843473374)。
 
-#### 5.2 完整的 Project prompt：先查历史坑，再交出可审查的重构计划
+2026-12-09 15:20 她又给了一个把速度说满的例子：
+
+> sometimes you just gotta hit em with a "we need to go way faster. way, way, way, way, way, way faster. impress me. i believe in u big dawg"
+
+来源：[2026-12-09 15:20](https://x.com/poteto/status/2130563337302004007)
+
+2026-12-10 01:44 她把同一方向收成一句。前半句讲没写过代码但有 taste 的人，见 [team-and-process.md](./team-and-process.md) 第 8 节，这里不重抄。
+
+> also, delusional goals work!
+
+来源：[2026-12-10 01:44](https://x.com/poteto/status/2130720250438230217)
+
+#### 5.2 rageprompt：并行多个版本，用 swarm 找崩溃和退化策略
+
+**适用：** 让一群 agent 并行做出多个版本，用 headless bot 把地图和服务器打到崩溃，找出退化策略，把 bug 做成以后的 swarm 不能再引入的 property test，并且必须把东西真正跑起来。2026-12-13 00:08 这条用了模仿 xQc 的 rage 口吻。背景是 xQc 直播用 agent 做游戏。00:09 她把这条引用给 @xQc：
+
+> @xQc try these n have fun!
+
+来源：[2026-12-13 00:09](https://x.com/poteto/status/2131783551976636550)
+
+和 5.1 是同一思路的游戏场景版本。5.1 已有 “delete half the codebase without breaking anything”、“turn every bug we've ever fixed into a property test”、“find all implicit invariants, formally prove them or find counterexamples”。这条另加了并行 5 个版本后留下最好的、headless bot 把崩溃存成 replay seed、bot 对局去找 degenerate strategy，以及 “stop telling me "it works."” 的实证验证。10,000、1,000、5、200、120fps 是 prompt 里的指令数字，不是实测结果。「some words to yell at the swarm」是一组游戏设计术语，用来给 swarm 指方向；下面按原帖列出，不逐词解释。这是一条 prompt，和已有的 verification-first-loop、layered-verification 重叠，不另开 skill。
+
+**可复用原句：**
+
+> rageprompt like a super overlord
+>
+> • spawn a fuckton of agents to megacook 5 different versions of the game in parallel. keep the best and delete the others
+> • mass swarm 10,000 headless bots to grief the map until they clip through walls, dupe loot, or crash the server. save every crash as a replay seed and don't stop until all 10,000 pass
+> • swarm it hard: have bots play 1,000 matches like the most disgusting rats imaginable. find every degenerate strategy and patch out the boring ones
+> • effort max. find every implicit invariant in the loot and extraction loop (no dupes, no softlocks, no clipping out of bounds). prove them or hand me a counterexample. make no mistakes
+> • turn every scuffed bug into a permanent property test so the next swarm can never reintroduce it
+> • spawn 200 exploding cars downtown, profile until it holds 120fps, then delete half the codebase without breaking anything
+> • stop telling me "it works." i buy tokens for you to know what the problem is. boot the game, verify it empirically, and get everybody back to work before i get really mad
+>
+> some words to yell at the swarm:
+>
+> • favor the shooter
+> • bullet magnetism
+> • hit confirmation
+> • sound occlusion
+> • audio prioritization
+> • silhouette readability
+> • air strafing
+> • momentum preservation
+> • coyote time
+> • input buffering
+> • the 40 second rule (for open world games)
+> • visual weenies
+> • sightlines
+> • weight transfer
+> • drift forgiveness
+> • active ragdolls
+> • systemic interactions
+> • diegetic UI
+> • audio ducking
+> • loot gradient
+> • variable ratio rewards
+> • pity timer
+> • economy sink
+> • encumbrance
+> • rubber banding
+> • oneshot protection
+> • AI director
+> • invisible tutorial
+
+**来源：** [2026-12-13 00:08](https://x.com/poteto/status/2131783153215766591)。“turn every scuffed bug into a permanent property test” 在 [evals-and-quality.md](./evals-and-quality.md) 第 2 节只做交叉引用。
+
+2026-12-16 她又把 speedpainting 的「先制造熵，再挑形状」比成另一种 swarm 用法，并说用随机词 rageprompting 也可能达到效果，见 5.6。
+
+#### 5.3 完整的 Project prompt：先查历史坑，再交出可审查的重构计划
 
 **适用：** 想让 Project agent 以「对 agent 更友好」为目标做重构/再架构，并且你先看计划、再批准执行。
 
@@ -332,11 +508,11 @@
 
 同帖还介绍了 `/correct`：若你不断纠正同一类错误，它会找出模式，并用架构、类型和检查去修；`/architect` 含如何设计 agent 友好架构的说明。
 
-用户整理里「先读 review 评论，再提重构方案（节选）」与上段并不逐字相同：她原文强调的是 **past commits**（以及可选的 `/recall`），不是「先读 review 评论」。更接近「读 git log、过往修 bug 和 review 评论」的，是她转发过的他人提示，见 5.4。
+用户整理里「先读 review 评论，再提重构方案（节选）」与上段并不逐字相同：她原文强调的是 **past commits**（以及可选的 `/recall`），不是「先读 review 评论」。更接近「读 git log、过往修 bug 和 review 评论」的，是她转发过的他人提示，见 5.5。
 
 **来源：** [2026-10-04 08:31](https://x.com/poteto/status/2106542593656111276)。相关笔记：[agent-workflows.md](./agent-workflows.md)。
 
-#### 5.3 用 Project + swarm 清掉无用注释，并区分该重构还是该删除
+#### 5.4 用 Project + swarm 清掉无用注释，并区分该重构还是该删除
 
 **适用：** 注释和临时 workaround 正在被 agent 复制扩散时。
 
@@ -348,13 +524,41 @@
 
 **来源：** [2026-10-14 07:24](https://x.com/poteto/status/2110149626133438732)。
 
-#### 5.4 她转发过的仓库清理提示（不是她的原文）
+2026-12-04 她再次确认注释算非结构化文本，并再次指向 `/no-comments`：[2026-12-04 05:05](https://x.com/poteto/status/2128596544651927852)。
+
+#### 5.5 她转发过的仓库清理提示（不是她的原文）
 
 **适用：** 想先从「人和 agent 反复踩的坑」入手，把问题做成不可能再发生。下面是 **@RayFernando1337 的原文**；她于 2026-11-22 23:27 转发，属于明确可见的推荐，但不要写成她自己写的 prompt。接口返回的正文在 “instead” 处可能尚未结束（原帖带媒体），此处不加字。
 
 > Use /poteto-mode on this repo. First, find the mistakes agents and humans keep repeating here: read the git log, past bug fixes and review comments. Then make each one impossible instead
 
 **来源：** 原帖 https://x.com/RayFernando1337/status/2124222002076733869 （2026-11-22 03:22）；她的转发 https://x.com/poteto/status/2124525170891411861 （2026-11-22 23:27）。
+
+#### 5.6 embrace the slop：先制造熵，再从粗糙原型里挑
+
+**适用：** 想先拿到一批彼此差很远的粗糙原型，再从里面挑能用的形状来打磨。她把这比成 speedpainting，并说这也是她最喜欢的 agent 用法之一。适用于 architecture、character designs、UI layouts 等。
+
+2026-12-16 08:10 她发主帖，开头是 “embrace the slop”。短摘：
+
+> there is a style of painting called speedpainting, where artists sometimes throw some random strokes on a canvas, usually with a palette knife or a large brush, in order to create entropy and find some interesting shapes that emerge from that chaos. they then look at those shapes and develop and refine them into something more interesting, like a sci-fi landscape
+
+> it's one of my favorite ways to use agents too. ask them to swarm on a few prototypes and variations for whatever you're making: architecture, character designs, UI layouts, etc
+
+> if you want maximum entropy you can try
+
+帖末链接是 https://www.youtube.com/watch?v=QDPcSuLe73g 。YouTube oEmbed 标题 “Design Cinema – EP 54 - Chaos to Control”，频道 FZDSCHOOL。视频不是她的口播。没有下载，没有观看，没有转写，不写视频内容。见 [videos.md](../videos.md)。
+
+**可复用原句（她给出的 prompt 模板，整段按原帖）：**
+
+> list the 10 most common ways people design [X] and ignore all of them. Build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so I can mine the weird ones and refine what works.
+
+`[X]` 是原帖里的占位。10 和 5 是这段 prompt 里的指令数字，不是实测结果。她接着写，用随机词 rageprompting 也可能达到效果：
+
+> or rageprompting with random words might also do the trick
+
+5.2 是 2026-12-13 那条 rageprompt 清单。这里只互指，不把两段合成一种她没写过的做法。6.5 是另一句：工程师有知识诅咒，prompt 有时写得太具体。不把 “ignore all of them” 改写成那条的结论。
+
+**来源：** [2026-12-16 08:10](https://x.com/poteto/status/2132991639727849748)。
 
 ---
 
@@ -396,7 +600,7 @@
 
 **适用：** 你发现自己仍是流程里的人工瓶颈，或 agent 一遇开放问题就停下来问你。公开帖里没有「这一步为什么还需要我」这句定型问法；下面是已核实的相近指令与说法。
 
-嵌在 5.2 里的关键要求：
+嵌在 5.3 里的关键要求：
 
 > it should also answer its own open questions by prototyping rather than defer to me. come back to me with a plan backed by real data.
 
@@ -415,6 +619,28 @@
 > think like a manager: how do you get bots to do your tasks with the same or even better quality than you can?
 
 **来源：** [2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)。她后来还推荐用《High Output Management》理解如何管理 agents，见 [team-and-process.md](./team-and-process.md)，该条不是 prompt 正文。
+
+#### 6.5 工程师的知识诅咒：prompt 写得太具体，反而妨碍模型发挥
+
+**适用：** 写 prompt 时已经知道实现细节，容易把步骤规定死。这是她对一条帖的附和，不是一句要原样发送的任务 prompt。
+
+背景是 @dnapway 2026-12-14 08:40 的帖，标题 “xQc says being non technical is an advantage when vibe coding”，并引用 xQc 的话，包括：
+
+> I like fully rage prompting, because I don't even know what it can't do.
+
+这些引语是 xQc 的，经 @dnapway 转述，不是她的。未观看该视频。
+
+来源（对方的帖）：[2026-12-14 08:40](https://x.com/dnapway/status/2132274395163066497)
+
+15:15 她回复：
+
+> @dnapway he described it very well! i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking
+
+来源：[2026-12-14 15:15](https://x.com/poteto/status/2132373899623178489)
+
+她写的是：工程师有知识诅咒，有时 prompt 写得过于具体，反而让模型不能放手发挥（“stop the model from cooking”）。
+
+1.4 同一天的 “knowing more words” 是另一句原话：掌握词汇能把愿景说得更清楚，例子是 “diegetic ui”。这里说的是 prompt 有时写得太具体。两句都按原帖并列，不合成她没说过的结论。5.2 已收录她自己的 rageprompt；上面 “fully rage prompting” 是 xQc 的话，不把 5.2 改写成对那句话的注解。
 
 ---
 

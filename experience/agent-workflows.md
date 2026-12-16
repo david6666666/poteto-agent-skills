@@ -120,6 +120,8 @@ Cloud agent 场景里，她明确希望 bot 更像经理、而不是自己写光
 
 来源：[2026-10-13 13:52](https://x.com/poteto/status/2109885001584292091)
 
+2026-12-14 的再次表述（词汇、概念、心智模型，以及 `/reframe` 与 `/sharpen`）写在 [prompts.md](./prompts.md) 1.4 末尾，这里不重抄。
+
 ## 8. 自己的公开文字仍坚持手写
 
 **要点：** 文档、推文、甚至多数 prompt，她尽量不让 agent 代写。理由是「写作即思考」，并认为清楚表达、掌握领域词汇，会直接提高对 agent 的指挥质量。
@@ -131,3 +133,17 @@ Cloud agent 场景里，她明确希望 bot 更像经理、而不是自己写光
 > there's a simple reason for that: i still strongly believe that writing is thinking.
 
 来源：[2026-10-13 13:52](https://x.com/poteto/status/2109885001584292091)
+
+## 9. 不先写详细 spec，保持流动迭代，尽快拿到可批评的实物
+
+**要点：** 她偏好不预设 spec，边做边弄清自己要什么。目标是尽快到达第一个能对实物提出批评性反馈的时刻。
+
+这是她在回复 @trq212（Thariq）。对方 [2026-12-14 03:52](https://x.com/trq212/status/2132202069406994826) 的帖主张：用 agent 做复杂新项目时先写详细 spec、让模型采访你，做覆盖核心流程的交互式 html mockup 并迭代，再把上下文给 agent 拆块实现；偏离太多就带着新信息重来；从 spec（或 prompt）一次生成仍然不好。那是 Thariq 的说法，不是她的方法。
+
+**原话：**
+
+> @trq212 i like not having a spec and keeping it fluid and iterative. i almost always learn more about what i want as it's being built, so getting to the first moment i can give critical feedback on something tangible is what i try to get to first
+
+来源：[2026-12-14 06:39](https://x.com/poteto/status/2132243920314872156)
+
+说不清目标时让 bot 采访，仍是她长文里的做法，见 [prompts.md](./prompts.md) 1.5。

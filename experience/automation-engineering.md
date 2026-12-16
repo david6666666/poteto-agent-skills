@@ -55,6 +55,24 @@
 
 她还把 Cursor 里从年初就有的 automations / cloud agents 称作「按触发或日程跑的自动化」，并警告：**只靠堆更多 agent 很贵，并不是好的「工厂」定义。** 见 [2026-11-07 11:26](https://x.com/poteto/status/2118907880082690474)。她自己则逐渐用「带 routines 的 Slack bot」替换了更多 Cursor automations。见 [2026-11-07 07:29](https://x.com/poteto/status/2118848201323368645)。
 
+2026-12-06 她公布的 Grok Bot samwise，公开说法是用一套定期例行去打理代码库，底层用 pstack。原话见 [tools-and-stack.md](./tools-and-stack.md) 第 7 节。
+
+2026-12-08 22:21 她回复 @yairwein。对方说被忽略的是生产里发生的 signals，并主张 software factory 就是持续用生产信号抓 bug、调查并开 PR（[对方原帖](https://x.com/yairwein/status/2130264689514778737)，不是她的原文）。她说自己在 AIE 演讲里讲过：这就是自动化，事件或 cron 都行，任何 harness 都能搭。若 agent 在写 slop，自动化只会让更多 slop 被写出来。弯引号按原帖。堆 agent 不等于工厂，见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
+
+**原话：**
+
+> I talk about it in my AIE talk. It’s just automation (whether it’s event or cron based) which you can setup in any harness. But if your agents write slop then you’re just automating more slop to be written
+
+来源：[2026-12-08 22:21](https://x.com/poteto/status/2130306877506679129)
+
+2026-12-09 02:57 她回复 @justdeepam。对方抱怨额度大幅下降（[对方原帖](https://x.com/justdeepam/status/2130374165094117612)，不是她的原文）。她说用量上已经做了很多改进，可以加上她的 bot 让它帮忙优化用量，通常是因为 routine 太多。帖末链到她的 bot “dr eggbot v2 by Lauren”（https://x.ai/bot/rJW52lmFLtCvy2tSHcIag）。触发过勤的更早提醒见 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 5 节。
+
+**原话：**
+
+> we have made a lot of improvements to usage! try adding my bot and asking it to optimize your usage, usually it comes from having too many routines
+
+来源：[2026-12-09 02:57](https://x.com/poteto/status/2130376229849354339)
+
 ## 4. 能写成代码/脚本的，就不要每次让 bot 现场做
 
 **要点：** 代码比 bot 每次亲自做更省 token。让 bot 指出哪些流程可以变成脚本和 skill，并把脚本放到私有 GitHub 仓库。
@@ -64,6 +82,14 @@
 > ask your bot to write code for you to automate tasks! code is much more efficient as it doesn’t require as many tokens as the bot doing the task itself. just ask your bot which parts of your workflows could be turned into scripts and skills instead.
 
 来源：[2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)
+
+2026-12-06 有人问怎样让 AI 每次都交出相同格式（工作底稿、信函、财务报表、幻灯片一类）。对方写自己已经把规则写进 markdown，并把成品样例放进 skill 和 agent 参考文件（[对方原帖](https://x.com/Bsoutherland23/status/2129236463787077968)）。她指向已经收录的长文《Automate Anything with Grok Bot》，不在这里重讲全文，并说里面有一个 @bot 模板，可以把这些工作流变成确定性代码，从而每次得到同样的结果。
+
+**原话：**
+
+> i wrote a post about this! there's a @bot template in there that you can use to turn these workflows into deterministic code - which gives you the same results every time
+
+来源：[2026-12-06 13:24](https://x.com/poteto/status/2129446769574736124)，指向 [2026-11-19 05:00](https://x.com/poteto/status/2123159537016533493)
 
 ## 5. 一个可复制的「反馈 → 修复 → 合并」闭环
 
@@ -83,6 +109,8 @@
 
 同类思路也出现在云端工程 bot 的用法：建团队工程师 bot 进 Slack，需要写代码时 @ 它，并可让它创建 Projects，把相关 agent 收进同一对话。见 [2026-10-01 03:19](https://x.com/poteto/status/2105377066942349794)。
 
+2026-12-08 她把「用生产信号抓 bug、再开 PR」说成任何 harness 都能搭的自动化；agent 若在写 slop，自动化只会写出更多 slop。原话在第 3 节。
+
 ## 6. 像管理者那样要求质量，把人的时间腾给更难的事
 
 **原话：**
@@ -92,3 +120,15 @@
 来源：[2026-11-01 01:18](https://x.com/poteto/status/2116580481236115933)
 
 她另推荐用 Andy Grove 的《High Output Management》来理解如何管理 agents。见 [2026-12-01 06:09](https://x.com/poteto/status/2127525487660683349)。
+
+## 7. KTLO 杂务：多数 harness 已经能直接搭
+
+**要点：** 2026-12-07 @karrisaarinen 把工厂留给低创造性的活：修 bug、推文档、做素材、维护、杂务和扩写（[他的帖](https://x.com/karrisaarinen/status/2129481373199343979)，范围是他划的）。她同意，并补了一句：现在搭 KTLO agent 很简单，多数 harness 都允许这样做。集中式工厂争论的长帖在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节。
+
+**原话：**
+
+> yep. and it's trivial to setup KTLO agents these days, most harnesses let you do that
+
+来源：[2026-12-07 03:31](https://x.com/poteto/status/2129659946304442814)
+
+2026-12-08 的清单把反馈环（CI、可复现构建、沙箱、快的测试循环、evals）列成让上面这些检查能被 agent 用起来的一层。标题和短摘在 [pitfalls-and-failures.md](./pitfalls-and-failures.md) 第 6 节，不重抄细项。
