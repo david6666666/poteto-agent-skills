@@ -350,3 +350,13 @@ Uber 帖自己的说法（不是她的）：“Uber built Vibe as an internal fo
 > a lot to be done lower in the stack though. product taste will compress for consumers. engineering taste will move into frameworks, libraries, databases, compilers, runtimes, languages, etc. the work we should now be doing will unlock high quality for everyone
 
 来源：[2026-12-13 03:56](https://x.com/poteto/status/2131840674303738211)
+
+2026-12-16 04:05 她在本节开头那条分层图主帖（2026-12-10 07:45）下回复，并引用了 @SeanPinnock 的 Talos Engine 发布帖。她只写了：
+
+> frameworks
+
+来源：[2026-12-16 04:05](https://x.com/poteto/status/2132930086185877951)
+
+所引的帖是 @SeanPinnock 2026-12-16 01:19 写的（[原帖](https://x.com/SeanPinnock/status/2132888284900606079)），不是她的。帖子介绍一个用 Rust 写、面向 agent 做游戏的引擎。其中的速度、token 比例等数字不是她的结论，这里不转录。
+
+同一节 12-10 08:13 她写过，通用语言和框架仍有很大创新空间，例子是 @trueadm 的 Octane，“all designed for agents to write”。原句在本节前面，不重抄。她这次只写了 “frameworks”，没有展开。这次引用与那句话并列放在这里；她没有说明引用 Talos 就是在举例说明那句话。

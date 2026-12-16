@@ -4,7 +4,7 @@
 
 这不是官方文档，也不等于 pstack 源码。`skills/` 里已蒸馏的操作指南是整理者的草案，**不在本文件中冒充她的 prompt 原文**。已有主题笔记见同目录其他 `experience/*.md`；本系列只收可复用的说法与指令，不重复整篇经验文。
 
-首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。2026-12-14 只在 1.4 末尾续写，没有改已有原句。2026-12-15 在 1.4 末尾续写 diegetic ui 的例子，并新增 2.5 与 6.5，没有改已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
+首次整理：2026-12-03；本版补充：2026-12-04（Asia/Shanghai，UTC+8）。2026-12-07 只在 3.5 末尾加了一句 ADR 指针，没有改审计 prompt。2026-12-10 在 5.1 末尾补了两句，没有改已有的可复用原句。2026-12-13 在 5.1 之后新增 5.2，收录 rageprompt 全文；原 5.2–5.4 顺延为 5.3–5.5。没有改 5.1 已有原句。2026-12-14 只在 1.4 末尾续写，没有改已有原句。2026-12-15 在 1.4 末尾续写 diegetic ui 的例子，并新增 2.5 与 6.5，没有改已有原句。2026-12-16 在 5.5 之后新增 5.6，收录 embrace the slop 的 prompt 全文；5.2 末尾只加了一句指向 5.6，没有改已有原句。下文日期一律为此时区。点赞等公开指标以首次整理当日接口读数为准，之后会变。引用均为短摘；没有定型句的，会标明「做法，而非现成套话」。她公开为可复制全文的审计 prompt 按原帖完整收录，见 3.5。用户提供的转述若未找到原帖，会显式标出，不把转述写成她的原话。
 
 ---
 
@@ -496,6 +496,8 @@
 
 **来源：** [2026-12-13 00:08](https://x.com/poteto/status/2131783153215766591)。“turn every scuffed bug into a permanent property test” 在 [evals-and-quality.md](./evals-and-quality.md) 第 2 节只做交叉引用。
 
+2026-12-16 她又把 speedpainting 的「先制造熵，再挑形状」比成另一种 swarm 用法，并说用随机词 rageprompting 也可能达到效果，见 5.6。
+
 #### 5.3 完整的 Project prompt：先查历史坑，再交出可审查的重构计划
 
 **适用：** 想让 Project agent 以「对 agent 更友好」为目标做重构/再架构，并且你先看计划、再批准执行。
@@ -531,6 +533,32 @@
 > Use /poteto-mode on this repo. First, find the mistakes agents and humans keep repeating here: read the git log, past bug fixes and review comments. Then make each one impossible instead
 
 **来源：** 原帖 https://x.com/RayFernando1337/status/2124222002076733869 （2026-11-22 03:22）；她的转发 https://x.com/poteto/status/2124525170891411861 （2026-11-22 23:27）。
+
+#### 5.6 embrace the slop：先制造熵，再从粗糙原型里挑
+
+**适用：** 想先拿到一批彼此差很远的粗糙原型，再从里面挑能用的形状来打磨。她把这比成 speedpainting，并说这也是她最喜欢的 agent 用法之一。适用于 architecture、character designs、UI layouts 等。
+
+2026-12-16 08:10 她发主帖，开头是 “embrace the slop”。短摘：
+
+> there is a style of painting called speedpainting, where artists sometimes throw some random strokes on a canvas, usually with a palette knife or a large brush, in order to create entropy and find some interesting shapes that emerge from that chaos. they then look at those shapes and develop and refine them into something more interesting, like a sci-fi landscape
+
+> it's one of my favorite ways to use agents too. ask them to swarm on a few prototypes and variations for whatever you're making: architecture, character designs, UI layouts, etc
+
+> if you want maximum entropy you can try
+
+帖末链接是 https://www.youtube.com/watch?v=QDPcSuLe73g 。YouTube oEmbed 标题 “Design Cinema – EP 54 - Chaos to Control”，频道 FZDSCHOOL。视频不是她的口播。没有下载，没有观看，没有转写，不写视频内容。见 [videos.md](../videos.md)。
+
+**可复用原句（她给出的 prompt 模板，整段按原帖）：**
+
+> list the 10 most common ways people design [X] and ignore all of them. Build 5 rough throwaway prototypes as far from those defaults and from each other as possible, behind one switcher, so I can mine the weird ones and refine what works.
+
+`[X]` 是原帖里的占位。10 和 5 是这段 prompt 里的指令数字，不是实测结果。她接着写，用随机词 rageprompting 也可能达到效果：
+
+> or rageprompting with random words might also do the trick
+
+5.2 是 2026-12-13 那条 rageprompt 清单。这里只互指，不把两段合成一种她没写过的做法。6.5 是另一句：工程师有知识诅咒，prompt 有时写得太具体。不把 “ignore all of them” 改写成那条的结论。
+
+**来源：** [2026-12-16 08:10](https://x.com/poteto/status/2132991639727849748)。
 
 ---
 

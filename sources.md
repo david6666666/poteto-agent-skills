@@ -4,12 +4,15 @@
 
 采集范围说明见 [README.md](./README.md)。视频详见 [videos.md](./videos.md)。
 
-本次扫描上沿：2026-12-15 07:09（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132614003549778325 。上一次上沿是 2026-12-14 09:04 的 https://x.com/poteto/status/2132280461514924209 。
+本次扫描上沿：2026-12-16 08:40（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132999256802046229 。上一次上沿是 2026-12-15 07:09 的 https://x.com/poteto/status/2132614003549778325 。09:28 复查，其后没有更新的帖。
 
 ## 她的帖子
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-16 08:10 | embrace the slop；speedpainting 先制造熵、再从形状里打磨；swarm 出粗糙原型的 prompt（10 和 5 是 prompt 里的指令数字） | https://x.com/poteto/status/2132991639727849748 |
+| 2026-12-16 04:05 | frameworks（只此一词，没有展开；引用 @SeanPinnock 的 Talos Engine 帖，原文不是她的） | https://x.com/poteto/status/2132930086185877951 |
+| 2026-12-16 02:19 | 转发 @0xaneri 的直播回顾（转发没有她的评论；4.5 小时是他的说法；约 292 秒视频按本地音频转写，见 stream-2026-12-15-agent-recap.md） | https://x.com/poteto/status/2132903442490527817 |
 | 2026-12-14 15:15 | @dnapway he described it very well! i have the same feeling for engineers, we have the curse of knowledge so we may sometimes prompt too specifically and actually stop the model from cooking（xQc 与 @dnapway 的话不是她的） | https://x.com/poteto/status/2132373899623178489 |
 | 2026-12-14 15:07 | definitely not my intention! was just trying to make a small joke；diegetic ui 比 “i don't like this ui, there's too much stuff on the screen” 更清楚（对方说她居高临下，是对方的评价） | https://x.com/poteto/status/2132371862160347289 |
 | 2026-12-14 09:21 | also（同一链接，回复自己 09:01 的帖 2132279889122476512） | https://x.com/poteto/status/2132284698831507849 |
@@ -242,6 +245,9 @@
 
 | 说明 | 链接 |
 | --- | --- |
+| FZDSCHOOL 的 YouTube “Design Cinema – EP 54 - Chaos to Control”。她 2026-12-16 08:10 的帖末链接。视频不是她的口播。未下载，未观看，没有转写 | https://www.youtube.com/watch?v=QDPcSuLe73g |
+| @SeanPinnock 2026-12-16 01:19：Talos Engine 发布帖，介绍一个用 Rust 写、面向 agent 做游戏的引擎。她只回复了 “frameworks”。速度、token 比例等数字是他的，不是她的结论，不转录 | https://x.com/SeanPinnock/status/2132888284900606079 |
+| @0xaneri 2026-12-16 01:56：Last night, @poteto's 4.5-hour stream was a masterclass in building with agents. 以及 20 条列表。这些是他写的，不是她的。她于 02:19 转发，没有评论。约 292 秒视频的笔记依据本地音频转写，未观看画面。他称为 4.5-hour stream 的完整回放未转写 | https://x.com/0xaneri/status/2132897573266772327 |
 | @dnapway 2026-12-14 08:40：标题 “xQc says being non technical is an advantage when vibe coding”，并引用 xQc “I like fully rage prompting, because I don't even know what it can't do.”（xQc 的话，经 @dnapway 转述；她回复了 curse of knowledge。未观看该视频） | https://x.com/dnapway/status/2132274395163066497 |
 | @baketnk_en 2026-12-14 09:07：在 “know more words” 串下谈 constructing the graph to move on，以及 “poe passive tree but but all human knowledge”（对方写的，不是她的；她回复了用 agent 从缺的前置知识教起） | https://x.com/poteto/status/2132281332999078200 |
 | @donlinuxdev 自述 samwise 把测试从 1300 减到 500（她只回 “super cool!”，数字不是她的指标） | https://x.com/donlinuxdev/status/2129334438332870880 |

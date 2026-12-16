@@ -2,7 +2,7 @@
 
 日期均为 Asia/Shanghai（UTC+8）。
 
-本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。2026-12-12 又索引了与 Matt Palmer 的 software factories 对谈，见 `experience/talk-software-factories-discussion.md`。依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。
+本页先列公开视频的元数据与链接。两场关键讲演已根据公开文字稿和/或本地音频转写做了口播内容整理（**不是**画面逐镜分析），见 `experience/talk-2500-prs.md` 与 `experience/talk-all-code-is-slop.md`。其余短片仍未做内容分析，说明只来自发帖文字或时长。2026-12-12 又索引了与 Matt Palmer 的 software factories 对谈，见 `experience/talk-software-factories-discussion.md`。依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。2026-12-16 又索引了 @0xaneri 剪的约 292 秒直播回顾，见 `experience/stream-2026-12-15-agent-recap.md`。依据是本地音频转写（faster-whisper small.en），不是观看画面。@0xaneri 称为 4.5-hour stream 的完整回放没有转写。未把视频、音频或完整转写提交进 git。另索引 FZDSCHOOL 的 YouTube “Design Cinema – EP 54 - Chaos to Control”，未观看。
 
 下载目录：`/workspace/poteto-agent-notes/videos/`（合计约 569MB）。推送到 Git 时建议使用 Git LFS，或不要把二进制放进仓库。
 
@@ -141,6 +141,15 @@
 | 说明文字 | 页面写他们在 X 上直播辩论 software factories。这是说明文字，不是她的原话 |
 | 内容分析 | 口播笔记见 [experience/talk-software-factories-discussion.md](./experience/talk-software-factories-discussion.md)。依据是 YouTube 公开文字稿，**不是**观看画面。文字稿没有说话人标签，也没有时间码。未把视频或完整转写提交进 git。 |
 
+### 12. @0xaneri 剪的 2026-12-15 直播回顾（她转发）
+
+| 项 | 值 |
+| --- | --- |
+| 她的转发 | https://x.com/poteto/status/2132903442490527817 （2026-12-16 02:19 UTC+8）。转发没有她的评论 |
+| 原帖 | https://x.com/0xaneri/status/2132897573266772327 （2026-12-16 01:56 UTC+8）。正文 “Last night, @poteto's 4.5-hour stream was a masterclass in building with agents.” 和 20 条列表是 @0xaneri 写的，不是她的 |
+| 时长 | 约 292 秒（本次整理所依据的本地文件） |
+| 内容分析 | 口播笔记见 [experience/stream-2026-12-15-agent-recap.md](./experience/stream-2026-12-15-agent-recap.md)。依据是对这段音轨的本地转写（faster-whisper small.en），**不是**观看画面。自动转写有错词，笔记里只引用听得清楚的短句。@0xaneri 称为 4.5-hour stream 的完整回放没有转写。未把视频、音频或完整转写提交进 git。 |
+
 ## C. 检索命中、但主体是别人的视频（未下载）
 
 `from:poteto has:videos` 在 2026-10 还命中一些她引用/引用他人视频的帖，工程方法论弱或版权主体不在她：
@@ -159,6 +168,8 @@
 - 「三天只用 Grok Bot 速通开公司」预告：https://x.com/poteto/status/2099875666313527436 ，广播链 https://x.com/i/broadcasts/1AxRnZbVpjaxl  
 本版未拉取直播回放文件。
 
+- 2026-12-15 的一场直播，@0xaneri 于 2026-12-16 称为 4.5-hour stream。完整回放本次没有转写，也没有拉取回放文件。他剪的约 292 秒回顾见 B 节第 12 条。
+
 ## E. 本次监测：只索引、未观看
 
 下面两条都不是她的口播。本版没有下载、没有看画面，也没有做转写。
@@ -172,7 +183,8 @@
 | 2026-12-10 01:44 | https://x.com/poteto/status/2130720250438230217 | 她附了一段 [@drahirt 的视频](https://x.com/drahirt/status/2130495484896969158)（2026-12-09 10:51，约 118 秒）。该帖文字说是 xQc 第一次用 Claude Code 的 Ultra 计划做 Roblox 游戏。视频不是她的口播。未观看，没有转写。 |
 | 2026-12-10 03:27 | 转发 https://x.com/poteto/status/2130746164744204491 | @superlinear_fm 的工程词汇节目，约 41 分钟，收集了 13 个术语，来自她、@swyx 等人。节目不是她主讲，口播不是她的。未观看，没有转写。 |
 | 2026-12-14 08:51（原帖）；她于 09:00 附带 | https://x.com/poteto/status/2132279637657235527 | [@vishalvinjapuri 的约 15 秒剪辑](https://x.com/vishalvinjapuri/status/2132277240033583578)。帖文是 “XQC ASKED A GROK ENGINEER FOR PROMPT ENGINEERING TIPS AND GOT TOLD TO READ A DICTIONARY 😭”，不是她写的。她 09:00 的帖只写了 “learn more words”。未观看，没有转写。 |
+| 2026-12-16 08:10 | https://x.com/poteto/status/2132991639727849748 | 帖末链接是 [FZDSCHOOL 的 YouTube](https://www.youtube.com/watch?v=QDPcSuLe73g)，oEmbed 标题 “Design Cinema – EP 54 - Chaos to Control”。视频不是她的口播。未下载，未观看，没有转写。 |
 
 ## 检索覆盖说明
 
-对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。2026-12-07 监测在上面 E 节只加了两条索引：她转发的 @theo gardener 视频，以及她称赞的 extract-taste 短片。两条都未观看。2026-12-08 再索引两条：她称赞的 @dexhorthy 直播预告，以及她转发的 @bot Pages 短片。都未观看。2026-12-09 监测没有新视频，本页不新增条目。2026-12-10 监测在 E 节只索引两条：她附带的 @drahirt 视频，以及她转发的 @superlinear_fm 工程词汇节目。都未观看，没有转写。2026-12-12 在 B 节索引了与 Matt Palmer 的 software factories 对谈（YouTube 1:32:41）。口播依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。2026-12-14 在 E 节索引 @vishalvinjapuri 约 15 秒剪辑（她 09:00 附带）。未观看，没有转写，没有下载。
+对 `from:poteto has:videos -is:retweet` 从近期翻到 2026-10 月初附近；再以 `end_time=2026-11-06` 补到 2026-10-11。不能保证 546 条媒体里每一条视频都被枚举（大量是图片；更早视频可能仍在未翻完的页）。若后续监测到新视频，应补进本表并避免把未观看内容写成已分析。2026-12-05 监测补充了她在 12 月 4 日转发的上述两条视频。2026-12-07 监测在上面 E 节只加了两条索引：她转发的 @theo gardener 视频，以及她称赞的 extract-taste 短片。两条都未观看。2026-12-08 再索引两条：她称赞的 @dexhorthy 直播预告，以及她转发的 @bot Pages 短片。都未观看。2026-12-09 监测没有新视频，本页不新增条目。2026-12-10 监测在 E 节只索引两条：她附带的 @drahirt 视频，以及她转发的 @superlinear_fm 工程词汇节目。都未观看，没有转写。2026-12-12 在 B 节索引了与 Matt Palmer 的 software factories 对谈（YouTube 1:32:41）。口播依据是 YouTube 公开文字稿，不是观看画面；文字稿没有说话人标签。未把视频或完整转写提交进 git。2026-12-14 在 E 节索引 @vishalvinjapuri 约 15 秒剪辑（她 09:00 附带）。未观看，没有转写，没有下载。2026-12-16 在 B 节索引 @0xaneri 约 292 秒直播回顾（她 02:19 转发）。口播依据本地音频转写，不是观看画面。@0xaneri 称为 4.5-hour stream 的完整回放没有转写。未把视频、音频或完整转写提交进 git。E 节另索引 FZDSCHOOL “Design Cinema – EP 54 - Chaos to Control”，未观看。
