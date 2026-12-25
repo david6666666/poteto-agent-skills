@@ -4,13 +4,17 @@
 
 采集范围说明见 [README.md](./README.md)。视频详见 [videos.md](./videos.md)。
 
-本次扫描上沿：2026-12-16 08:40（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132999256802046229 。上一次上沿是 2026-12-15 07:09 的 https://x.com/poteto/status/2132614003549778325 。09:28 复查，其后没有更新的帖。
+本次扫描上沿：2026-12-16 08:40（Asia/Shanghai，UTC+8）https://x.com/poteto/status/2132999256802046229 。上一次上沿是 2026-12-15 07:09 的 https://x.com/poteto/status/2132614003549778325 。09:28 复查，其后没有更新的帖。此后另补入 2026-12-18、2026-12-19、2026-12-20 和 2026-12-24 的几条，没有把上沿改写成一次新的完整扫描。
 
 ## 她的帖子
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
 | 2026-12-24 10:31 | this is quite a common take from very senior engineers … rewriting all of the world's software to be of a much higher quality … new languages … testing and verification（tractor/scythe 那句她标明是 someone else 说的；所引帖的主张不是她的话） | https://x.com/poteto/status/2135926240011817284 |
+| 2026-12-20 06:11 | the vision i have is that agents will write all the code, humans will not need to read most of it, but yet understand it deeply. and it will be secure, fast, and correct（问句是 @petergyang 的） | https://x.com/poteto/status/2134411245658964424 |
+| 2026-12-19 06:35 | there’s a lot of room for an explosion of new languages and research … building software safely with more confidence - Rattle looks very cool（@matvelloso 与 @deedydas 的话不是她的；她没说即将分享的是什么） | https://x.com/poteto/status/2134054998640414777 |
+| 2026-12-18 03:52 | rewrites and refactors are good actually | https://x.com/poteto/status/2133651519618895892 |
+| 2026-12-18 02:57 | good software engineering + agents is the dream! … quality at scale（@rauchg 的 PR、changelog 和事故观察不是她的） | https://x.com/poteto/status/2133637824083898672 |
 | 2026-12-16 08:10 | embrace the slop；speedpainting 先制造熵、再从形状里打磨；swarm 出粗糙原型的 prompt（10 和 5 是 prompt 里的指令数字） | https://x.com/poteto/status/2132991639727849748 |
 | 2026-12-16 04:05 | frameworks（只此一词，没有展开；引用 @SeanPinnock 的 Talos Engine 帖，原文不是她的） | https://x.com/poteto/status/2132930086185877951 |
 | 2026-12-16 02:19 | 转发 @0xaneri 的直播回顾（转发没有她的评论；4.5 小时是他的说法；约 292 秒视频按本地音频转写，见 stream-2026-12-15-agent-recap.md） | https://x.com/poteto/status/2132903442490527817 |
@@ -246,6 +250,8 @@
 
 | 说明 | 链接 |
 | --- | --- |
+| @petergyang 问：Do you think AI will rewrite all software in a language humans will no longer understand? And does that matter?（问句是他的；她 2026-12-20 06:11 回复了自己的愿景） | https://x.com/petergyang/status/2134407670098780179 |
+| @matvelloso：I suppose @poteto was right about the opportunity for new languages，并引用 @deedydas 谈 Anthropic 的 Rattle。这句和 Deedy 的性能或验证主张不是她的。她 2026-12-19 06:35 回复了新语言和研究还有空间，并说 Rattle looks very cool | https://x.com/matvelloso/status/2133990470258982999 |
 | 她 2026-12-24 10:31 引用的帖。主张是用 AI 生成代码就会失去控制、变得无用。这些主张不是她的话 | https://x.com/poteto/status/2135641799796384028 |
 | FZDSCHOOL 的 YouTube “Design Cinema – EP 54 - Chaos to Control”。她 2026-12-16 08:10 的帖末链接。视频不是她的口播。未下载，未观看，没有转写 | https://www.youtube.com/watch?v=QDPcSuLe73g |
 | @SeanPinnock 2026-12-16 01:19：Talos Engine 发布帖，介绍一个用 Rust 写、面向 agent 做游戏的引擎。她只回复了 “frameworks”。速度、token 比例等数字是他的，不是她的结论，不转录 | https://x.com/SeanPinnock/status/2132888284900606079 |

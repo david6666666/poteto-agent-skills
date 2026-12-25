@@ -361,6 +361,32 @@ Uber 帖自己的说法（不是她的）：“Uber built Vibe as an internal fo
 
 同一节 12-10 08:13 她写过，通用语言和框架仍有很大创新空间，例子是 @trueadm 的 Octane，“all designed for agents to write”。原句在本节前面，不重抄。她这次只写了 “frameworks”，没有展开。这次引用与那句话并列放在这里；她没有说明引用 Talos 就是在举例说明那句话。
 
+2026-12-18 02:57 她回复 @rauchg。对方关于 PR、changelog 和事故的观察是他的，不是她的。她写：
+
+> good software engineering + agents is the dream! we can finally have our cake and eat it too, quality at scale
+
+来源：[2026-12-18 02:57](https://x.com/poteto/status/2133637824083898672)
+
+03:52 她另发一条：
+
+> rewrites and refactors are good actually
+
+来源：[2026-12-18 03:52](https://x.com/poteto/status/2133651519618895892)
+
+2026-12-19 06:35 她回复 @matvelloso。对方写 “I suppose @poteto was right about the opportunity for new languages”，并引用 @deedydas 谈 Anthropic 的 Rattle（[对方原帖](https://x.com/matvelloso/status/2133990470258982999)，不是她的）。Deedy 的性能或验证主张不是她的，这里不转录。她同意新语言和研究还有爆发的空间，并说这会有助于更有把握、更安全地构建软件。她说 Rattle 看起来很酷。她写自己希望很快分享一件更令人兴奋的事，但没有说那是什么。弯引号按原帖：
+
+> yes! and I think I have something hopefully even more exciting to share soon🤞but in general I think there’s a lot of room for an explosion of new languages and research, it will be a great thing for building software safely with more confidence - Rattle looks very cool
+
+来源：[2026-12-19 06:35](https://x.com/poteto/status/2134054998640414777)
+
+2026-12-20 06:11 她回复 @petergyang。对方问的是：“Do you think AI will rewrite all software in a language humans will no longer understand? And does that matter?”（[问帖](https://x.com/petergyang/status/2134407670098780179)，问句是他的）。她把下面这句写成自己的愿景：agent 会写全部代码，人不必读其中大部分，但仍能深入理解；并且会是安全、快、正确的。
+
+> the vision i have is that agents will write all the code, humans will not need to read most of it, but yet understand it deeply. and it will be secure, fast, and correct
+
+来源：[2026-12-20 06:11](https://x.com/poteto/status/2134411245658964424)
+
+已有笔记里，@topclanker 说过不需要被读就能理解的语言是矛盾的，她当时没有展开。见 [evals-and-quality.md](./evals-and-quality.md) 第 12 节。12-20 这条回复没有提到那次交换。
+
 2026-12-24 10:31 她发主帖，谈很资深的工程师里一种常见看法。她写，这些人花了一辈子学着像工匠那样写代码，身份失落很重，而且这可以理解。
 
 > this is quite a common take from very senior engineers. they've spent a lifetime learning how to code like craftsmen, and there is a major sense of identity loss (understandable)
