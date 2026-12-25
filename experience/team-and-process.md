@@ -360,3 +360,31 @@ Uber 帖自己的说法（不是她的）：“Uber built Vibe as an internal fo
 所引的帖是 @SeanPinnock 2026-12-16 01:19 写的（[原帖](https://x.com/SeanPinnock/status/2132888284900606079)），不是她的。帖子介绍一个用 Rust 写、面向 agent 做游戏的引擎。其中的速度、token 比例等数字不是她的结论，这里不转录。
 
 同一节 12-10 08:13 她写过，通用语言和框架仍有很大创新空间，例子是 @trueadm 的 Octane，“all designed for agents to write”。原句在本节前面，不重抄。她这次只写了 “frameworks”，没有展开。这次引用与那句话并列放在这里；她没有说明引用 Talos 就是在举例说明那句话。
+
+2026-12-24 10:31 她发主帖，谈很资深的工程师里一种常见看法。她写，这些人花了一辈子学着像工匠那样写代码，身份失落很重，而且这可以理解。
+
+> this is quite a common take from very senior engineers. they've spent a lifetime learning how to code like craftsmen, and there is a major sense of identity loss (understandable)
+
+她接着写 “but someone else said it best”，并引出下面这句。这句是她标明来自别人的话：
+
+> a bunch of idiots with tractors will outperform one expert with a scythe
+
+她引用的那条帖见 [这条链接](https://x.com/poteto/status/2135641799796384028)。那条帖的主张是：用 AI 生成代码就会失去控制、变得无用。那些主张不是她的话，这里不写成她的观点。
+
+她自己接着写，今年一直在对付的漏洞，都来自专家写的人类代码：
+
+> all the vulnerabilities we've been fighting this year have come from expert human code.
+
+她认为更好的看法，是把这件事当成机会，最大限度地用 agent 做好事：把世界上的软件重写成质量高得多的软件。这需要新语言、对软件测试和验证多得多的关注，以及大量 agent 来帮忙。
+
+> it's better to see this as an opportunity to use agents in a maximal way for good: rewriting all of the world's software to be of a much higher quality.
+
+> this will require new languages, much more focus on software testing and verification, and lots of agents to help us
+
+新语言的已有讨论见本节前面，以及 [evals-and-quality.md](./evals-and-quality.md) 第 12 节，不重抄。测试与验证的已有笔记见 [evals-and-quality.md](./evals-and-quality.md)，不在这里重讲。
+
+同一串里，10:35 回复 @leogorder 的 “but the tractors are built with alien tech” 是玩笑，不成做法。
+
+来源：[2026-12-24 10:31](https://x.com/poteto/status/2135926240011817284)
+
+没有新开 skill。

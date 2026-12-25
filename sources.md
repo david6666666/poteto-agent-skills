@@ -10,6 +10,7 @@
 
 | 日期 (UTC+8) | 主题（摘录） | 链接 |
 | --- | --- | --- |
+| 2026-12-24 10:31 | this is quite a common take from very senior engineers … rewriting all of the world's software to be of a much higher quality … new languages … testing and verification（tractor/scythe 那句她标明是 someone else 说的；所引帖的主张不是她的话） | https://x.com/poteto/status/2135926240011817284 |
 | 2026-12-16 08:10 | embrace the slop；speedpainting 先制造熵、再从形状里打磨；swarm 出粗糙原型的 prompt（10 和 5 是 prompt 里的指令数字） | https://x.com/poteto/status/2132991639727849748 |
 | 2026-12-16 04:05 | frameworks（只此一词，没有展开；引用 @SeanPinnock 的 Talos Engine 帖，原文不是她的） | https://x.com/poteto/status/2132930086185877951 |
 | 2026-12-16 02:19 | 转发 @0xaneri 的直播回顾（转发没有她的评论；4.5 小时是他的说法；约 292 秒视频按本地音频转写，见 stream-2026-12-15-agent-recap.md） | https://x.com/poteto/status/2132903442490527817 |
@@ -245,6 +246,7 @@
 
 | 说明 | 链接 |
 | --- | --- |
+| 她 2026-12-24 10:31 引用的帖。主张是用 AI 生成代码就会失去控制、变得无用。这些主张不是她的话 | https://x.com/poteto/status/2135641799796384028 |
 | FZDSCHOOL 的 YouTube “Design Cinema – EP 54 - Chaos to Control”。她 2026-12-16 08:10 的帖末链接。视频不是她的口播。未下载，未观看，没有转写 | https://www.youtube.com/watch?v=QDPcSuLe73g |
 | @SeanPinnock 2026-12-16 01:19：Talos Engine 发布帖，介绍一个用 Rust 写、面向 agent 做游戏的引擎。她只回复了 “frameworks”。速度、token 比例等数字是他的，不是她的结论，不转录 | https://x.com/SeanPinnock/status/2132888284900606079 |
 | @0xaneri 2026-12-16 01:56：Last night, @poteto's 4.5-hour stream was a masterclass in building with agents. 以及 20 条列表。这些是他写的，不是她的。她于 02:19 转发，没有评论。约 292 秒视频的笔记依据本地音频转写，未观看画面。他称为 4.5-hour stream 的完整回放未转写 | https://x.com/0xaneri/status/2132897573266772327 |
